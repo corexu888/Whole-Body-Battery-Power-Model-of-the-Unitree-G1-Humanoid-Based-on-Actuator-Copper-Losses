@@ -1,0 +1,76 @@
+﻿segid,action,set,hold_frames,prediction_lower_by_W,hottest_arm_motor_rise_K,measured_power_second_half_W
+2026-08-04|high_five,high five,other gestures,191,0.862855,9.26667,165.741
+2026-08-04|hug,hug,other gestures,181,1.62174,8.13333,202.631
+2026-08-04|heart,heart,other gestures,181,1.81661,6.93333,186.685
+2026-08-04|shake_hand,shake hand,other gestures,192,0.0599077,4,132.494
+2026-08-04|xray,xray,other gestures,180,2.18265,5,172.649
+2026-08-04|handsup,hands up,other gestures,192,0.201335,3.4,167.395
+2026-08-04|reject,reject,reject,192,1.06171,6.8,177.393
+2026-11-11|xray - Run 1,xray,other gestures,99,0.98912,3.13333,170.801
+2026-11-11|xray - Run 2,xray,other gestures,89,0.875645,3.46667,176.746
+2026-11-11|xray - Run 3,xray,other gestures,92,0.894823,3.86667,181.572
+2026-11-11|shake hand - Run 3,shake hand,other gestures,100,0.0714815,2.4,135.471
+2026-11-11|shake hand - Run 2,shake hand,other gestures,101,0.0774548,2,133.045
+2026-11-11|shake hand - Run 1,shake hand,other gestures,100,0.0802757,2,136.58
+2026-11-11|reject - Run 3,reject,reject,103,2.75159,12.4,236.282
+2026-11-11|reject - Run 2,reject,reject,101,4.09528,17,246.51
+2026-11-11|reject - Run 1,reject,reject,95,2.75357,12,236.193
+2026-11-11|hug - Run 2,hug,other gestures,91,0.968542,4.6,211.789
+2026-11-11|hug - Run 3,hug,other gestures,97,0.879898,4.8,210.884
+2026-11-11|hug - Run 1,hug,other gestures,90,0.775758,4.53333,212.897
+2026-11-11|high five - Run 1,high five,other gestures,109,0.212711,4.53333,139.878
+2026-11-11|high five - Run 3,high five,other gestures,100,0.254226,4.86667,146.492
+2026-11-11|high five - Run 2,high five,other gestures,99,0.181928,4.6,143.34
+2026-11-11|heart - Run 1,heart,other gestures,91,2.04454,4.8,233.196
+2026-11-11|heart - Run 3,heart,other gestures,89,1.92589,5.6,234.218
+2026-11-11|heart - Run 2,heart,other gestures,91,2.02389,5.06667,228.749
+2026-11-11|hands up - Run 1,hands up,other gestures,104,0.480871,2,182.234
+2026-11-11|hands up - Run 3,hands up,other gestures,100,0.34289,2,174.019
+2026-11-11|hands up - Run 2,hands up,other gestures,102,0.319104,2,171.809
+2026-11-13|hands up - Run 1 - exec157031941,hands up,other gestures,103,0.497704,2,200.611
+2026-11-13|heart - Run 1 - exec157031962,heart,other gestures,90,1.2973,4.46667,222.916
+2026-11-13|hug - Run 1 - exec157032021,hug,other gestures,88,0.760134,4.06667,224.491
+2026-11-13|reject - Run 1 - exec157032041,reject,reject,101,2.18189,11.6,235.915
+2026-11-13|shake hand - Run 1 - exec157032091,shake hand,other gestures,100,-0.109643,2.6,151.943
+2026-11-13|heart - Run 2 - exec157032415,heart,other gestures,92,0.54257,3.93333,185.64
+2026-11-13|hug - Run 2 - exec157032457,hug,other gestures,91,0.709934,4.6,211.27
+2026-11-13|reject - Run 2 - exec157032539,reject,reject,100,1.86722,9.86667,232.241
+2026-11-13|shake hand - Run 2 - exec157032549,shake hand,other gestures,102,0.0481679,2.26667,147.355
+2026-11-13|hands up - Run 2 - exec157032572,hands up,other gestures,101,0.323633,1.93333,191.792
+2026-11-13|hands up - Run 3 - exec157032622,hands up,other gestures,101,0.129482,2,163.251
+2026-11-13|heart - Run 3 - exec157032635,heart,other gestures,91,0.7955,5.4,191.211
+2026-11-13|hug - Run 3 - exec157032673,hug,other gestures,92,0.527436,4.8,216.326
+2026-11-13|reject - Run 3 - exec157032698,reject,reject,102,2.17608,10.2,249.115
+2026-11-13|shake hand - Run 3 - exec157032718,shake hand,other gestures,100,0.0656507,2,145.688
+2026-11-13|hands up - Run 1 - exec157032790,hands up,other gestures,100,0.416168,2.33333,187.866
+2026-11-13|heart - Run 1 - exec157032814,heart,other gestures,91,0.850084,4.46667,191.931
+2026-11-13|hug - Run 1 - exec157032846,hug,other gestures,106,1.09489,5.53333,215.896
+2026-11-13|hug - Run 1 - exec157032906,hug,other gestures,179,0.102518,0.533333,216.763
+2026-11-13|reject - Run 1 - exec157032925,reject,reject,101,4.43308,18.0667,264.882
+2026-11-13|shake hand - Run 1 - exec157032943,shake hand,other gestures,105,0.114496,2.53333,148.758
+2026-11-13|hands up - Run 3 - exec157033031,hands up,other gestures,108,0.621368,1.53333,195.397
+2026-11-13|heart - Run 4 - exec157033048,heart,other gestures,99,0.985682,4.33333,191.733
+2026-11-13|hug - Run 4 - exec157033049,hug,other gestures,94,1.01393,4.8,204.233
+2026-11-13|reject - Run 4 - exec157033050,reject,reject,108,2.72401,13.0667,225.176
+2026-11-13|shake hand - Run 4 - exec157033051,shake hand,other gestures,111,0.0814924,2,128.411
+2026-11-13|hands up - Run 4 - exec157033052,hands up,other gestures,103,0.345684,2,162.986
+2026-11-13|heart - Run 5 - exec157033152,heart,other gestures,90,1.01799,4.53333,187.372
+2026-11-13|hug - Run 5 - exec157033153,hug,other gestures,90,1.08612,4.6,208.954
+2026-11-13|reject - Run 5 - exec157033154,reject,reject,101,3.28498,16,233.632
+2026-11-13|shake hand - Run 5 - exec157033155,shake hand,other gestures,99,0.047917,2,127.103
+2026-11-13|hands up - Run 5 - exec157033156,hands up,other gestures,100,0.271893,2,160.217
+2026-11-18|Arm\Hands Up - Run 3,hands up,other gestures,101,0.265261,2,166.22
+2026-11-18|Arm\Hands Up - Run 2,hands up,other gestures,101,0.262998,2,166.253
+2026-11-18|Arm\Hands Up - Run 1,hands up,other gestures,100,0.308821,2,167.753
+2026-11-18|Arm\Heart - Run 3,heart,other gestures,98,2.76512,4.93333,230.199
+2026-11-18|Arm\Heart - Run 2,heart,other gestures,91,2.63446,4.13333,239.129
+2026-11-18|Arm\Heart - Run 1,heart,other gestures,89,2.13411,4.86667,229.778
+2026-11-18|Arm\Hug - Run 3,hug,other gestures,93,0.923112,5.2,208.423
+2026-11-18|Arm\Hug - Run 2,hug,other gestures,88,0.790989,4.4,203.809
+2026-11-18|Arm\Hug - Run 1,hug,other gestures,89,0.879289,4.93333,204.31
+2026-11-18|Arm\Reject - Run 3,reject,reject,100,3.15909,15,237.775
+2026-11-18|Arm\Reject - Run 2,reject,reject,101,2.90346,12.8667,234.335
+2026-11-18|Arm\Reject - Run 1,reject,reject,102,8.02884,22.8667,279.052
+2026-11-18|Arm\Shake Hand - Run 2,shake hand,other gestures,106,0.0724968,2,134.069
+2026-11-18|Arm\Shake Hand - Run 3,shake hand,other gestures,102,0.0821106,2,132.279
+2026-11-18|Arm\Shake Hand - Run 1,shake hand,other gestures,100,0.0690887,2,133.46

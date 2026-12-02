@@ -1,0 +1,41 @@
+﻿analysis,subset,statistic,value,ci_low,ci_high,ci_low_5000,ci_high_5000,n,unit
+"Eq. (5), reference fits (as 18_innovation_checks.py F2, f2_thermal_fit.csv)",arm joints (N5020),heating coefficient,0.0576501,,,,,1090,K/J
+"Eq. (5), reference fits (as 18_innovation_checks.py F2, f2_thermal_fit.csv)",arm joints (N5020),R2,0.926282,,,,,1090,
+"Eq. (5), reference fits (as 18_innovation_checks.py F2, f2_thermal_fit.csv)",arm joints (N5020),heat capacity (1 / heating coefficient),17.346,,,,,,J/K
+"Eq. (5), reference fits (as 18_innovation_checks.py F2, f2_thermal_fit.csv)",arm joints (N5020),mass of copper with this heat capacity,45.0546,,,,,,g
+"Eq. (5), reference fits (as 18_innovation_checks.py F2, f2_thermal_fit.csv)","waist motors, loss split equally",heating coefficient,0.0620432,,,,,218,K/J
+"Eq. (5), reference fits (as 18_innovation_checks.py F2, f2_thermal_fit.csv)","waist motors, loss split equally",R2,0.783495,,,,,218,
+"waist motors, Eq. (5) with the product term added with a free coefficient",waist motors,product term relative to the predicted size,1.07455,0.706883,1.27284,0.72668,1.28828,218,
+"waist motors, Eq. (5) with the product term added with a free coefficient",waist motors,heating coefficient,0.0668104,0.0624611,0.0714807,0.0624962,0.071439,218,K/J
+"waist motors, Eq. (5) with the product term added with a free coefficient",waist motors,R2,0.91087,,,,,218,
+"waist motors, Eq. (5) with the product term added with a free coefficient",waist motors,heating coefficient relative to that of the arm joints,1.15889,,,,,,
+"waist motors, Eq. (5) with the product term added with a free coefficient",waist motors,sign of the product term for the motor under the pitch index (from the data),1,,,,,,
+"waist, difference between the two motors (motor under the pitch index minus the other)",all segments,slope of the heating-rate difference against the signed product term,0.135473,,,,,109,K/J
+"waist, difference between the two motors (motor under the pitch index minus the other)",all segments,correlation,0.888398,,,,,109,
+"waist, difference between the two motors (motor under the pitch index minus the other)",all segments,expected slope: twice the heating coefficient,0.133621,,,,,,K/J
+"waist, difference between the two motors (motor under the pitch index minus the other)",all segments,slope against the predicted loss difference (twice the product term),0.0677366,,,,,109,K/J
+"waist, both motors of the two segments with the largest equal-split loss",2026-08-04|heart; 2026-08-04|xray,"heating rate, lowest of the four points",0.189126,,,,,4,K/s
+"waist, both motors of the two segments with the largest equal-split loss",2026-08-04|heart; 2026-08-04|xray,"heating rate, highest of the four points",1.1306,,,,,4,K/s
+"waist, both motors of the two segments with the largest equal-split loss",2026-08-04|heart; 2026-08-04|xray,"equal-split loss, lower of the two segments",11.0361,,,,,2,W
+"waist, both motors of the two segments with the largest equal-split loss",2026-08-04|heart; 2026-08-04|xray,"equal-split loss, higher of the two segments",11.095,,,,,2,W
+"waist, both motors of the two segments with the largest equal-split loss",2026-08-04|heart; 2026-08-04|xray,"single-motor loss, lowest of the four points",5.9541,,,,,4,W
+"waist, both motors of the two segments with the largest equal-split loss",2026-08-04|heart; 2026-08-04|xray,"single-motor loss, highest of the four points",16.118,,,,,4,W
+"waist, both motors of the two segments with the largest equal-split loss",2026-08-04|reject,equal-split loss of the next segment,8.65052,,,,,,W
+"ankle motors, mean temperature of a segment, robot B without locomotion",left ankle,correlation of the temperature difference with the predicted loss difference,0.968354,,,,,81,
+"ankle motors, mean temperature of a segment, robot B without locomotion",left ankle,slope of the temperature difference against the predicted loss difference,2.12243,,,,,81,K/W
+"ankle motors, mean temperature of a segment, robot B without locomotion",left ankle,sign of the product term for the motor under the pitch index (from the data),1,,,,,,
+"ankle motors, mean temperature of a segment, robot B without locomotion",right ankle,correlation of the temperature difference with the predicted loss difference,0.907178,,,,,81,
+"ankle motors, mean temperature of a segment, robot B without locomotion",right ankle,slope of the temperature difference against the predicted loss difference,1.85088,,,,,81,K/W
+"ankle motors, mean temperature of a segment, robot B without locomotion",right ankle,sign of the product term for the motor under the pitch index (from the data),-1,,,,,,
+"ankle motors, mean temperature of a segment, robot B without locomotion",four ankle motors,correlation of the mean temperature with the equal-split loss,0.697864,,,,,324,
+"ankle motors, mean temperature of a segment, robot B without locomotion",four ankle motors,correlation of the mean temperature with the single-motor loss,0.900469,,,,,324,
+"ankle motors, mean temperature of a segment, robot B without locomotion","left ankle, segments with a motor above 80 degC on average",number of segments,27,,,,,27,
+"ankle motors, mean temperature of a segment, robot B without locomotion","left ankle, segments with a motor above 80 degC on average",segments in which the motor under the pitch index is above the threshold,0,,,,,27,
+"ankle motors, mean temperature of a segment, robot B without locomotion","left ankle, segments with a motor above 80 degC on average",segments in which the motor under the roll index is above the threshold,27,,,,,27,
+"ankle motors, mean temperature of a segment, robot B without locomotion","left ankle, segments with a motor above 80 degC on average",mean loss of the hotter motor,18.9976,,,,,27,W
+"ankle motors, mean temperature of a segment, robot B without locomotion","left ankle, segments with a motor above 80 degC on average",mean loss of its partner,2.16878,,,,,27,W
+"ankle motors, mean temperature of a segment, robot B without locomotion","left ankle, segments with a motor above 80 degC on average",mean loss per motor under an equal split,10.5832,,,,,27,W
+"reject posture, most loaded arm joint of each segment",reject segments,mean copper loss,10.5751,,,,,13,W
+"reject posture, most loaded arm joint of each segment",reject segments,mean temperature rise,18.3038,,,,,13,K
+"reject posture, most loaded arm joint of each segment",reject segments,mean time between the two windows,29.2811,,,,,13,s
+"reject posture, most loaded arm joint of each segment",reject segments,mean heating rate,0.625944,,,,,13,K/s

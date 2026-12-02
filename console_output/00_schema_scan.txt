@@ -1,0 +1,65 @@
+$ python analysis/00_schema_scan.py .
+
+frames: {'2026-08-04_robotA_arm_gestures_and_squat': 2044, '2026-11-06_robotB_locomotion': 2509, '2026-11-11_robotB_arm_gestures': 6817, '2026-11-13_robotB_arm_gestures_two_procedures': 10791, '2026-11-18_robotB_arm_and_locomotion': 7620}
+bad lines: {}
+path | 2026-08-04 | 2026-11-06 | 2026-11-11 | 2026-11-13 | 2026-11-18
+/arm_action_state :NoneType | 3 | all | 2428 | 4137 | 4173
+/arm_action_state/json/holding :bool | 2041 | 0 | 4389 | 6654 | 3447
+/arm_action_state/json/id :int | 2041 | 0 | 4389 | 6654 | 3447
+/arm_action_state/json/name :str | 2041 | 0 | 4389 | 6654 | 3447
+/arm_action_state/raw :str | 2041 | 0 | 4389 | 6654 | 3447
+/arm_action_state/timestamp :float | 2041 | 0 | 4389 | 6654 | 3447
+/arm_action_state_age_seconds :NoneType | 3 | all | 2428 | 4137 | 4173
+/arm_action_state_age_seconds :float | 2041 | 0 | 4389 | 6654 | 3447
+/bms/current_a :float | all | all | all | all | all
+/bms/current_raw :int | all | all | all | all | all
+/bms/pack_power_w :float | all | all | all | all | all
+/bms/soc_percent :float | all | all | all | all | all
+/bms/soh_percent :float | all | all | all | all | all
+/bms/temperature_raw :list12 | all | all | all | all | all
+/bms/voltage_raw :list3 | all | all | all | all | all
+/bms/voltage_v :float | all | all | all | all | all
+/bms_age_seconds :float | all | all | all | all | all
+/fsm/code :int | all | all | all | all | all
+/fsm/error :NoneType | all | all | all | all | all
+/fsm/id :int | all | all | all | all | all
+/fsm/ok :bool | all | all | all | all | all
+/lowstate/max_motor_temperature :float | 0 | all | all | all | all
+/lowstate/max_motor_temperature :int | all | 0 | 0 | 0 | 0
+/lowstate/max_motor_temperature_joint :str | all | all | all | all | all
+/lowstate/mechanical_power_abs_sum_w :float | all | all | all | all | all
+/lowstate/mechanical_power_sum_w :float | all | all | all | all | all
+/lowstate/mode_machine :int | all | all | all | all | all
+/lowstate/mode_pr :int | all | all | all | all | all
+/lowstate/motors[]/ddq :float | 0 | all | all | all | all
+/lowstate/motors[]/dq :float | all | all | all | all | all
+/lowstate/motors[]/motorstate_raw :int | all | all | all | all | all
+/lowstate/motors[]/name :str | all | all | all | all | all
+/lowstate/motors[]/q :float | 0 | all | all | all | all
+/lowstate/motors[]/sensor_raw :list2 | all | all | all | all | all
+/lowstate/motors[]/tau_est :float | all | all | all | all | all
+/lowstate/motors[]/temperature :float | 0 | all | all | all | all
+/lowstate/motors[]/temperature :int | all | 0 | 0 | 0 | 0
+/lowstate/motors[]/vol :float | all | all | all | all | all
+/lowstate/tick :int | all | all | all | all | all
+/lowstate_age_seconds :float | all | all | all | all | all
+/lowstate_timestamp :float | all | all | all | all | all
+/mainboard :NoneType | 0 | 0 | 0 | 0 | 1
+/mainboard/fan_state_raw :list6 | all | all | all | all | 7619
+/mainboard/state_raw :list6 | all | all | all | all | 7619
+/mainboard/temperature_raw :list6 | all | all | all | all | 7619
+/mainboard/value_raw :list6 | all | all | all | all | 7619
+/mainboard_age_seconds :NoneType | 0 | 0 | 0 | 0 | 1
+/mainboard_age_seconds :float | all | all | all | all | 7619
+/monitor_state :str | all | all | all | all | all
+/network_interface :str | all | all | all | all | all
+/profile :NoneType | 32 | 367 | 632 | 1039 | 691
+/profile :str | 2012 | 2142 | 6185 | 9752 | 6929
+/secondary_imu :NoneType | 0 | 1 | 0 | 0 | 0
+/secondary_imu/accelerometer :list3 | all | 2508 | all | all | all
+/secondary_imu/gyroscope :list3 | all | 2508 | all | all | all
+/secondary_imu/rpy :list3 | all | 2508 | all | all | all
+/secondary_imu/temperature :int | all | 2508 | all | all | all
+/secondary_imu_age_seconds :NoneType | 0 | 1 | 0 | 0 | 0
+/secondary_imu_age_seconds :float | all | 2508 | all | all | all
+/time_unix :float | all | all | all | all | all

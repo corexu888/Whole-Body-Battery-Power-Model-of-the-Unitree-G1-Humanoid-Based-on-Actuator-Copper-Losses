@@ -1,0 +1,13 @@
+﻿source,window_limits,grouped_by,group,segments,duration_s,mean_power_W,energy_J,mean_absolute_error_J,mean_absolute_error_pct,bias_J,bias_pct,largest_error_pct,mean_absolute_error_pct_of_energy_above_constant_term,equal_weights_mean_absolute_error_pct,equal_weights_bias_pct
+Table S1,rounded to 0.1 s,motion,walk forward,6,8.533,212.385,1812.335,47.233,2.617,-5.8,-0.34,4.18,5.216,,
+Table S1,rounded to 0.1 s,motion,step in place,6,18.8,195.51,3675.538,61.947,1.68,-44.563,-1.197,2.61,3.656,,
+Table S1,rounded to 0.1 s,motion,turn around,6,2.783,203.225,565.74,16.698,3.015,14.055,2.208,5.79,6.338,,
+Table S1,rounded to 0.1 s,all,all,18,10.039,203.707,2017.871,41.959,2.437,-12.103,0.224,5.79,5.07,,
+Table S1,rounded to 0.1 s,session,session 2,9,10.167,203.776,2036.264,39.382,2.274,-15.591,-0.146,5.79,4.713,,
+Table S1,rounded to 0.1 s,session,session 9,9,9.911,203.637,1999.478,44.537,2.6,-8.614,0.593,4.13,5.427,,
+telemetry,not rounded,motion,walk forward,6,8.51,212.986,1812.334,47.235,2.617,-5.802,-0.341,4.179,5.2,2.761,-0.415
+telemetry,not rounded,motion,step in place,6,18.815,195.354,3675.541,61.946,1.68,-44.562,-1.197,2.611,3.66,1.885,-1.462
+telemetry,not rounded,motion,turn around,6,2.776,204.531,565.741,16.698,3.014,14.056,2.209,5.791,6.295,3.019,1.971
+telemetry,not rounded,all,all,18,10.033,204.29,2017.872,41.96,2.437,-12.103,0.223,5.791,5.052,2.555,0.031
+telemetry,not rounded,session,session 2,9,10.163,203.776,2036.265,39.383,2.274,-15.591,-0.146,5.791,4.713,2.767,-0.324
+telemetry,not rounded,session,session 9,9,9.903,204.805,1999.479,44.536,2.6,-8.614,0.592,4.13,5.39,2.343,0.387

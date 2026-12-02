@@ -1,0 +1,84 @@
+$ python analysis/39_model_statistics.py .
+
+rows of the fit: 5840, segments: 111, sessions: 9
+coefficients refitted here against g1_power_model_v2.json: largest relative difference 1.2e-14
+
+== A. terminal power p_j = b_g tau_j^2 k_j + tau_j dq_j at the fitted coefficients (Section 2.4) ==
+check: sum of the copper terms over the joints against the regressors of the fit, largest difference 5.7e-14 W
+mean_power_at_negative_terminals_W: -min(p_j, 0) summed over the joints of a frame, averaged over all frames of the class; mean_braking_mechanical_power_W: the same for tau_j dq_j
+    motion  segments  frames  joint_frames  braking_joint_frames  braking_positive  share_positive_%  negative_terminals  frames_neg_%  mean_power_at_negative_terminals_W  mean_power_per_negative_terminal_W  mean_braking_mechanical_power_W
+locomotion        21    4674        135546                 56305             42992            76.356               13313        75.396                               3.581                               1.257                            9.115
+ elsewhere        91   24968        724072                295800            273493            92.459               22307        51.438                               0.138                               0.155                            0.787
+locomotion        21     909         26361                 10883              8196            75.310                2687        75.798                               3.790                               1.282                            9.445
+ elsewhere        90    4931        142999                 58193             53772            92.403                4421        50.679                               0.148                               0.165                            0.816
+rows 1-2: all frames outside the damping state (main result); rows 3-4: frames that are rows of the fit (fresh BMS sample)
+
+== B. parallel joints scaled with the mean temperature factor of their two motors (Section 2.4) ==
+                                            quantity                        name          label  proposed  pair_mean_temperature  difference  relative_change_percent
+                                         coefficient                       const         P0 (W)  105.8041               105.8102      0.0061                   0.0057
+                                         coefficient                 cu_N7520_14  b, N7520-14.3    0.0220                 0.0213     -0.0007                  -3.2591
+                                         coefficient                 cu_N7520_22  b, N7520-22.5    0.0267                 0.0268      0.0001                   0.3500
+                                         coefficient              cu_ankle_pitch b, ankle pitch    0.0786                 0.0784     -0.0001                  -0.1903
+                                         coefficient               cu_ankle_roll  b, ankle roll    0.2712                 0.2701     -0.0011                  -0.4204
+                                         coefficient               cu_waist_roll  b, waist roll    0.2321                 0.2367      0.0046                   1.9934
+                                         coefficient              cu_waist_pitch b, waist pitch    0.0856                 0.0863      0.0007                   0.8486
+                                         coefficient                cu_N5020_arm   b, N5020 arm    0.3242                 0.3241     -0.0002                  -0.0468
+                                         coefficient                    cu_W4010       b, W4010    0.7726                 0.7750      0.0024                   0.3071
+                                         coefficient                    mech_neg            eta    0.6485                 0.6465     -0.0020                  -0.3034
+held-out segment-mean error, mean absolute error (W)            held-out session   111 segments    1.6543                 1.6657      0.0113                      NaN
+      held-out segment-mean error, largest error (W)            held-out session   111 segments    5.7939                 5.7936     -0.0004                      NaN
+held-out segment-mean error, mean absolute error (W)       held-out action class   111 segments    2.1302                 2.1410      0.0108                      NaN
+      held-out segment-mean error, largest error (W)       held-out action class   111 segments    6.5150                 6.5289      0.0139                      NaN
+held-out segment-mean error, mean absolute error (W)     no gestures -> gestures    76 segments    4.6014                 4.6329      0.0315                      NaN
+      held-out segment-mean error, largest error (W)     no gestures -> gestures    76 segments   11.4896                11.6152      0.1256                      NaN
+held-out segment-mean error, mean absolute error (W) no locomotion -> locomotion    21 segments    2.5373                 2.5626      0.0253                      NaN
+      held-out segment-mean error, largest error (W) no locomotion -> locomotion    21 segments    5.4858                 5.7126      0.2267                      NaN
+largest change of a coefficient: 3.26% (cu_N7520_14); largest change of a mean absolute error: 0.031 W (no gestures -> gestures); of a largest error: 0.227 W (no locomotion -> locomotion)
+
+== C. correlation between the copper-loss regressors over the rows of the fit, and variance inflation factors (Section 3.1) ==
+                r_cu_N7520_14  r_cu_N7520_22  r_cu_ankle_pitch  r_cu_ankle_roll  r_cu_waist_roll  r_cu_waist_pitch  r_cu_N5020_arm  r_cu_W4010  variance_inflation_factor
+regressor                                                                                                                                                                
+cu_N7520_14              1.00           0.48              0.25             0.29            -0.02              0.77            0.53        0.23                      12.55
+cu_N7520_22              0.48           1.00             -0.18             0.41             0.46             -0.08           -0.05       -0.10                       5.20
+cu_ankle_pitch           0.25          -0.18              1.00             0.21            -0.32              0.39            0.27        0.06                       1.47
+cu_ankle_roll            0.29           0.41              0.21             1.00             0.13             -0.02            0.05        0.02                       1.46
+cu_waist_roll           -0.02           0.46             -0.32             0.13             1.00             -0.29           -0.33       -0.22                       1.52
+cu_waist_pitch           0.77          -0.08              0.39            -0.02            -0.29              1.00            0.56        0.19                      10.07
+cu_N5020_arm             0.53          -0.05              0.27             0.05            -0.33              0.56            1.00        0.83                       7.95
+cu_W4010                 0.23          -0.10              0.06             0.02            -0.22              0.19            0.83        1.00                       5.75
+   |r| > 0.6: cu_N7520_14 ~ cu_waist_pitch: r = 0.775, variance inflation factors 12.55 and 10.07
+   |r| > 0.6: cu_N5020_arm ~ cu_W4010: r = 0.834, variance inflation factors 7.95 and 5.75
+   r(N7520_14, N7520_22) = 0.484
+
+== D. range of the mean BMS power of a segment and share of P0 (Section 3.1, Abstract) ==
+                                              mean_taken_over  segments  lowest_segment_mean_W  highest_segment_mean_W  P0_W  P0_share_lowest_percent  P0_share_highest_percent                       segment_with_lowest_mean                 segment_with_highest_mean
+                                    all frames of the segment       112                 117.55                  187.95 105.8                    56.30                     90.01 2026-11-13|stand still - Run 5 - exec157033157 2026-11-13|reject - Run 1 - exec157032925
+                         all frames outside the damping state       112                 117.55                  187.95 105.8                    56.30                     90.01 2026-11-13|stand still - Run 5 - exec157033157 2026-11-13|reject - Run 1 - exec157032925
+rows of the fit (frames with a fresh BMS sample, Section 2.7)       111                 117.66                  189.64 105.8                    55.79                     89.93 2026-11-13|stand still - Run 5 - exec157033157 2026-11-13|reject - Run 1 - exec157032925
+
+== E. damping state (not used for fitting): BMS power against the proposed model, per robot (Section 3.1) ==
+measured_W, model_W: fresh BMS samples in the damping state, model output passed through the sensor response (as in 17_finalize_v2.py)
+*_all_frames_*: every frame in the damping state, model output of the frame itself; for robot B these frames follow an aborted hold and the BMS reading still contains it
+       segments  bms_samples  measured_W  model_W  measured_minus_model_W  frames  measured_all_frames_W  model_all_frames_W                                 segment
+robot                                                                                                                                                               
+A             1           21      107.19   105.86                    1.33     102                 107.19              106.24                        2026-08-04|squat
+B             1            7      115.17   114.93                    0.25      37                 123.44              105.92  2026-11-13|hug - Run 1 - exec157032846
+
+== F. Table 3: change without the temperature factor, and widening of the intervals when sessions are resampled (Section 3.1) ==
+                   value  value_kj1  change_%  segments_lo  segments_hi  sessions_lo  sessions_hi  width_ratio  in_seg  in_ses     refit  refit_kj1
+parameter                                                                                                                                          
+const           105.8041   105.6949   -0.1032     105.0989     106.6297     103.8253     107.4856       2.3911       1       1  105.8041   105.6949
+cu_N7520_14       0.0220     0.0232    5.3072       0.0090       0.0330       0.0056       0.0360       1.2640       1       1    0.0220     0.0232
+cu_N7520_22       0.0267     0.0268    0.2199       0.0247       0.0294       0.0234       0.0309       1.5931       1       1    0.0267     0.0268
+cu_ankle_pitch    0.0786     0.0787    0.1149       0.0760       0.0809       0.0717       0.0837       2.4237       1       1    0.0786     0.0787
+cu_ankle_roll     0.2712     0.2677   -1.3121       0.2193       0.3166       0.1755       0.3775       2.0760       1       1    0.2712     0.2677
+cu_waist_roll     0.2321     0.2425    4.4867       0.1594       0.3055       0.1743       0.3041       0.8891       1       1    0.2321     0.2425
+cu_waist_pitch    0.0856     0.0882    3.0844       0.0761       0.0975       0.0742       0.1035       1.3667       1       1    0.0856     0.0882
+cu_N5020_arm      0.3242     0.3259    0.5175       0.3055       0.3371       0.3051       0.3448       1.2538       1       1    0.3242     0.3259
+cu_W4010          0.7726     0.8728   12.9728       0.6449       0.9460       0.5535       0.9641       1.3636       1       1    0.7726     0.8728
+mech_neg          0.6485     0.6508    0.3479       0.4304       0.7870       0.4033       0.8934       1.3748       1       1    0.6485     0.6508
+stored values against the refits here, largest relative difference: with factor 1.5e-04 (v2_coef_table.csv holds five decimals), without factor 2.0e-14
+change without the temperature factor: largest +13.0% (cu_W4010); all others within 5.3% (largest: cu_N7520_14 +5.3%)
+   between the two refits of this script instead of the five-decimal values of v2_coef_table.csv: all others within 5.32% (stored: 5.31%)
+interval width, sessions over segments: smallest 0.89 (cu_waist_roll); all others 1.25 (cu_N5020_arm) to 2.42 (cu_ankle_pitch)
+   copied from column width_ratio of rev_coef_session_bootstrap.csv; a ratio formed from the five-decimal interval ends differs by up to 0.0021

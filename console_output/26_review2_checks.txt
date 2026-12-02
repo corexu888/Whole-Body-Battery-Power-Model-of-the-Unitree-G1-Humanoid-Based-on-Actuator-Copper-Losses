@@ -1,0 +1,101 @@
+$ python analysis/26_review2_checks.py .
+
+== A. standing before and after a gesture in the same segment (robot B; arms down and quiet in both windows) ==
+gesture segments of robot B with a pre-motion standing window: 67; stance before the motion: {'shallow': 45, 'deep': 22}; stance during the hold: {'deep': {'deep': 9, 'shallow': 0}, 'shallow': {'deep': 13, 'shallow': 45}}
+        transition  n  sessions  P_before  P_after     dP  dP_lo  dP_hi  d_model  ankle_before  ankle_after  d_knee  d_T_ankle
+      deep -> deep  1         1    146.33   134.85 -11.48    NaN    NaN   -12.94        -16.13       -11.58   -6.50      -3.12
+   deep -> shallow  3         2    150.86   126.03 -24.83 -33.23 -16.43   -25.89        -16.26       -10.49   -6.00      -0.99
+   shallow -> deep  1         1    125.03   130.02   4.99    NaN    NaN     4.94        -11.17       -13.35    3.84       5.36
+shallow -> shallow 18         2    121.50   123.90   2.40   0.67   4.13     2.28         -7.80        -7.77    0.33       2.36
+supplement table: 23 segments in the paired stance set
+
+== B. temperature reference taken at mid-hold instead of segment start ==
+                 n  shift_W  shift_max  hottest_arm_rise_K  power_second_half
+set                                                                          
+other gestures  62     0.73       2.77                3.66             181.40
+reject          13     3.19       8.03               13.67             237.58
+
+== C. BMS - main-board offset per segment against candidate causes ==
+  main-board temperature columns: 6; non-constant: ['mb_temperature0']; range 0.0-57.0
+  fan state columns: 6; non-constant: []; range 0.0-0.0
+  BMS temperature columns: 12; non-constant: ['bmsT0', 'bmsT1', 'bmsT2', 'bmsT3']; range 0.0-39.0
+per session:
+     robot    off      V    soc       P    mbT   bmsT  uptime_min   Tmot
+boot                                                                    
+0        A  11.03  48.99  55.28  164.09  54.92  27.69       47.30  43.70
+1        B   9.05  51.09  74.43  168.84  51.86  35.38       46.28  47.82
+2        B  19.76  52.30  85.35  147.94  47.43  29.27       20.16  41.43
+3        B  21.02  50.23  67.00  132.27  51.91  35.12       62.49  47.28
+4        B  24.48  52.01  82.77  168.07  45.34  25.32       20.32  41.23
+5        B  19.09  52.22  86.11  159.91  49.31  27.01       22.24  46.20
+6        B  21.97  50.88  73.48  141.80  51.41  30.58       11.68  46.06
+7        B  19.38  52.31  94.98  144.10  48.83  27.57       26.29  43.93
+8        B  18.25  52.00  92.11  159.13  48.71  30.56       33.17  43.10
+correlation of the offset with each quantity:  between sessions (n=9)   within session (n=111 segments)
+   V            +0.47   -0.48
+   soc          +0.42   -0.50
+   P            -0.47   +0.02
+   mbT          -0.67   +0.16
+   bmsT         -0.37   +0.56
+   uptime_min   -0.51   +0.51
+   Tmot         -0.36   +0.38
+offset sd between sessions 5.02 W; within session 0.77 W; robot A 11.0 W, robot B 9.0-24.5 W
+pack voltage 47.7-52.9 V, state of charge 46-98 % (all frames)
+
+== D. held-out segment error of the proposed model against operating conditions ==
+   error vs P          slope -0.0347 W per unit (95% -0.0562 to -0.0133), r = -0.29
+   error vs V          slope -0.2161 W per unit (95% -0.6160 to +0.1838), r = -0.10
+   error vs soc        slope -0.0036 W per unit (95% -0.0394 to +0.0322), r = -0.02
+   error vs uptime_min slope +0.0290 W per unit (95% +0.0019 to +0.0560), r = +0.20
+   error vs Tmot       slope +0.3241 W per unit (95% +0.1706 to +0.4775), r = +0.37
+per-sample bias by measured power: below 150 W +0.50, 150-200 W +0.69, 200-250 W -2.83, above 250 W -3.14 W (n above 250 W: 87)
+per-sample bias above 250 W, non-locomotion rows only: +0.19 W (n = 82)
+
+== E. model variants (segment-mean error on held-out data, W) ==
+                                                 model  session_mae  session_max  action_mae  action_max  nogesture_mae       P0  mech_neg  netneg  x_ankle  x_waist  abs_leg  abs_waist  abs_arm  i2  lvl_arm  lvl_ankle  lvl_other
+                                    v2 as in the draft       1.6543       5.7939      2.1302      6.5150         4.6014 105.8041    0.6485     NaN      NaN      NaN      NaN        NaN      NaN NaN      NaN        NaN        NaN
+braking applied to the summed joint power (common bus)       1.6559       5.9639      2.1486      6.2593         9.0915 104.6439       NaN  0.6425      NaN      NaN      NaN        NaN      NaN NaN      NaN        NaN        NaN
+   parallel joints: mean temperature of the two motors       1.6657       5.7936      2.1410      6.5289         4.6329 105.8102    0.6465     NaN      NaN      NaN      NaN        NaN      NaN NaN      NaN        NaN        NaN
+       + cross terms tau_pitch*tau_roll (ankle, waist)       1.7509       6.2225      2.1685      6.5987         4.4856 105.7521       NaN     NaN  -0.0126  -0.0191      NaN        NaN      NaN NaN      NaN        NaN        NaN
+                     + |tau| terms (legs, waist, arms)       1.5524       5.5747      2.2600      8.9394         4.7077 103.6772       NaN     NaN      NaN      NaN    0.024     0.4328      0.0 NaN      NaN        NaN        NaN
+                           + bus resistance term (I^2)       1.6543       5.7939      2.1302      6.5150         4.6014 105.8041       NaN     NaN      NaN      NaN      NaN        NaN      NaN 0.0      NaN        NaN        NaN
+        + absolute temperature level terms (free sign)       1.6663       6.3358      2.1383      8.2208         3.0155 105.8182       NaN     NaN      NaN      NaN      NaN        NaN      NaN NaN  -0.0055      0.001     0.0027
+largest change of a coefficient with pair-mean temperatures: 0.0061 (relative 3.26%)
+implied coefficient of the temperature level (1/K; copper would be +0.0039), 95% by session bootstrap:
+           estimate      lo      hi
+lvl_arm     -0.0055 -0.0199  0.0054
+lvl_ankle    0.0010 -0.0030  0.0068
+lvl_other    0.0027 -0.0218  0.0116
+segment-start temperature range (C): arm motors 36-53, ankle motors 41-102, other leg and waist motors 32-58
+
+== F. net hold power by gesture with the temperature factor included (W) ==
+              meas   arms  waist   legs  total_without_factor   total   n  shortfall  shortfall_without_factor
+action                                                                                                        
+shake hand    8.79  10.11   1.15  -1.33                  9.89    9.93  13      -1.14                     -1.10
+high five    21.61  12.32   6.62   2.79                 21.33   21.72   4      -0.11                      0.28
+hands up     42.84  14.41  11.11  16.03                 41.19   41.55  14       1.29                      1.65
+xray         54.46  13.47  23.90  18.17                 54.23   55.55   4      -1.09                      0.23
+hug          78.12  36.93  15.23  26.49                 77.67   78.65  13      -0.53                      0.45
+heart        80.46  19.40  31.70  29.26                 78.58   80.35  13       0.10                      1.88
+reject      107.57  85.79  11.85   9.87                103.96  107.52  13       0.05                      3.61
+all 74 segments: measured 60.52, model with factor 60.60, without factor 59.33 W; reject per segment: min 52.6, max 153.2 W
+
+== G. excitation of each coefficient group (all non-damping frames) ==
+             joints  tau_rms  tau_p99  tau_max  dq_rms  dq_p99  dq_max  copper_mean_W  copper_p99_W
+group                                                                                              
+N7520_14          5     4.45    14.68    34.19    0.19    0.95    5.29           2.18         10.71
+N7520_22          4     8.94    31.93    49.22    0.40    1.98    7.81           8.54         55.97
+ankle_pitch       2     9.51    18.87    44.92    0.18    0.84    4.66          14.23         50.08
+ankle_roll        2     2.58     6.55    12.70    0.17    0.71    4.85           3.61         17.34
+waist_roll        1     1.87     4.71    12.99    0.10    0.52    2.06           0.81          5.16
+waist_pitch       1     7.26    21.39    23.03    0.08    0.32    2.27           4.52         39.15
+N5020_arm        10     1.80     6.00    15.62    0.23    1.21    4.93          10.56         77.01
+W4010             4     0.59     2.88     6.12    0.14    0.66    3.78           1.07         18.69
+
+== I. details ==
+Figure 7b: deep-stance points with less than 3 W per ankle motor:
+                                n       P     qa  ankW   ankT robot action  boot
+segid                                                                           
+2026-11-18|Arm\Heart - Run 1  170  126.81 -11.73  1.62  48.33     B  heart     7
+   2026-11-18|Arm\Heart - Run 1: ankle angle first third -11.2 deg, last third -12.8 deg; ankle pitch torque first third 2.9, last third 2.7 N*m
+standing phases used in Figure 7: 102 segments, by action: {'hands up': 14, 'hug': 13, 'stand still': 13, 'heart': 12, 'reject': 12, 'shake hand': 12, 'turn around': 9, 'step in place': 6, 'walk forward': 5, 'high five': 3, 'xray': 3}

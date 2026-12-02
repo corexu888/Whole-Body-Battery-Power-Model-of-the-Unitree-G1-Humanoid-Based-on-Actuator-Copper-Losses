@@ -1,0 +1,107 @@
+$ python analysis/18_innovation_checks.py . F1 F2 F3 F4
+
+{'model': 'physics v2 (10 parameters)', 'session_mae': np.float64(1.6543313012911336), 'session_max': np.float64(5.7939461529629614), 'action_mae': np.float64(2.130187856730676), 'action_max': np.float64(6.515004846205947), 'worst_action': 'reject -5.4', 'nogest_mae': np.float64(4.601366007501355), 'nogest_max': np.float64(11.489572120608974), 'noloco_mae': np.float64(2.537306883462134), 'noloco_max': np.float64(5.4858455040489496), 'BtoA_mae': np.float64(2.3268380567185667), 'BtoA_max': np.float64(3.9120132365624336), 'sec': 0.09888219833374023}
+{'model': 'physics, tied coefficients only', 'session_mae': np.float64(1.6433123018384386), 'session_max': np.float64(5.900641103963051), 'action_mae': np.float64(2.207641011099243), 'action_max': np.float64(7.558520723722501), 'worst_action': 'reject -6.2', 'nogest_mae': np.float64(4.728271000807825), 'nogest_max': np.float64(12.161101142747572), 'noloco_mae': np.float64(2.5439825486086436), 'noloco_max': np.float64(5.6863645122569375), 'BtoA_mae': np.float64(2.277057417730541), 'BtoA_max': np.float64(4.243927658975644), 'sec': 0.06004786491394043}
+{'model': 'physics v1 (18 parameters)', 'session_mae': np.float64(1.5954378592603686), 'session_max': np.float64(6.5808496792092885), 'action_mae': np.float64(2.929002384114132), 'action_max': np.float64(14.757996615014005), 'worst_action': 'reject +10.2', 'nogest_mae': np.float64(11.67270893347734), 'nogest_max': np.float64(42.44558422699797), 'noloco_mae': np.float64(2.285622894547429), 'noloco_max': np.float64(5.571330315604137), 'BtoA_mae': np.float64(2.5798182573052206), 'BtoA_max': np.float64(4.909471005175807), 'sec': 0.1072683334350586}
+{'model': 'ridge, 116 per-joint features', 'session_mae': np.float64(1.9422929884446216), 'session_max': np.float64(8.111334842802219), 'action_mae': np.float64(2.2766083681053133), 'action_max': np.float64(8.720785934040478), 'worst_action': 'step in place -6.3', 'nogest_mae': np.float64(37.066833787478124), 'nogest_max': np.float64(207.16407138425149), 'noloco_mae': np.float64(6.41701360492358), 'noloco_max': np.float64(14.798133944098362), 'BtoA_mae': np.float64(4.470928994318319), 'BtoA_max': np.float64(6.511410507811184), 'sec': 1.4251408576965332}
+{'model': 'random forest', 'session_mae': np.float64(4.287350204764968), 'session_max': np.float64(65.74546631889673), 'action_mae': np.float64(7.23515519485883), 'action_max': np.float64(50.95671203740063), 'worst_action': 'reject -20.5', 'nogest_mae': np.float64(15.524603120513571), 'nogest_max': np.float64(44.63042461087008), 'noloco_mae': np.float64(23.464098178517883), 'noloco_max': np.float64(38.595790569284624), 'BtoA_mae': np.float64(13.972662310473552), 'BtoA_max': np.float64(65.7454663188968), 'sec': 78.04511451721191}
+{'model': 'gradient boosting', 'session_mae': np.float64(3.604233889832203), 'session_max': np.float64(25.138386224939058), 'action_mae': np.float64(6.386494464470319), 'action_max': np.float64(35.43644898272512), 'worst_action': 'reject -20.4', 'nogest_mae': np.float64(16.35610360309451), 'nogest_max': np.float64(45.21791759285366), 'noloco_mae': np.float64(16.05586034575743), 'noloco_max': np.float64(34.07154557769611), 'BtoA_mae': np.float64(9.141882359463702), 'BtoA_max': np.float64(25.138386224939058), 'sec': 19.16610836982727}
+{'model': 'MLP 64-64', 'session_mae': np.float64(5.351211486263032), 'session_max': np.float64(28.826928992283957), 'action_mae': np.float64(72.36362424699745), 'action_max': np.float64(664.9534797165785), 'worst_action': 'reject +529.0', 'nogest_mae': np.float64(267.3115303402534), 'nogest_max': np.float64(1567.626904259201), 'noloco_mae': np.float64(381.29698694710777), 'noloco_max': np.float64(504.2736106184491), 'BtoA_mae': np.float64(11.975977085268994), 'BtoA_max': np.float64(28.826928992283957), 'sec': 100.54692697525024}
+
+== F1. segment-mean errors on held-out data (W): session / action class / no gestures->gestures / no locomotion->locomotion / robot B->A ==
+                                 session_mae  session_max  action_mae  action_max        worst_action  nogest_mae  nogest_max  noloco_mae  noloco_max  BtoA_mae  BtoA_max     sec
+model                                                                                                                                                                            
+physics v2 (10 parameters)              1.65         5.79        2.13        6.52         reject -5.4        4.60       11.49        2.54        5.49      2.33      3.91    0.10
+physics, tied coefficients only         1.64         5.90        2.21        7.56         reject -6.2        4.73       12.16        2.54        5.69      2.28      4.24    0.06
+physics v1 (18 parameters)              1.60         6.58        2.93       14.76        reject +10.2       11.67       42.45        2.29        5.57      2.58      4.91    0.11
+ridge, 116 per-joint features           1.94         8.11        2.28        8.72  step in place -6.3       37.07      207.16        6.42       14.80      4.47      6.51    1.43
+random forest                           4.29        65.75        7.24       50.96        reject -20.5       15.52       44.63       23.46       38.60     13.97     65.75   78.05
+gradient boosting                       3.60        25.14        6.39       35.44        reject -20.4       16.36       45.22       16.06       34.07      9.14     25.14   19.17
+MLP 64-64                               5.35        28.83       72.36      664.95       reject +529.0      267.31     1567.63      381.30      504.27     11.98     28.83  100.55
+
+== F2. motor temperature rate within a segment vs copper loss of that joint (coefficients of the proposed model) ==
+temperature change within a segment (K): overall sd 2.77; share of joint-segments with |dT| >= 1 K: 39.1%
+                                n      r2  heat_K_per_J  heat_lo  heat_hi  C_th_J_per_K  cool_per_s  cool_lo  cool_hi   tau_th_s  T_env_eff  R_th_K_per_W  Pcu_max    T_max
+group                                                                                                                                                                      
+N5020_arm                    1090  0.9263        0.0577   0.0541   0.0610       17.3460      0.0013   0.0009   0.0019   741.5168    34.5248       42.7485  15.8492  62.4955
+N7520_14                      545  0.5906        0.0463   0.0431   0.0491       21.5778      0.0003  -0.0015   0.0022  3130.8098    19.4989      145.0941   2.4802  44.0000
+N7520_22                      436  0.5519        0.0246   0.0217   0.0267       40.5807      0.0069   0.0052   0.0086   144.5602    34.8907        3.5623  11.1017  52.2298
+W4010                         436  0.8571        0.1004   0.0866   0.1101        9.9571     -0.0009  -0.0016  -0.0001        NaN        NaN           NaN   3.4125  52.4203
+ankle (2 motors)              436  0.2087        0.0128   0.0080   0.0193       78.1022      0.0082   0.0051   0.0113   121.7401    50.8161        1.5587  13.3681  98.2865
+waist roll/pitch (2 motors)   218  0.7835        0.0620   0.0514   0.0677       16.1178      0.0031  -0.0071   0.0110   319.1207    33.3658       19.7993  11.0950  62.1976
+heating rate per joule, joint-segments with copper loss > 3 W, rate = a * Pcu + c:
+  N5020_arm                    a = 0.0596 K/J  (C_th 16.8 J/K)  r = 0.96  n = 101
+  N7520_22                     a = 0.0244 K/J  (C_th 40.9 J/K)  r = 0.60  n = 107
+  ankle (2 motors)             a = -0.0121 K/J  (C_th -82.8 J/K)  r = -0.16  n = 254
+  waist roll/pitch (2 motors)  a = 0.0583 K/J  (C_th 17.1 J/K)  r = 0.71  n = 58
+ankle motors, all segments: temperature level vs copper loss per motor: slope 2.56 K/W, intercept 43.6 C, r = 0.68, n = 436, Pcu 0.3-13.4 W, T 42-98 C
+ankle motors per power-on session (mean temperature, max, mean copper loss per motor):
+boot     0     1     2     3     4     5     6     7     8
+T     49.4  66.2  45.7  60.8  62.5  66.3  56.4  48.2  50.7
+Tmax  57.6  85.8  56.7  75.0  91.0  98.3  85.8  54.3  63.8
+Pcu    2.4   5.9   2.9   6.2   9.2   8.0   3.1   2.5   2.9
+reject, most loaded arm joint per segment: copper loss 10.6 W (mean), measured rise 18.3 K over 29 s -> 0.63 K/s
+
+== F3. standing: what determines the power? (quiet frames: sum|dq| < 0.5 rad/s, non-damping, 2 s blocks) ==
+blocks: 1189 (arms-down standing: 704, from 103 segments, 9 boots)
+arms-down standing: BMS power 111.1-172.2 W (sd 13.4); leg copper loss 5.9-62.7 W (sd 13.2)
+correlation with leg copper loss (arms-down standing blocks):
+P_bms              0.99
+legcu              1.00
+armcu              0.18
+waistcu           -0.34
+tau_ankle_pitch    0.90
+tau_knee           0.55
+tau_hip_pitch      0.51
+tau_hip_roll       0.75
+tau_ankle_roll    -0.41
+q_ankle_pitch     -0.95
+q_knee             0.82
+q_hip_pitch        0.61
+imu_pitch         -0.20
+imu_roll           0.03
+  leg copper loss ~ imu_pitch                                               R2 = 0.18  (n = 703 blocks)
+  leg copper loss ~ q_ankle_pitch                                           R2 = 0.91  (n = 703 blocks)
+  leg copper loss ~ q_knee                                                  R2 = 0.68  (n = 703 blocks)
+  leg copper loss ~ q_ankle_pitch + q_knee + q_hip_pitch                    R2 = 0.92  (n = 703 blocks)
+  leg copper loss ~ q_ankle_pitch + q_knee + q_hip_pitch + imu_pitch + imu_roll R2 = 0.93  (n = 703 blocks)
+  leg copper loss ~ tau_ankle_pitch                                         R2 = 0.81  (n = 703 blocks)
+arms-down standing frames: share of leg copper loss that is in the ankles: 69% (mean ankle 14.9 W of leg 21.5 W); knee+hip 6.7 W
+per power-on session, arms-down standing (mean over segments):
+            P   legcu  tau_ankle_pitch  q_ankle_pitch  q_knee  imu_pitch
+boot                                                                    
+0     141.652  17.662            1.368            NaN     NaN      0.671
+1     145.284  37.945           13.481         -0.269   0.319     -0.016
+2     124.047  14.423           -1.783         -0.141   0.276     -0.011
+3     132.390  28.398           11.534         -0.248   0.315      0.024
+4     154.014  42.220           14.204         -0.286   0.348     -0.026
+5     144.790  37.015           13.222         -0.271   0.330     -0.023
+6     120.502  13.079           -0.314         -0.147   0.264     -0.009
+7     121.583  12.536           -1.957         -0.142   0.277     -0.020
+8     118.754  10.136            3.177         -0.132   0.175      0.012
+arms-down standing frames by session and controller state (fsm, mode_machine):
+                          n        P  q_ankle_pitch  q_knee  tau_ankle_pitch   legcu
+boot fsm mode_machine                                                               
+0    706 5               13  121.045            NaN     NaN           -0.039   4.847
+1    802 5             1002  144.702         -0.265   0.314           13.194  37.212
+2    802 5             3653  124.271         -0.140   0.276           -1.854  14.497
+3    802 5              348  132.341         -0.248   0.315           11.537  28.409
+4    802 5             1204  152.567         -0.280   0.344           13.580  40.750
+5    802 5             3190  142.645         -0.261   0.322           12.384  34.658
+6    802 5             2151  121.130         -0.149   0.265           -0.020  13.548
+7    802 5             3478  121.781         -0.141   0.277           -2.066  12.616
+8    802 5              841  119.456         -0.134   0.177            3.435  10.787
+                          blocks  segments  boots        P   P_sd   legcu  q_ankle  q_knee  q_hip  tau_ankle
+stance                                                                                                      
+deep (ankle < -0.20 rad)     269        44      7  145.753  8.537  37.583   -0.272   0.331 -0.094     13.337
+shallow                      434        67      7  121.525  4.360  12.550   -0.138   0.263 -0.155     -1.456
+
+== F4. copper loss scaled by (1 + alpha * (T - Tref)) with the reported motor temperature; alpha is not fitted ==
+          reference  alpha  session_seg_mae  session_seg_max  session_bias_min  session_bias_max  rmse  action_seg_mae  action_seg_max  reject_hold_slope_W_per_10s  n_reject  other_hold_slope_W_per_10s  n_other
+              level  0.000            1.643            5.901            -3.968             5.262 6.551           2.208           7.559                        5.523        13                       1.418       62
+              level  0.002            1.710            6.472            -4.513             5.342 6.546           2.203           7.244                        2.666        13                       0.786       62
+              level  0.004            1.865            6.958            -5.022             5.488 6.593           2.225           7.165                        0.011        13                       0.194       62
+              level  0.006            2.123            7.516            -5.571             5.723 6.696           2.283           7.383                       -2.849        13                      -0.448       62
+rise within segment  0.002            1.643            5.849            -3.983             5.246 6.524           2.166           6.881                        2.688        13                       0.834       62
+rise within segment  0.004            1.654            5.794            -3.996             5.262 6.513           2.130           6.515                        0.044        13                       0.287       62
+rise within segment  0.006            1.668            5.727            -4.008             5.313 6.519           2.092           6.364                       -2.818        13                      -0.309       62

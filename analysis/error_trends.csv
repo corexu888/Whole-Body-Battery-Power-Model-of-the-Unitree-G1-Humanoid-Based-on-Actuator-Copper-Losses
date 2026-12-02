@@ -1,0 +1,12 @@
+﻿quoted_in,covariate,unit,segments,session_means,n_points,n_sessions,slope,correlation_r,standard_error,lo_independent_1.96se,hi_independent_1.96se,lo_independent_student_t,hi_independent_student_t,lo_sessions_resampled_500,hi_sessions_resampled_500,lo_sessions_all_resamples,hi_sessions_all_resamples
+Section 3.2,pack voltage,W/V,all segments,kept,111,9,-0.2161,-0.10092,0.20405,-0.61604,0.18384,-0.62052,0.18833,-2.01778,0.46968,-2.02305,0.46843
+Section 3.2,state of charge,W per %,all segments,kept,111,9,-0.00361,-0.01893,0.01827,-0.03941,0.03219,-0.03982,0.03259,-0.14656,0.04928,-0.14125,0.05144
+Section 3.2,measured mean power of the segment,W per W,all segments,kept,111,9,-0.03472,-0.29054,0.01095,-0.05619,-0.01325,-0.05643,-0.01301,-0.08225,-0.00489,-0.08571,-0.00559
+Section 3.2,mean motor temperature of the segment,W/K,all segments,kept,111,9,0.32406,0.36857,0.07829,0.17062,0.4775,0.1689,0.47922,0.07189,0.79115,0.07004,0.80575
+Section 3.5,mean motor temperature of the segment,W/K,all segments,one point per session,9,9,0.76487,0.74269,0.26066,0.25399,1.27576,0.14852,1.38122,,,,
+Section 3.5,mean motor temperature of the segment,W/K,all segments,removed,111,9,-0.17687,-0.11921,0.1411,-0.45343,0.09969,-0.45653,0.10279,-0.91634,0.1799,-0.83383,0.17348
+Section 3.5,mean motor temperature of the segment,W/K,all segments without sessions 4 and 5,kept,102,7,0.15499,0.2058,0.0737,0.01054,0.29944,0.00878,0.30121,-0.06529,0.34281,-0.06467,0.35368
+Section 3.5,mean motor temperature of the segment,W/K,locomotion segments,removed,21,2,-1.34965,-0.46507,0.58939,-2.50486,-0.19445,-2.58326,-0.11604,,,,
+not quoted,pack voltage,W/V,all segments,removed,111,9,-1.82954,-0.42977,0.36817,-2.55114,-1.10793,-2.55923,-1.09984,-2.85888,0.18263,-2.855,0.17734
+not quoted,state of charge,W per %,all segments,removed,111,9,-0.11847,-0.30994,0.03481,-0.1867,-0.05024,-0.18746,-0.04948,-0.32273,0.01933,-0.30677,0.01966
+not quoted,measured mean power of the segment,W per W,all segments,removed,111,9,-0.01893,-0.18077,0.00986,-0.03826,0.00041,-0.03848,0.00062,-0.07091,0.01123,-0.07663,0.01215

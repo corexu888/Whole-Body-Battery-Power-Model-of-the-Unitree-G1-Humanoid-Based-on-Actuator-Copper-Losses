@@ -1,0 +1,4 @@
+﻿variant,segments,arms,waist,legs,model_total,measured,share_of_measured,share_of_model_total,waist_minus_proposed,legs_minus_proposed
+"proposed model, all data",57,36.898,17.813,20.178,74.889,75.045,50.624,50.729,0.0,0.0
+"ratio of the N7520 coefficients fixed at 2.4757, all data",57,36.54,12.201,26.32,75.061,75.045,51.331,51.32,-5.612,6.143
+"ratio of the N7520 coefficients fixed at 1.55, all data",57,36.703,14.987,23.299,74.988,75.045,51.017,51.056,-2.826,3.121

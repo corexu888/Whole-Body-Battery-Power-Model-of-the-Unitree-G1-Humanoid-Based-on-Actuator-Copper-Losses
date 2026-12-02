@@ -1,0 +1,3 @@
+$ python analysis/38_figure1_schematic.py .
+
+saved fig1_platform_and_method

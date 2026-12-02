@@ -1,0 +1,60 @@
+$ python analysis_supplementary/33_offset_model_and_power_model_check.py . supplementary_tests
+
+== A1. computer load (test (i); four phase means; input power of the onboard computer as stated by the operator, not in the file) ==
+BMS power per W of computer input: +0.973 (95% +0.665 to +1.281, n = 4); intercept 93.7 W
+main-board power per W: +0.012 (95% -0.100 to +0.125, n = 4)
+offset per W: +0.960 (95% +0.734 to +1.187, n = 4); intercept 7.8 W
+BMS power expected at the default idle load of 11.5 W: 104.9 W
+
+== A2. cold restarts (test (ii); five power-ons, same pack) ==
+normal state (4 power-ons): BMS - MV0 0.214 V, main-board current 1.657 A, main-board power 85.6 W (sd 0.21), offset 20.1 W (sd 0.55)
+shifted state (1 power-on, no. [3]): BMS - MV0 -0.086 V, main-board current 1.851 A, main-board power 96.2 W, offset 10.2 W
+shifted minus normal: main-board voltage +0.299 V, current +0.195 A, power +10.6 W, offset -10.0 W; BMS power +0.64 W
+BMS power over the five power-ons: 105.2-106.4 W, mean 105.89, sd 0.45
+
+== A3. pack voltage (test (iv); one pack, five states of charge) ==
+pack voltage 49.97-52.68 V
+BMS power per V: -0.054 (95% -0.540 to +0.432, n = 5) W/V | BMS current per V: -0.041 (95% -0.052 to -0.031, n = 5) A/V (constant power of 106 W: -0.0400 A/V)
+main-board current per V: -0.001 (95% -0.008 to +0.007, n = 5) A/V (constant power of 85 W: -0.0321 A/V) | main-board power per V: +1.615 (95% +1.240 to +1.990, n = 5) W/V | offset per V: -1.669 (95% -1.980 to -1.359, n = 5) W/V
+
+== A4. battery packs (test (iii); three packs, same robot) ==
+ pack  V_bms  P_bms  P_mb    dP  dP_at_same_V
+  100  52.45 104.57 86.20 18.37         -0.83
+   98  52.21 106.14 86.47 19.67          0.07
+   95  52.03 110.30 85.52 24.78          4.87
+relative to the SOH-98 pack: BMS power {100: -1.57, 98: 0.0, 95: 4.16} W; offset at equal voltage {100: -0.9, 98: 0.0, 95: 4.8} W; main-board power {100: np.float64(-0.27), 98: np.float64(0.0), 95: np.float64(-0.94)} W
+offset of the SOH-98 pack in test (iii) against the line of test (iv) at the same voltage: +0.07 W
+
+== B. offset model from the tests alone (Eq. (S1)), against the robot-B sessions (Table S3; the observed offsets are column dP of analysis/offset_forensics_sessions.csv: means over the fresh BMS samples outside the damping state) ==
+ session       date  pack  pack_tested   state  V_bms    dP  pred   err
+       2 2026-11-06    98         True shifted  51.24  8.90 11.24  2.34
+       3 2026-11-11    92        False  normal  52.30 19.75 19.45 -0.30
+       4 2026-11-11    98         True  normal  50.23 21.03 22.92  1.89
+       5 2026-11-13    95         True  normal  52.00 24.54 24.77  0.23
+       6 2026-11-13    98         True  normal  52.20 19.18 19.62  0.44
+       7 2026-11-13    98         True  normal  50.91 21.90 21.78 -0.12
+       8 2026-11-18   100         True  normal  52.28 19.42 18.59 -0.84
+       9 2026-11-18   100         True  normal  52.04 18.13 19.00  0.88
+sessions with a tested pack (n = 7): observed offset 8.9-24.5 W (sd 4.9); mean absolute error of the prediction 0.96 W, largest 2.34 W, bias +0.69 W; share of the between-session variance explained 0.93
+   pack voltage only      mean absolute error 3.03 W, variance explained -0.23
+   pack voltage + pack    mean absolute error 2.39 W, variance explained -0.07
+   normal-state sessions with a tested pack only (n = 6): observed sd 2.3 W, mean absolute error 0.73 W, largest 1.89 W, variance explained 0.80
+terms of the offset model (Eq. (S1)): offset of the SOH-98 pack in the normal state at 52.0 V 19.96 W; per volt -1.67 W/V; pack {100: -0.9, 98: 0.0, 95: 4.8} W; shifted state -9.98 W
+session 3 used a pack that was not in test (iii) (SOH 92): observed 19.8 W, predicted without a pack term 19.5 W, difference +0.3 W
+
+== C1. constant term of the power model against the zero-torque BMS power ==
+pack SOH 95: 1 recordings, BMS power 110.3-110.3 W, mean 110.30 W (sd nan); minus the model constant 105.80 W: +4.50 W
+pack SOH 98: 11 recordings, BMS power 105.2-106.4 W, mean 105.90 W (sd 0.35); minus the model constant 105.80 W: +0.10 W
+pack SOH 100: 1 recordings, BMS power 104.6-104.6 W, mean 104.57 W (sd nan); minus the model constant 105.80 W: -1.24 W
+model constant 105.80 W (95% interval 105.1-106.6 W from resampling segments, 103.8-107.5 W from resampling sessions; main line)
+computer: BMS power at 8.5 / 17.5 / 28.5 / 8.8 W of stated input: [102.0, 109.3, 122.0, 103.0] W -> the constant term holds for the computer load of the test sessions and changes by 0.97 W per W (Eq. (S2))
+
+== C2. held-out session errors of the main line after a pack correction (predicted minus measured, W) ==
+check against the main-line table: per-session bias identical: True
+              correction  mae_segments  mae_sessions  largest  bias_s5  bias_s8  bias_s9  bias_min  bias_max
+        none (main line)          1.65          2.31     5.79    -4.01     0.74     0.20     -4.01      5.28
+        SOH-95 pack only          1.47          1.98     5.79     0.15     0.74     0.20     -1.78      5.28
+SOH-95 and SOH-100 packs          1.47          1.98     5.98     0.15    -0.83    -1.37     -1.78      5.28
+pack per session: {1: 99, 2: 98, 3: 92, 4: 98, 5: 95, 6: 98, 7: 98, 8: 100, 9: 100} | the correction adds the difference of the pack's zero-torque BMS power from that of the SOH-98 pack (test (iii)): {100: -1.57, 98: 0.0, 95: 4.16} W
+
+saved figures/figS1_zero_torque_tests

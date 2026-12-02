@@ -1,0 +1,68 @@
+$ python analysis_supplementary/32_n7520_coefficient.py .
+
+rows of the fit: 5840, segments 111, sessions 9
+
+== A. N7520-14.3 coefficient fixed at a value or at a ratio to the N7520-22.5 coefficient, the other parameters refitted (Supplementary Table S4, Note S2) ==
+segment-mean error on held-out data, mean absolute / largest (W); segments per split: session 111, action class 111, no gestures 76, no locomotion 21
+                                                        variant    session action class no gestures no locomotion  b N7520-14.3  b N7520-22.5  b waist pitch  RMSE in-sample
+                      proposed model, Eq. (2): coefficient free 1.65 / 5.8   2.13 / 6.5 4.60 / 11.5    2.54 / 5.5        0.0220        0.0267         0.0856           6.388
+ratio of the N7520 coefficients fixed at (22.5/14.3)^2 = 2.4757 1.71 / 7.5   2.08 / 7.5 3.54 / 10.2    2.45 / 4.8        0.0524        0.0212         0.0606           6.458
+                  ratio of the N7520 coefficients fixed at 1.55 1.67 / 6.4   2.09 / 6.4 4.39 / 11.6    2.48 / 5.0        0.0374        0.0241         0.0729           6.405
+                          N7520-14.3 coefficient fixed at 0.000 1.64 / 6.2   2.21 / 6.9  3.94 / 9.7    2.69 / 7.2        0.0000        0.0297         0.1037           6.422
+                          N7520-14.3 coefficient fixed at 0.011 1.65 / 6.0   2.16 / 6.7 4.32 / 10.7    2.62 / 6.4        0.0110        0.0282         0.0946           6.396
+                          N7520-14.3 coefficient fixed at 0.022 1.65 / 5.8   2.13 / 6.5 4.71 / 11.9    2.56 / 5.7        0.0220        0.0267         0.0856           6.388
+                          N7520-14.3 coefficient fixed at 0.033 1.66 / 6.1   2.10 / 6.3 5.09 / 13.2    2.49 / 5.0        0.0330        0.0252         0.0765           6.396
+                          N7520-14.3 coefficient fixed at 0.044 1.68 / 6.9   2.08 / 6.8 5.48 / 14.6    2.43 / 5.1        0.0440        0.0237         0.0675           6.422
+                          N7520-14.3 coefficient fixed at 0.055 1.71 / 7.6   2.07 / 7.6 5.87 / 16.0    2.37 / 5.2        0.0550        0.0222         0.0584           6.464
+                          N7520-14.3 coefficient fixed at 0.066 1.76 / 8.4   2.06 / 8.4 6.27 / 17.4    2.31 / 5.2        0.0660        0.0207         0.0494           6.523
+coefficient fixed at 0.000 to 0.066: in-sample RMSE 6.388 to 6.523 W (free fit 6.388 W); error on held-out sessions 1.644 to 1.757 W
+change per step of 0.011: waist pitch coefficient -0.00904 (-0.00904 to -0.00904 over the six steps), N7520-22.5 coefficient -0.00150 (-0.00150 to -0.00150)
+free fit: ratio of the N7520-14.3 to the N7520-22.5 coefficient 0.824
+check: free fit against g1_power_model_v2.json, largest difference of a coefficient 0.0e+00
+check: ratio_2p48 against model_variants/g1_power_model_n7520_ratio_2p48.json, largest difference of a coefficient 4.7e-16, of a held-out error 8.9e-14 W
+check: ratio_1p55 against model_variants/g1_power_model_n7520_ratio_1p55.json, largest difference of a coefficient 4.4e-16, of a held-out error 1.8e-13 W
+
+== B. net power of the two-arm gesture segments assigned to arms, waist and legs (Supplementary Table S6, rows with the ratio of the N7520 coefficients fixed) ==
+net-power set: 74 segments; two-arm gestures ['hands up', 'heart', 'hug', 'reject', 'xray']: 57 segments, measured net power 75.0 W
+                                                  variant  segments  arms  waist  legs  model_total  measured  share_of_measured  share_of_model_total  waist_minus_proposed  legs_minus_proposed
+                                 proposed model, all data        57 36.90  17.81 20.18        74.89     75.05              50.62                 50.73                  0.00                 0.00
+ratio of the N7520 coefficients fixed at 2.4757, all data        57 36.54  12.20 26.32        75.06     75.05              51.33                 51.32                 -5.61                 6.14
+  ratio of the N7520 coefficients fixed at 1.55, all data        57 36.70  14.99 23.30        74.99     75.05              51.02                 51.06                 -2.83                 3.12
+check: row of the proposed model against the first row of review3_share_variants.csv, largest difference 0.0003 W
+
+== C. copper loss of the N7520-14.3 group in the squat segment (Note S2) ==
+2026-08-04|squat: 270 frames over 28.6 s, 168 outside the damping state; largest torque: hip pitch 21.3 N*m, hip yaw 13.6 N*m, waist yaw 3.4 N*m
+                  coefficient_set  b_N7520_14  loss_all_frames_W  loss_frames_outside_damping_state_W  loss_all_frames_with_temperature_factor_W  largest_loss_of_a_frame_W
+proposed model (coefficient free)      0.0220             2.6323                               4.2197                                     2.6323                    19.7266
+              ratio fixed at 1.55      0.0374             4.4735                               7.1712                                     4.4735                    33.5247
+            ratio fixed at 2.4757      0.0524             6.2675                              10.0471                                     6.2676                    46.9692
+
+== D. reference structure (one coefficient per joint type): 95% intervals with segments resampled (300) and with whole sessions resampled (500) ==
+                        coef  segment_lo  segment_hi  session_lo  session_hi  width_ratio  segment_share_of_replicates_at_zero  session_share_of_replicates_at_zero identified_segment identified_session
+coefficient                                                                                                                                                                                              
+const              106.52613   105.64635   107.70265   104.10522   108.26741      2.02411                                  NaN                                  NaN                NaN                NaN
+cu_hip_pitch         0.01161     0.00011     0.02105     0.00000     0.02389      1.14112                              0.02667                                0.060              False              False
+cu_hip_roll          0.02725     0.02063     0.03054     0.02049     0.03527      1.49056                              0.00000                                0.000               True               True
+cu_hip_yaw           0.00030     0.00000     0.04205     0.00000     0.04867      1.15740                              0.47000                                0.560              False              False
+cu_knee              0.02684     0.02271     0.03060     0.02349     0.03060      0.90196                              0.00000                                0.000               True               True
+cu_ankle_pitch       0.07935     0.07639     0.08239     0.07378     0.08516      1.89408                              0.00000                                0.000               True               True
+cu_ankle_roll        0.25914     0.20378     0.31624     0.16752     0.34346      1.56453                              0.00000                                0.000               True               True
+cu_waist_yaw         0.66940     0.19049     1.08661     0.00000     1.10045      1.22800                              0.01000                                0.098               True              False
+cu_waist_roll        0.27242     0.17486     0.36442     0.19124     0.33406      0.75343                              0.00000                                0.000               True               True
+cu_waist_pitch       0.10018     0.08924     0.11406     0.08685     0.11572      1.16328                              0.00000                                0.000               True               True
+cu_shoulder_pitch    0.29991     0.23362     0.36387     0.20826     0.37629      1.29010                              0.00000                                0.000               True               True
+cu_shoulder_roll     0.25103     0.10305     0.34549     0.08552     0.35064      1.09353                              0.00000                                0.006               True               True
+cu_shoulder_yaw      0.45630     0.35704     0.53681     0.38586     0.53586      0.83443                              0.00000                                0.000               True               True
+cu_elbow             0.38303     0.32053     0.43567     0.32452     0.41279      0.76666                              0.00000                                0.000               True               True
+cu_wrist_roll        0.00000     0.00000     0.00000     0.00000     0.00000          NaN                              1.00000                                1.000              False              False
+cu_wrist_pitch       0.00000     0.00000     0.46236     0.00000     0.60005      1.29779                              0.80333                                0.788              False              False
+cu_wrist_yaw         0.59860     0.07571     1.18607     0.00000     1.13619      1.02326                              0.01333                                0.038               True              False
+mech_pos             1.00000     1.00000     1.00000     1.00000     1.00000          NaN                                  NaN                                  NaN                NaN                NaN
+mech_neg             0.61761     0.44369     0.78344     0.39270     0.83299      1.29592                              0.00000                                0.000               True               True
+segments resampled: 4 of the 16 copper-loss coefficients not identified (hip_pitch, hip_yaw, wrist_roll, wrist_pitch)
+sessions resampled: 6 of the 16 copper-loss coefficients not identified (hip_pitch, hip_yaw, waist_yaw, wrist_roll, wrist_pitch, wrist_yaw)
+hip pitch coefficient 0.0116; segments resampled 0.0001 to 0.0211; sessions resampled 0.0000 to 0.0239
+hip yaw   coefficient 0.0003; segments resampled 0.0000 to 0.0420; sessions resampled 0.0000 to 0.0487
+waist yaw coefficient 0.6694; segments resampled 0.1905 to 1.0866; sessions resampled 0.0000 to 1.1004
+check: against analysis/coef_table.csv (09_diagnostics.py), largest difference: coefficient 1.4e-14, ends of the segment-resampled interval 2.2e-16
+check: the same session resampling applied to the proposed model against analysis/rev_coef_session_bootstrap.csv (24_revision_analyses.py, five decimals), largest difference of an interval end: 5.0e-06

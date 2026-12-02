@@ -1,0 +1,17 @@
+$ python analysis/37_fit_model_variants.py .
+
+g1_power_model_n7520_ratio_1p55.json
+  session: MAE 1.671 W, maximum 6.419 W
+  action_class: MAE 2.092 W, maximum 6.367 W
+  no_gestures_to_gestures: MAE 4.387 W, maximum 11.637 W
+  no_locomotion_to_locomotion: MAE 2.478 W, maximum 4.982 W
+g1_power_model_n7520_ratio_2p48.json
+  session: MAE 1.714 W, maximum 7.534 W
+  action_class: MAE 2.079 W, maximum 7.470 W
+  no_gestures_to_gestures: MAE 3.545 W, maximum 10.198 W
+  no_locomotion_to_locomotion: MAE 2.454 W, maximum 4.833 W
+g1_power_model_no_temperature.json
+  session: MAE 1.643 W, maximum 5.901 W
+  action_class: MAE 2.208 W, maximum 7.559 W
+  no_gestures_to_gestures: MAE 4.728 W, maximum 12.161 W
+  no_locomotion_to_locomotion: MAE 2.544 W, maximum 5.686 W

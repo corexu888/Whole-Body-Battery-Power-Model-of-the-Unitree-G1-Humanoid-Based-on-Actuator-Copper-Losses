@@ -1,0 +1,168 @@
+﻿section,name,value,unit,definition
+2.2,pack_voltage_min,47.729,V,"lowest pack voltage reported by the BMS, all frames of all segments"
+2.2,pack_voltage_max,52.917,V,"highest pack voltage reported by the BMS, all frames of all segments"
+2.2,state_of_charge_min,46.0,%,"lowest state of charge reported by the BMS, all frames"
+2.2,state_of_charge_max,98.0,%,"highest state of charge reported by the BMS, all frames"
+2.2,segments,112.0,,segments with a telemetry file
+2.2,frames,29781.0,,"logged frames, all states included"
+2.2,telemetry_time,51.237749,min,sum over the segments of the time from the first to the last frame
+2.2,segment_duration_median,29.887025,s,median over the segments of the time from the first to the last frame
+2.2,segment_duration_max,37.530506,s,longest segment
+2.2,frame_interval_mean,0.103343,s,"mean time between consecutive frames of a segment, intervals below 0.2 s (the frames the alignment of Section 2.7 accepts); used below to convert lags to seconds"
+2.2,frame_interval_median,0.102073,s,median time between consecutive frames of a segment
+2.3,bms_fresh_frames,6048.0,,"frames with a fresh BMS reading, all segments"
+2.3,bms_update_intervals,5937.0,,"number of intervals: time between consecutive frames with a fresh BMS reading (raw BMS current differs from the preceding frame), inside a segment, all 112 segments, all states"
+2.3,bms_update_interval_mean,0.507794,s,"mean of the time between consecutive frames with a fresh BMS reading (raw BMS current differs from the preceding frame), inside a segment, all 112 segments, all states"
+2.3,bms_update_interval_median,0.516018,s,"median of the time between consecutive frames with a fresh BMS reading (raw BMS current differs from the preceding frame), inside a segment, all 112 segments, all states"
+2.3,bms_update_interval_median_of_segment_medians,0.51603,s,"median over the segments of the per-segment median of the same intervals (the quantity 02_quality.py prints per day, column med_dt of bms_I)"
+2.3,bms_update_interval_min,0.105913,s,shortest of the same intervals
+2.3,bms_update_interval_max,3.3333,s,longest of the same intervals; includes gaps of the log and readings that repeat the preceding current value
+2.3,bms_update_interval_p01,0.409843,s,1st percentile of the same intervals
+2.3,bms_update_interval_p99,1.029485,s,99th percentile of the same intervals
+2.3,bms_update_interval_share_4_frames,0.167256,,share of the same intervals that are 4 frames long
+2.3,bms_update_interval_share_5_frames,0.812868,,share of the same intervals that are 5 frames long
+2.3,bms_update_interval_share_10_frames,0.010106,,share of the same intervals that are 10 frames long
+2.9,bms_reading_interval_moving_window_mean,0.499999,s,mean of the time between consecutive BMS readings (rows of the fit) inside the moving windows of the 18 locomotion segments of Table 5
+2.9,bms_reading_interval_moving_window_median,0.516137,s,median of the time between consecutive BMS readings (rows of the fit) inside the moving windows of the 18 locomotion segments of Table 5
+2.9,bms_reading_interval_moving_window_min,0.409675,s,shortest time between consecutive BMS readings (rows of the fit) inside the moving windows of the 18 locomotion segments of Table 5
+2.9,bms_reading_interval_moving_window_max,0.623591,s,longest time between consecutive BMS readings (rows of the fit) inside the moving windows of the 18 locomotion segments of Table 5
+2.9,bms_reading_intervals_moving_window,348.0,,number of intervals: time between consecutive BMS readings (rows of the fit) inside the moving windows of the 18 locomotion segments of Table 5
+2.3,bms_response_fresh_samples_all,5473.0,,"fresh BMS samples with 25 preceding frames of the same segment within 0.2 s of each other, all segments"
+2.3,bms_response_fresh_samples,4639.0,,the same for the standing and gesture segments (and the squat); rows of the fit of Eq. (1)
+2.3,bms_response_fresh_samples_damping,28.0,,rows of the fit of Eq. (1) that were recorded in the damping state (05_bms_response.py does not remove them)
+2.3,bms_response_fresh_samples_squat,49.0,,"rows of the fit of Eq. (1) that belong to the squat segment, damping state included"
+2.3,bms_response_sessions,7.0,,sessions that contribute rows to the fit of Eq. (1) (the other sessions contain locomotion only)
+2.3,bms_response_weight_sum_26_lags,1.004881,,"sum of the 26 raw weights; Eq. (1) as 05_bms_response.py: non-negative least squares of the BMS power at fresh samples on the main-board power at lags 0 to 25 frames, session means removed, segments without locomotion"
+2.3,bms_response_weight_sum_lags_0_to_8,0.996877,,sum of the raw weights of lags 0 to 8
+2.3,bms_response_weight_sum_lags_9_to_25,0.008004,,"sum of the raw weights of lags 9 to 25, which are dropped"
+2.3,bms_response_weight_lag_0,0.0,,raw weight of lag 0
+2.3,bms_response_lags_with_weight,10.0,,number of lags with a non-zero raw weight; the lags are listed in bms_response_weights.csv
+2.3,bms_response_lags_with_weight_above_8,2.0,,number of lags above 8 with a non-zero raw weight
+2.3,bms_response_largest_weight_above_lag_8,0.004883,,largest raw weight among lags 9 to 25
+2.3,bms_response_residual_sd,2.672868,W,standard deviation of the residual of Eq. (1)
+2.3,bms_response_weight_normalised_lag_0,0.0,,"weight of lag 0: raw weight rounded to three decimals, divided by the sum of the nine rounded weights (g1power.BMS_FIR)"
+2.3,bms_response_weight_normalised_lag_1,0.062312,,"weight of lag 1: raw weight rounded to three decimals, divided by the sum of the nine rounded weights (g1power.BMS_FIR)"
+2.3,bms_response_weight_normalised_lag_2,0.186935,,"weight of lag 2: raw weight rounded to three decimals, divided by the sum of the nine rounded weights (g1power.BMS_FIR)"
+2.3,bms_response_weight_normalised_lag_3,0.169849,,"weight of lag 3: raw weight rounded to three decimals, divided by the sum of the nine rounded weights (g1power.BMS_FIR)"
+2.3,bms_response_weight_normalised_lag_4,0.165829,,"weight of lag 4: raw weight rounded to three decimals, divided by the sum of the nine rounded weights (g1power.BMS_FIR)"
+2.3,bms_response_weight_normalised_lag_5,0.175879,,"weight of lag 5: raw weight rounded to three decimals, divided by the sum of the nine rounded weights (g1power.BMS_FIR)"
+2.3,bms_response_weight_normalised_lag_6,0.140704,,"weight of lag 6: raw weight rounded to three decimals, divided by the sum of the nine rounded weights (g1power.BMS_FIR)"
+2.3,bms_response_weight_normalised_lag_7,0.091457,,"weight of lag 7: raw weight rounded to three decimals, divided by the sum of the nine rounded weights (g1power.BMS_FIR)"
+2.3,bms_response_weight_normalised_lag_8,0.007035,,"weight of lag 8: raw weight rounded to three decimals, divided by the sum of the nine rounded weights (g1power.BMS_FIR)"
+2.3,bms_response_max_difference_to_g1power,0.0,,largest difference between the nine normalised weights computed here and g1power.BMS_FIR (check)
+2.3,bms_response_max_effect_of_rounding,0.000494,,largest difference between the nine normalised weights with and without the rounding to three decimals
+2.3,bms_response_mean_delay_frames,4.029146,frames,mean lag of the nine normalised weights
+2.3,bms_response_mean_delay,0.416385,s,mean lag of the nine normalised weights times the mean frame interval
+2.3,bms_response_mean_delay_26_lags,0.431802,s,mean lag of the 26 raw weights times the mean frame interval (05_bms_response.py prints this as centroid lag)
+2.3,bms_response_width_same_sd,0.635565,s,width of a rectangular window with the same standard deviation as the nine normalised weights (sqrt(12) times the standard deviation of the lag)
+2.3,bms_response_width_equivalent,0.669667,s,equivalent width: frame interval divided by the sum of the squared normalised weights
+2.3,bms_response_width_half_maximum,0.516716,s,"number of lags with at least half the largest weight, times the frame interval"
+2.3,mainboard_current_step,0.05,A,"smallest non-zero difference of the main-board current between consecutive frames of a segment (rounded to six decimals, the current is logged in single precision)"
+2.3,mainboard_current_step_between_values,0.05,A,"smallest difference between two distinct values of the main-board current, all frames"
+2.3,mainboard_current_distinct_values,126.0,,"number of distinct values of the main-board current, all frames"
+2.3,mainboard_current_largest_deviation_from_grid,1e-06,A,largest distance of a main-board current value from a multiple of the step
+2.3,mainboard_current_frame_pairs,29668.0,,pairs of consecutive frames of the same segment with a main-board current in both
+2.3,mainboard_current_share_changed,0.603883,,"share of these pairs in which the main-board current differs, all segments"
+2.3,mainboard_current_share_changed_static,0.571514,,the same for the segments without locomotion
+2.3,mainboard_current_share_changed_locomotion,0.777945,,the same for the locomotion segments
+2.3,mainboard_response_static_lag_minus_1,0.0,,"weight of lag -1 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; segments without locomotion, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_static_lag_0,0.713392,,"weight of lag 0 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; segments without locomotion, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_static_lag_1,0.28679,,"weight of lag 1 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; segments without locomotion, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_static_lag_2,0.0,,"weight of lag 2 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; segments without locomotion, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_static_lag_3,0.0,,"weight of lag 3 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; segments without locomotion, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_static_lag_4,0.0,,"weight of lag 4 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; segments without locomotion, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_static_weight_sum,1.000182,,sum of the six weights of this fit
+2.3,mainboard_response_static_frames,24515.0,,frames in this fit
+2.3,mainboard_response_locomotion_lag_minus_1,9.7e-05,,"weight of lag -1 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; locomotion segments, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_locomotion_lag_0,0.586444,,"weight of lag 0 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; locomotion segments, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_locomotion_lag_1,0.158682,,"weight of lag 1 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; locomotion segments, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_locomotion_lag_2,0.0,,"weight of lag 2 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; locomotion segments, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_locomotion_lag_3,0.25315,,"weight of lag 3 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; locomotion segments, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_locomotion_lag_4,0.0,,"weight of lag 4 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; locomotion segments, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_locomotion_weight_sum,0.998373,,sum of the six weights of this fit
+2.3,mainboard_response_locomotion_frames,4569.0,,frames in this fit
+2.3,mainboard_response_all_lag_minus_1,0.017747,,"weight of lag -1 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; all segments, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_all_lag_0,0.632986,,"weight of lag 0 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; all segments, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_all_lag_1,0.175141,,"weight of lag 1 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; all segments, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_all_lag_2,0.0,,"weight of lag 2 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; all segments, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_all_lag_3,0.17406,,"weight of lag 3 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; all segments, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_all_lag_4,0.0,,"weight of lag 4 frames: non-negative least squares of the main-board power plus the session offset on the instantaneous model output (shared coefficients, no temperature factor) at lags -1 to 4 frames; all segments, frames outside the damping state (16_v2_dual_sensor_thermal.py, part b)"
+2.3,mainboard_response_all_weight_sum,0.999935,,sum of the six weights of this fit
+2.3,mainboard_response_all_frames,29084.0,,frames in this fit
+2.3,mainboard_current_response_static_lag_minus_1,0.0,,"extra: weight of lag -1 frames when the main-board current is regressed on the lagged model output minus the session offset, divided by the main-board voltage; segments without locomotion"
+2.3,mainboard_current_response_static_lag_0,0.713042,,"extra: weight of lag 0 frames when the main-board current is regressed on the lagged model output minus the session offset, divided by the main-board voltage; segments without locomotion"
+2.3,mainboard_current_response_static_lag_1,0.287185,,"extra: weight of lag 1 frames when the main-board current is regressed on the lagged model output minus the session offset, divided by the main-board voltage; segments without locomotion"
+2.3,mainboard_current_response_static_lag_2,0.0,,"extra: weight of lag 2 frames when the main-board current is regressed on the lagged model output minus the session offset, divided by the main-board voltage; segments without locomotion"
+2.3,mainboard_current_response_static_lag_3,0.0,,"extra: weight of lag 3 frames when the main-board current is regressed on the lagged model output minus the session offset, divided by the main-board voltage; segments without locomotion"
+2.3,mainboard_current_response_static_lag_4,0.0,,"extra: weight of lag 4 frames when the main-board current is regressed on the lagged model output minus the session offset, divided by the main-board voltage; segments without locomotion"
+2.3,gain_bms_over_mainboard,1.004881,,gain of the BMS power on the main-board power with the session means removed: sum of the 26 weights of Eq. (1) (same value as bms_response_weight_sum_26_lags)
+2.3,gain_segment_means_within_session,1.000684,,"extra: slope of the segment mean of the BMS power on the segment mean of the main-board power, session means removed, sessions with at least five segments, all frames (pooled form of the lines 05_bms_response.py prints per session)"
+2.3,gain_segment_means_per_session_min,0.956549,,"extra: smallest of the per-session slopes of segment means (05_bms_response.py, last block)"
+2.3,gain_segment_means_per_session_max,1.043959,,extra: largest of the per-session slopes of segment means
+2.3,offset_min_over_sessions,8.895142,W,"smallest session offset; session value = mean over the samples of the session; offset = BMS power minus main-board power passed through the BMS response, at the fresh BMS samples outside the damping state (27_sensor_offset_forensics.py, part A, column dP)"
+2.3,offset_max_over_sessions,24.537529,W,"largest session offset, mean over the samples"
+2.3,offset_sd_between_sessions,5.07175,W,"standard deviation (n - 1) of the 9 session offsets, mean over the samples"
+2.3,offset_robot_A,10.955952,W,"offset of the session of robot A, mean over the samples"
+2.3,offset_robot_B_min,8.895142,W,"smallest offset of the 8 sessions of robot B, mean over the samples"
+2.3,offset_robot_B_max,24.537529,W,"largest offset of the 8 sessions of robot B, mean over the samples"
+2.3,offset_min_over_sessions_segment_means,9.047418,W,"smallest session offset; session value = mean of the segment means (26_review2_checks.py, part C; 35_review4_checks.py, part A)"
+2.3,offset_max_over_sessions_segment_means,24.480246,W,"largest session offset, mean of the segment means"
+2.3,offset_sd_between_sessions_segment_means,5.016776,W,"standard deviation (n - 1) of the 9 session offsets, mean of the segment means"
+2.3,offset_robot_A_segment_means,11.034193,W,"offset of the session of robot A, mean of the segment means"
+2.3,offset_sd_between_segments_of_a_session,0.765544,W,"standard deviation of the segment offsets after the mean of their session is removed, all 111 segments pooled (n - 1; 26_review2_checks.py, part C)"
+2.3,offset_sd_between_segments_of_a_session_pooled_dof,0.794999,W,the same with the degrees of freedom reduced by the number of sessions
+2.3,session_bias_mainboard_min,-8.899125,W,"most negative mean error (predicted minus measured) of a session when the reference structure (one coefficient per joint type, no temperature factor) is fitted on all data with a single intercept (10_extra_checks.py, part c); target: main-board power at every frame outside the damping state"
+2.3,session_bias_mainboard_max,6.308667,W,"most positive session bias, main-board power as the target"
+2.3,session_bias_bms_min,-2.93021,W,"most negative mean error (predicted minus measured) of a session when the reference structure (one coefficient per joint type, no temperature factor) is fitted on all data with a single intercept (10_extra_checks.py, part c); target: BMS power, rows of the fit of Section 2.7"
+2.3,session_bias_bms_max,4.311478,W,"most positive session bias, BMS power as the target"
+2.3,intercept_mainboard_fit,86.62141,W,constant term of the fit to the main-board power
+2.3,intercept_bms_fit,106.526128,W,constant term of the fit to the BMS power
+S1,offset_correlation_between_sessions_pack_voltage,0.474799,,"correlation over the 9 sessions of the offset with the mean pack voltage; one value per segment (mean over its fresh BMS samples outside the damping state), session value = mean of its segments (26_review2_checks.py, part C)"
+S1,offset_correlation_between_sessions_state_of_charge,0.424696,,"correlation over the 9 sessions of the offset with the mean state of charge; one value per segment (mean over its fresh BMS samples outside the damping state), session value = mean of its segments (26_review2_checks.py, part C)"
+S1,offset_correlation_between_sessions_power,-0.467615,,"correlation over the 9 sessions of the offset with the mean BMS power; one value per segment (mean over its fresh BMS samples outside the damping state), session value = mean of its segments (26_review2_checks.py, part C)"
+S1,offset_correlation_between_sessions_mainboard_temperature,-0.671569,,"correlation over the 9 sessions of the offset with the mean main-board temperature; one value per segment (mean over its fresh BMS samples outside the damping state), session value = mean of its segments (26_review2_checks.py, part C)"
+S1,offset_correlation_between_sessions_time_since_power_on,-0.510041,,"correlation over the 9 sessions of the offset with the mean time since power-on; one value per segment (mean over its fresh BMS samples outside the damping state), session value = mean of its segments (26_review2_checks.py, part C)"
+S1,offset_correlation_within_session_pack_voltage,-0.484927,,"correlation over the 111 segments of the offset with the mean pack voltage, both with the mean of their session removed (26_review2_checks.py, part C)"
+S1,offset_correlation_within_session_state_of_charge,-0.499802,,"correlation over the 111 segments of the offset with the mean state of charge, both with the mean of their session removed (26_review2_checks.py, part C)"
+S1,offset_correlation_within_session_power,0.023173,,"correlation over the 111 segments of the offset with the mean BMS power, both with the mean of their session removed (26_review2_checks.py, part C)"
+S1,offset_correlation_within_session_mainboard_temperature,0.158357,,"correlation over the 111 segments of the offset with the mean main-board temperature, both with the mean of their session removed (26_review2_checks.py, part C)"
+S1,offset_correlation_within_session_time_since_power_on,0.509834,,"correlation over the 111 segments of the offset with the mean time since power-on, both with the mean of their session removed (26_review2_checks.py, part C)"
+S1,offset_correlation_between_sessions_sample_means_pack_voltage,0.445466,,"extra: correlation over the 9 sessions of the offset with the mean pack voltage, session values = means over the fresh BMS samples of the session"
+S1,offset_correlation_between_sessions_sample_means_state_of_charge,0.401537,,"extra: correlation over the 9 sessions of the offset with the mean state of charge, session values = means over the fresh BMS samples of the session"
+S1,offset_correlation_between_sessions_sample_means_power,-0.469812,,"extra: correlation over the 9 sessions of the offset with the mean BMS power, session values = means over the fresh BMS samples of the session"
+S1,offset_correlation_between_sessions_sample_means_mainboard_temperature,-0.670119,,"extra: correlation over the 9 sessions of the offset with the mean main-board temperature, session values = means over the fresh BMS samples of the session"
+S1,offset_correlation_between_sessions_sample_means_time_since_power_on,-0.476609,,"extra: correlation over the 9 sessions of the offset with the mean time since power-on, session values = means over the fresh BMS samples of the session"
+S1,offset_slope_on_pack_voltage_within_sessions,-1.00884,W/V,"slope of the segment offset on the mean pack voltage of the segment, both with the mean of their session removed, sessions with at least five segments (27_sensor_offset_forensics.py, part D); negative: the offset grows as the pack discharges"
+S1,offset_slope_on_pack_voltage_within_sessions_lo,-1.353304,W/V,lower end of the 95% interval of this slope (segments taken as independent)
+S1,offset_slope_on_pack_voltage_within_sessions_hi,-0.664376,W/V,upper end of the 95% interval of this slope
+S1,offset_slope_on_pack_voltage_segments,109.0,,segments in this regression
+S1,offset_slope_on_pack_voltage_sessions,8.0,,sessions in this regression
+S1,offset_slope_on_pack_voltage_within_sessions_all_nine,-1.009745,W/V,extra: the same slope with all 9 sessions (sessions with fewer than five segments included: 1)
+3.3,reidentified_response_mae_held_out_session,1.649373,W,"held-out session: mean absolute error of the segment mean, proposed model, with the sensor response identified inside the training data of every fold (nine lags, frames outside the damping state, session means removed, weights normalised; 23_review_checks.py, part A2, and 34_review3_analyses.py, part C); 111 test segments"
+3.3,reidentified_response_largest_held_out_session,5.907855,W,held-out session: largest absolute error of the segment mean with the re-identified response
+3.3,reidentified_response_mae_held_out_action_class,2.087602,W,"held-out action class: mean absolute error of the segment mean, proposed model, with the sensor response identified inside the training data of every fold (nine lags, frames outside the damping state, session means removed, weights normalised; 23_review_checks.py, part A2, and 34_review3_analyses.py, part C); 111 test segments"
+3.3,reidentified_response_largest_held_out_action_class,6.358688,W,held-out action class: largest absolute error of the segment mean with the re-identified response
+3.3,reidentified_response_mae_no_gestures,4.73955,W,"no gestures: mean absolute error of the segment mean, proposed model, with the sensor response identified inside the training data of every fold (nine lags, frames outside the damping state, session means removed, weights normalised; 23_review_checks.py, part A2, and 34_review3_analyses.py, part C); 76 test segments"
+3.3,reidentified_response_largest_no_gestures,11.450877,W,no gestures: largest absolute error of the segment mean with the re-identified response
+3.3,reidentified_response_mae_no_locomotion,2.529083,W,"no locomotion: mean absolute error of the segment mean, proposed model, with the sensor response identified inside the training data of every fold (nine lags, frames outside the damping state, session means removed, weights normalised; 23_review_checks.py, part A2, and 34_review3_analyses.py, part C); 21 test segments"
+3.3,reidentified_response_largest_no_locomotion,5.445705,W,no locomotion: largest absolute error of the segment mean with the re-identified response
+3.3,reidentified_response_26_lags_mae_held_out_session,1.651693,W,"extra, held-out session: the same with the response identified with 26 lags as in Section 2.3 (weights of lags 0 to 8 kept and normalised)"
+3.3,reidentified_response_26_lags_largest_held_out_session,5.945084,W,"extra, held-out session: largest absolute error with the response identified with 26 lags"
+3.3,reidentified_response_26_lags_mae_held_out_action_class,2.134951,W,"extra, held-out action class: the same with the response identified with 26 lags as in Section 2.3 (weights of lags 0 to 8 kept and normalised)"
+3.3,reidentified_response_26_lags_largest_held_out_action_class,6.491474,W,"extra, held-out action class: largest absolute error with the response identified with 26 lags"
+3.3,reidentified_response_26_lags_mae_no_gestures,5.59252,W,"extra, no gestures: the same with the response identified with 26 lags as in Section 2.3 (weights of lags 0 to 8 kept and normalised)"
+3.3,reidentified_response_26_lags_largest_no_gestures,13.862107,W,"extra, no gestures: largest absolute error with the response identified with 26 lags"
+3.3,reidentified_response_26_lags_mae_no_locomotion,2.543153,W,"extra, no locomotion: the same with the response identified with 26 lags as in Section 2.3 (weights of lags 0 to 8 kept and normalised)"
+3.3,reidentified_response_26_lags_largest_no_locomotion,5.479397,W,"extra, no locomotion: largest absolute error with the response identified with 26 lags"
+3.3,response_of_section_2_3_mae_held_out_session,1.654331,W,"check, held-out session: mean absolute error of the segment mean with the response of Section 2.3 (row ""Proposed"" of Table 6)"
+3.3,response_of_section_2_3_largest_held_out_session,5.793946,W,"check, held-out session: largest absolute error with the response of Section 2.3"
+3.3,response_of_section_2_3_mae_held_out_action_class,2.130188,W,"check, held-out action class: mean absolute error of the segment mean with the response of Section 2.3 (row ""Proposed"" of Table 6)"
+3.3,response_of_section_2_3_largest_held_out_action_class,6.515005,W,"check, held-out action class: largest absolute error with the response of Section 2.3"
+3.3,response_of_section_2_3_mae_no_gestures,4.601366,W,"check, no gestures: mean absolute error of the segment mean with the response of Section 2.3 (row ""Proposed"" of Table 6)"
+3.3,response_of_section_2_3_largest_no_gestures,11.489572,W,"check, no gestures: largest absolute error with the response of Section 2.3"
+3.3,response_of_section_2_3_mae_no_locomotion,2.537307,W,"check, no locomotion: mean absolute error of the segment mean with the response of Section 2.3 (row ""Proposed"" of Table 6)"
+3.3,response_of_section_2_3_largest_no_locomotion,5.485846,W,"check, no locomotion: largest absolute error with the response of Section 2.3"
+3.3,reidentified_response_spread_session_folds,0.060765,,"largest difference in any weight between the 9 responses of the session folds (largest minus smallest value of a lag, maximum over the 9 lags)"
+3.3,reidentified_response_largest_difference_to_section_2_3_session_folds,0.074101,,largest difference in any weight between a response of the session folds and the response of Section 2.3
+3.3,reidentified_response_lag_0_weight_session_folds_min,0.039051,,smallest weight of lag 0 among the 9 responses of the session folds
+3.3,reidentified_response_lag_0_weight_session_folds_max,0.065639,,largest weight of lag 0 among the 9 responses of the session folds

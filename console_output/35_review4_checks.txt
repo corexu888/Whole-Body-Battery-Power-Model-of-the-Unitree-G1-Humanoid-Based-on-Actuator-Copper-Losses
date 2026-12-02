@@ -1,0 +1,52 @@
+$ python analysis_supplementary/35_review4_checks.py .
+
+check: held-out session, segment means: MAE 1.65 W, largest 5.79 W, n = 111
+
+== A. BMS minus main-board power per session (W; the offset of Section 2.3) ==
+        robot  mean_over_samples  mean_of_segment_means  segments
+session                                                          
+1           A              10.96                  11.03         8
+2           B               8.90                   9.05        12
+3           B              19.75                  19.76        22
+4           B              21.03                  21.02         2
+5           B              24.54                  24.48         7
+6           B              19.18                  19.09        20
+7           B              21.90                  21.97        13
+8           B              19.42                  19.38        18
+9           B              18.13                  18.25         9
+   mean_over_samples     : all sessions 8.9-24.5 W, sd 5.1; robot A 11.0; robot B 8.9-24.5
+   mean_of_segment_means : all sessions 9.0-24.5 W, sd 5.0; robot A 11.0; robot B 9.0-24.5
+
+== B. three structures on the splits that test extrapolation (segment-mean error, W; Section 3.3, Table 6) ==
+                                            structure  session_mae  session_max  class_mae  class_max class_of_largest  reject_bias  largest_class_bias class_with_largest_bias  nogesture_mae  nogesture_max
+one coefficient per joint type, no temperature factor         1.60         6.58       2.93      14.76           reject        10.16               10.16                  reject          11.67          42.45
+           shared coefficients, no temperature factor         1.64         5.90       2.21       7.56           reject        -6.22                6.22                  reject           4.73          12.16
+ proposed: shared coefficients and temperature factor         1.65         5.79       2.13       6.52           reject        -5.41                5.41                  reject           4.60          11.49
+
+== C. net power during the hold, 74 gesture segments, session held out (W; Section 3.4, Table 8) ==
+                                                                                                    model  parameters  bias  mae  largest  segments
+ whole-body copper terms, one coefficient per joint type, fitted to the net power of the gesture segments          17 -0.31 1.61     5.96        74
+whole-body copper terms, coefficients shared by actuator, fitted to the net power of the gesture segments           9 -0.14 1.72     5.31        74
+                                                                     the same with the temperature factor           9 -0.07 1.68     5.10        74
+                                   proposed ten-parameter model, fitted to the total power of all motions          10  0.18 1.74     4.81        74
+measured net power: mean 60.5 W over 74 segments; mechanical terms in the hold-minus-standing difference: mean 0.14 W, largest 0.56 W
+ten-parameter model by gesture (bias, W): {'hands up': -1.2, 'heart': 0.1, 'high five': 0.2, 'hug': 0.7, 'reject': -0.1, 'shake hand': 1.2, 'xray': 1.6}
+   one coefficient per joint type: 16 copper-loss coefficients + braking coefficient: braking coefficient 0.84 on all gesture data (0.81-0.88 over the session folds); rows in the fit 4363, of which in the hold 1275; mechanical terms in the hold: mean 0.12 W, largest segment 0.60 W; in the standing before: mean 0.08 W, largest 0.24 W; hold error with the braking coefficient set to zero (in-sample): MAE 1.72 W
+   shared, with temperature factor: 8 copper-loss coefficients + braking coefficient: braking coefficient 0.92 on all gesture data (0.90-0.95 over the session folds); rows in the fit 4363, of which in the hold 1275; mechanical terms in the hold: mean 0.12 W, largest segment 0.58 W; in the standing before: mean 0.07 W, largest 0.23 W; hold error with the braking coefficient set to zero (in-sample): MAE 1.76 W
+
+== D. energy of the moving window (Section 3.2; Table 5 uses the time weights): equal weights against time weights ==
+               segments  dur_s   E_meas  mae_J  mae_pct  bias_pct  largest_pct  E_meas_tw  mae_J_tw  mae_pct_tw  bias_pct_tw  largest_pct_tw
+step in place       6.0  18.82  3680.65  69.65     1.88     -1.46         3.02    3675.54     61.95        1.68        -1.20            2.61
+turn around         6.0   2.78   568.93  18.03     3.02      1.97         6.10     565.74     16.70        3.01         2.21            5.79
+walk forward        6.0   8.51  1812.81  49.89     2.76     -0.41         4.12    1812.33     47.23        2.62        -0.34            4.18
+all                18.0  10.03  2020.79  45.86     2.56      0.03         6.10    2017.87     41.96        2.44         0.22            5.79
+time between consecutive BMS readings inside the windows: mean 0.500 s, sd 0.040, min 0.41, max 0.62; frames per reading 4.8
+window covered by the time weights: 100.0-100.0% of its duration; measured energy, time weights against equal weights: mean difference -0.20%, largest 2.53%; summing the logged frame values gives +0.00% against time weights
+left out of Table 5:
+                                          segid      action  session    dur_s  bms_samples                                    reason
+2026-11-06|Turn around - Repeat Count 3 - Run 1 turn around        2 1.347592            3 fewer than four BMS samples in the window
+2026-11-06|Turn around - Repeat Count 3 - Run 2 turn around        2 1.238047            3 fewer than four BMS samples in the window
+2026-11-06|Turn around - Repeat Count 3 - Run 3 turn around        2 1.227309            3 fewer than four BMS samples in the window
+
+== E. Supplementary Table S1: 112 segments, 31 columns; segments with a prediction 111; in the net-power set of Section 3.4 (Tables 8 and 9) 74; in the energy table (Table 5) 18 ==
+from S1 alone: MAE of the segment mean 1.65 W; mean of the session MAEs 2.31 W; window energy MAE 42.0 J, 2.44%

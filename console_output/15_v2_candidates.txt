@@ -1,0 +1,124 @@
+$ python analysis/15_v2_candidates.py .
+
+
+T16 (v1: one per joint type): all-data coefficients
+const                106.5261
+cu_hip_pitch           0.0116
+cu_hip_roll            0.0272
+cu_hip_yaw             0.0003
+cu_knee                0.0268
+cu_ankle_pitch         0.0793
+cu_ankle_roll          0.2591
+cu_waist_yaw           0.6694
+cu_waist_roll          0.2724
+cu_waist_pitch         0.1002
+cu_shoulder_pitch      0.2999
+cu_shoulder_roll       0.2510
+cu_shoulder_yaw        0.4563
+cu_elbow               0.3830
+cu_wrist_roll          0.0000
+cu_wrist_pitch         0.0000
+cu_wrist_yaw           0.5986
+mech_pos               1.0000
+mech_neg               0.6176
+
+T10 (v1 with one coefficient for the whole arm): all-data coefficients
+const             105.9021
+cu_hip_pitch        0.0289
+cu_hip_roll         0.0273
+cu_hip_yaw          0.0003
+cu_knee             0.0244
+cu_ankle_pitch      0.0766
+cu_ankle_roll       0.2737
+cu_waist_yaw        0.4891
+cu_waist_roll       0.3047
+cu_waist_pitch      0.0751
+cu_arm              0.3715
+mech_pos            1.0000
+mech_neg            0.6681
+
+T8 (by actuator model): all-data coefficients
+const             105.6949
+cu_N7520_14         0.0232
+cu_N7520_22         0.0268
+cu_ankle_pitch      0.0787
+cu_ankle_roll       0.2677
+cu_waist_roll       0.2425
+cu_waist_pitch      0.0882
+cu_N5020_arm        0.3259
+cu_W4010            0.8728
+mech_pos            1.0000
+mech_neg            0.6508
+
+T9 (T8, hip_pitch/hip_yaw apart from waist_yaw): all-data coefficients
+const             106.0148
+cu_hip_py           0.0133
+cu_waist_yaw        0.5630
+cu_N7520_22         0.0259
+cu_ankle_pitch      0.0797
+cu_ankle_roll       0.2521
+cu_waist_roll       0.2853
+cu_waist_pitch      0.0991
+cu_N5020_arm        0.3179
+cu_W4010            0.9711
+mech_pos            1.0000
+mech_neg            0.6513
+
+T7 (T8, wrists joined to the arm): all-data coefficients
+const             105.6792
+cu_N7520_14         0.0288
+cu_N7520_22         0.0252
+cu_ankle_pitch      0.0774
+cu_ankle_roll       0.2659
+cu_waist_roll       0.2705
+cu_waist_pitch      0.0750
+cu_arm              0.3722
+mech_pos            1.0000
+mech_neg            0.6529
+
+T6 (T8, ankle/waist roll tied, ankle/waist pitch tied): all-data coefficients
+const           105.7111
+cu_N7520_14       0.0312
+cu_N7520_22       0.0257
+cu_par_pitch      0.0792
+cu_par_roll       0.2542
+cu_N5020_arm      0.3306
+cu_W4010          0.8160
+mech_pos          1.0000
+mech_neg          0.6651
+
+== (a) coefficient tying: held-out errors (W) ==
+model                     T16 (v1: one per joint type)  T10 (v1 with one coefficient for the whole arm)  T8 (by actuator model)  T9 (T8, hip_pitch/hip_yaw apart from waist_yaw)  T7 (T8, wrists joined to the arm)  T6 (T8, ankle/waist roll tied, ankle/waist pitch tied)
+k                                                18.00                                            12.00                   10.00                                            11.00                               9.00                                                    8.00
+lobo_rmse                                         6.50                                             6.64                    6.55                                             6.53                               6.62                                                    6.55
+lobo_seg_mae                                      1.60                                             1.68                    1.64                                             1.59                               1.64                                                    1.62
+lobo_seg_med                                      1.12                                             1.17                    1.09                                             1.06                               1.21                                                    1.04
+lobo_seg_p90                                      3.80                                             4.10                    3.75                                             3.68                               3.60                                                    3.70
+lobo_seg_max                                      6.58                                             6.28                    5.90                                             6.52                               5.91                                                    5.93
+boot_min                                         -3.72                                            -4.16                   -3.97                                            -3.71                              -4.24                                                   -3.86
+boot_max                                          4.99                                             4.88                    5.26                                             5.05                               5.51                                                    5.57
+lao_seg_mae                                       2.93                                             2.20                    2.21                                             2.27                               2.00                                                    2.12
+lao_seg_max                                      14.76                                             8.23                    7.56                                             8.91                               6.12                                                    7.08
+lao_reject_bias                                  10.16                                            -4.93                   -6.22                                            -6.99                              -4.20                                                   -5.83
+lao_worst_action_bias                            10.16                                             5.11                    6.22                                             6.99                               4.20                                                    5.83
+B_to_A_bias                                      -2.16                                            -1.75                   -1.87                                            -1.79                              -1.30                                                   -2.12
+B_to_A_max                                        4.91                                             4.10                    4.24                                             3.76                               3.43                                                    4.33
+noloco_to_loco_mae                                2.29                                             2.47                    2.54                                             2.58                               2.41                                                    2.50
+noloco_to_loco_max                                5.57                                             6.09                    5.69                                             5.87                               5.59                                                    5.25
+nogesture_to_gesture_mae                         11.67                                            12.22                    4.73                                             9.83                               4.90                                                    3.85
+nogesture_to_gesture_max                         42.45                                            42.83                   12.16                                            41.35                              12.01                                                   11.77
+
+leave-one-action-out, mean segment bias by held-out action (W):
+               T16 (v1: one per joint type)  T10 (v1 with one coefficient for the whole arm)  T8 (by actuator model)  T9 (T8, hip_pitch/hip_yaw apart from waist_yaw)  T7 (T8, wrists joined to the arm)  T6 (T8, ankle/waist roll tied, ankle/waist pitch tied)
+hands up                               -0.4                                             -0.8                    -0.7                                             -0.8                               -0.7                                                    -0.7
+heart                                   1.2                                             -0.2                     0.6                                              0.7                               -0.2                                                     0.1
+high five                              -1.4                                             -0.6                    -1.0                                             -1.1                               -0.6                                                    -1.1
+hug                                    -2.5                                              1.4                     0.1                                             -0.4                                1.4                                                     0.3
+reject                                 10.2                                             -4.9                    -6.2                                             -7.0                               -4.2                                                    -5.8
+shake hand                             -0.3                                              0.2                     0.1                                              0.2                                0.1                                                     0.1
+squat                                  -0.3                                             -3.3                     1.4                                             -0.2                                1.0                                                     1.2
+stand still                             0.7                                              0.3                     0.6                                              0.6                                0.4                                                     0.7
+step in place                          -2.2                                             -1.0                    -2.7                                             -2.9                               -1.6                                                    -2.2
+turn around                             2.2                                              3.0                     3.6                                              2.3                                3.5                                                     3.6
+walk forward                           -4.1                                             -5.1                    -0.4                                             -2.6                               -1.4                                                    -0.3
+xray                                    1.3                                              0.3                     0.3                                              0.7                               -0.0                                                    -0.1

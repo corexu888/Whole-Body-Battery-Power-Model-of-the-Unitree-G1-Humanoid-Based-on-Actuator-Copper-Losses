@@ -1,0 +1,3 @@
+﻿robot,segments,bms_samples_in_damping_state,measured_W,model_W,measured_minus_model_W,frames_in_damping_state,measured_all_frames_W,model_all_frames_without_sensor_response_W,segment
+A,1,21,107.187,105.857,1.33,102,107.195,106.241,2026-08-04|squat
+B,1,7,115.171,114.925,0.246,37,123.441,105.922,2026-11-13|hug - Run 1 - exec157032846

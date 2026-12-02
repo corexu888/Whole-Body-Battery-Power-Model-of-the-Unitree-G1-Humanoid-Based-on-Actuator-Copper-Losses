@@ -1,0 +1,40 @@
+$ python analysis_supplementary/31_braking_variants.py .
+
+rows of the fit: 5840 fresh BMS samples, 111 segments, 9 sessions
+check: regressors of Eq. (2) rebuilt from the per-joint quantities and the lag table agree with g.bms_align (largest difference 9.1e-13)
+
+== variants of the braking term (Supplementary Table S4, Note S2): error of the segment-mean power on held-out data (W), mean absolute error / largest error ==
+Proposed, Eq. (2)  [bounded linear least squares]
+    session 1.65 / 5.8;  action class 2.13 / 6.5;  no gestures to gestures 4.60 / 11.5;  no locomotion to locomotion 2.54 / 5.5
+    b N7520-14.3 0.0220, b N7520-22.5 0.0267, b waist pitch 0.0856 (W N^-2 m^-2), P0 105.80 W; in-sample RMS error 6.39 W
+    braking / return coefficient 0.65 on all data, 0.60 to 0.73 over the 9 fits that leave out one session
+Braking coefficient fixed at one  [bounded linear least squares]
+    session 1.63 / 5.7;  action class 2.09 / 6.2;  no gestures to gestures 5.29 / 13.2;  no locomotion to locomotion 2.57 / 5.9
+    b N7520-14.3 0.0277, b N7520-22.5 0.0302, b waist pitch 0.0805 (W N^-2 m^-2), P0 104.67 W; in-sample RMS error 6.48 W
+    braking / return coefficient 1.00 on all data, 1.00 to 1.00 over the 9 fits that leave out one session
+Braking split by the sign of the terminal power  [non-linear least squares, one solve started from the fit of Eq. (2), parameters scaled by the Jacobian]
+    session 1.71 / 6.5;  action class 1.85 / 7.0;  no gestures to gestures 6.68 / 20.0;  no locomotion to locomotion 2.63 / 5.5
+    b N7520-14.3 0.0305, b N7520-22.5 0.0258, b waist pitch 0.0786 (W N^-2 m^-2), P0 106.50 W; in-sample RMS error 6.33 W
+    braking / return coefficient 0.00 on all data, 0.00 to 0.15 over the 9 fits that leave out one session
+Braking split by the sign of the terminal power, solver defaults  [non-linear least squares, one solve started from the fit of Eq. (2), default settings of scipy.optimize.least_squares]
+    session 1.71 / 6.5;  action class 1.85 / 7.0;  no gestures to gestures 6.66 / 19.9;  no locomotion to locomotion 2.63 / 5.5
+    b N7520-14.3 0.0306, b N7520-22.5 0.0258, b waist pitch 0.0786 (W N^-2 m^-2), P0 106.50 W; in-sample RMS error 6.33 W
+    braking / return coefficient 0.00 on all data, 0.00 to 0.15 over the 9 fits that leave out one session
+Braking split by the sign of the terminal power, check for local minima  [non-linear least squares, lowest sum of squares of the two solves above and 20 further starts]
+    session 1.71 / 6.5;  action class 1.85 / 7.0;  no gestures to gestures 6.01 / 17.0;  no locomotion to locomotion 2.63 / 5.5
+    b N7520-14.3 0.0305, b N7520-22.5 0.0258, b waist pitch 0.0786 (W N^-2 m^-2), P0 106.50 W; in-sample RMS error 6.33 W
+    braking / return coefficient 0.00 on all data, 0.00 to 0.15 over the 9 fits that leave out one session
+
+local minima of the form split by the terminal power (3a scaled solve, 3b solver defaults, 3c lowest sum of squares of all starts):
+in 4 of 24 fits a start of 3c reaches a sum of squares lower than that of 3a by more than 1e-6 of its value:
+                  split     held_out  rmse_3a  rmse_3b  rmse_3c  b_N7520_14_3a  b_N7520_14_3b  b_N7520_14_3c  test_mae_3a  test_mae_3b  test_mae_3c  test_max_3a  test_max_3b  test_max_3c
+       held-out session    session 7   6.6595   6.6595   6.6593         0.0277         0.0277         0.0305       1.3157       1.3157       1.3305       2.5008       2.5008       2.4883
+  held-out action class       reject   6.6466   6.6466   6.6465         0.0276         0.0274         0.0300       2.4557       2.4614       2.4271       3.5942       3.6013       3.5651
+  held-out action class         xray   6.4184   6.4184   6.4183         0.0275         0.0275         0.0305       0.5454       0.5454       0.5297       1.5305       1.5305       1.4122
+no gestures to gestures arm gestures  11.4267  11.4267  11.4251         0.0344         0.0344         0.0341       6.6779       6.6615       6.0131      19.9857      19.9307      16.9787
+in 2 of 24 fits the hold-out errors of 3a and 3b differ by more than 0.005 W:
+                  split     held_out  rmse_3a  rmse_3b  rmse_3c  b_N7520_14_3a  b_N7520_14_3b  b_N7520_14_3c  test_mae_3a  test_mae_3b  test_mae_3c  test_max_3a  test_max_3b  test_max_3c
+  held-out action class       reject   6.6466   6.6466   6.6465         0.0276         0.0274         0.0300       2.4557       2.4614       2.4271       3.5942       3.6013       3.5651
+no gestures to gestures arm gestures  11.4267  11.4267  11.4251         0.0344         0.0344         0.0341       6.6779       6.6615       6.0131      19.9857      19.9307      16.9787
+
+wrote braking_variants.csv (5 rows) and braking_variants_fits.csv (120 rows) into analysis_supplementary

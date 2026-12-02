@@ -1,0 +1,37 @@
+$ python analysis/20_paper_figures.py .
+
+arm, single-motor: n=1090, heating=0.057650 K/J, R2=0.926282
+waist, single-motor: n=218, heating=0.067510 K/J, R2=0.910305
+waist, equal split: n=218, heating=0.062043 K/J, R2=0.783495
+waist, free cross term: n=218, heating=0.066810 K/J, R2=0.910870
+  free cross coefficient / equal-split coefficient=1.074548
+waist rate difference vs signed pitch cross term: slope=0.135473 K/J, r=0.888398
+left_ankle: n=81, r=0.968354, slope=2.122432 K/W
+right_ankle: n=81, r=0.907178, slope=1.850879 K/W
+left ankle over 80 C: 27 segments; motor 2 over 80 C in 27 segments
+  mean losses: motor 1=2.1688 W, motor 2=18.9976 W, equal split=10.5832 W
+four ankle motors: temperature vs equal-split loss r=0.697864; vs single-motor loss r=0.900469
+segment without fitting rows: 2026-11-13|hands up - Run 3 - exec157033007 | frames 4 | fsm values [802] | duration 0.3 s
+fitting rows 5840, segments 111, sessions 9; frames 29781, segments in telemetry 112; total telemetry time 51.2 min; mean frame rate 9.69 Hz
+segment duration (s): min 0.3 median 29.9 max 37.5
+segments per action: {'hands up': 15, 'heart': 13, 'high five': 4, 'hug': 14, 'reject': 13, 'shake hand': 13, 'squat': 1, 'stand still': 13, 'step in place': 6, 'turn around': 9, 'walk forward': 6, 'xray': 4}
+saved fig2_sensor_and_timeseries
+ 2 s windows, standing and gestures  n = 1323  MAE 1.93  p90 4.11  p99 7.42  max 13.99 W
+ 2 s windows, locomotion             n =  247  MAE 4.97  p90 11.91  p99 26.60  max 45.02 W
+10 s windows, standing and gestures  n =  254  MAE 1.52  p90 3.34  p99 5.59  max 7.17 W
+10 s windows, locomotion             n =   46  MAE 3.65  p90 6.65  p99 13.04  max 14.62 W
+per-sample rmse (BMS rows, session held out): all 6.50, standing and gestures 3.46, locomotion 14.34 W
+locomotion segments: peak of BMS reading 233 W (mean over segments), peak of model through BMS response 232 W, peak of instantaneous model 346 W
+Figure 3 group robot B, standing and arm gestures 82
+Figure 3 group robot B, locomotion 21
+Figure 3 group robot A (all actions) 8
+saved fig3_heldout_session
+Figure 4: black-box rows taken from the nested-tuned results: ['ridge, 116 per-joint features', 'gradient boosting', 'random forest', 'MLP 64-64']
+saved fig4_physics_vs_blackbox
+saved fig5_gesture_net_power
+saved fig7_standing_stance
+          n       P  P_sd     qa  ankW   ankT  ankT_max
+stance                                                 
+deep     43  143.69  7.54 -15.07  7.75  65.14     75.92
+shallow  59  121.45  3.81  -7.83  1.14  48.38     55.93
+corr P~qa: -0.935  n segments: 102  of which robot B: 102

@@ -1,0 +1,37 @@
+$ python analysis/42_structure_variants.py .
+
+== check: proposed model on all data (Table S4, first row; W) ==
+   held-out session 1.65 / 5.8, held-out action class 2.13 / 6.5, no gestures 4.6 / 11.5, no locomotion 2.5 / 5.5; b N7520-14.3 0.0220, N7520-22.5 0.0267, waist pitch 0.0856; eta 0.65
+
+== A. coefficients of ankle pitch and waist pitch linear in the pitch angle (robot B: 5459 rows, 103 segments, 8 sessions) ==
+   ankle pitch angle over the frames outside the damping state: percentiles 1 and 99 -21.3 and -2.6 deg (span 18.7 deg), extremes -31.3 and -1.1 deg, mean -10.3 deg
+   waist pitch angle over the frames outside the damping state: percentiles 1 and 99 -3.6 and 6.4 deg (span 10.0 deg), extremes -8.8 and 16.4 deg, mean -0.1 deg
+   mean ankle pitch angle: left -12.6 deg, right -7.9 deg
+   proposed model, Eq. (2), fitted on robot B only
+      held-out session 1.582 W (largest 6.19 W); held-out action class 2.21 W; no gestures 7.5 W; no locomotion 2.8 W
+   ankle pitch and waist pitch coefficients linear in the pitch angle, angle of each joint measured from its own mean
+      held-out session 1.557 W (largest 6.20 W); held-out action class 2.34 W; no gestures 13.7 W; no locomotion 3.3 W
+      ankle pitch: +6.1% per 10 deg; sessions resampled, 500 replicates: -0.9% to +14.0%; all 6435 multisets: -1.1% to +13.2%; coefficient at the mean angle 0.0821, change +0.00498 per 10 deg
+      waist pitch: -34.5% per 10 deg; sessions resampled, 500 replicates: -58.7% to +16.0%; all 6435 multisets: -58.0% to +18.9%; coefficient at the mean angle 0.1094, change -0.03779 per 10 deg
+   ankle pitch and waist pitch coefficients linear in the pitch angle, angle measured from the joint zero
+      held-out session 1.550 W (largest 6.18 W); held-out action class 2.31 W; no gestures 15.0 W; no locomotion 3.3 W
+      ankle pitch: +3.8% per 10 deg; sessions resampled, 500 replicates: -4.1% to +11.1%; all 6435 multisets: -4.5% to +11.0%; coefficient at the mean angle 0.0810, change +0.00307 per 10 deg
+         relative to the coefficient at zero angle: +3.6% (-4.3% to +10.0%; all multisets -4.7% to +9.9%)
+      waist pitch: -34.6% per 10 deg; sessions resampled, 500 replicates: -58.7% to +11.0%; all 6435 multisets: -58.0% to +13.6%; coefficient at the mean angle 0.1107, change -0.03833 per 10 deg
+         relative to the coefficient at zero angle: -34.7% (-58.9% to +11.0%; all multisets -58.2% to +13.5%)
+
+== B. friction and interaction terms in the net-power framing (74 gesture segments, 4363 rows, 6 sessions; hold phase, session withheld; W) ==
+   net power, whole-body copper terms (one coefficient per joint type), no added terms
+      hold: bias -0.31, mean absolute error 1.609, largest 5.96
+   net power, whole-body copper terms (one coefficient per joint type), with Coulomb and viscous terms per arm joint
+      hold: bias -0.30, mean absolute error 1.612, largest 5.99; added terms: 14, of which non-zero on all gesture data: 1 (viscous_wrist_yaw = 0.3747); their contribution: mean 0.014 W, largest 1.04 W; folds with a non-zero added term: 5 of 6
+   net power, whole-body copper terms (one coefficient per joint type), with Coulomb, viscous and pairwise velocity-product terms
+      hold: bias -0.30, mean absolute error 1.612, largest 5.99; added terms: 35, of which non-zero on all gesture data: 1 (viscous_wrist_yaw = 0.3747); their contribution: mean 0.014 W, largest 1.04 W; folds with a non-zero added term: 5 of 6
+   net power, whole-body copper terms (coefficients shared by actuator, with temperature factor), no added terms
+      hold: bias -0.07, mean absolute error 1.675, largest 5.10
+   net power, whole-body copper terms (coefficients shared by actuator, with temperature factor), with Coulomb and viscous terms per arm joint
+      hold: bias -0.06, mean absolute error 1.675, largest 5.10; added terms: 14, of which non-zero on all gesture data: 1 (viscous_wrist_yaw = 0.1155); their contribution: mean 0.004 W, largest 0.32 W; folds with a non-zero added term: 4 of 6
+   net power, whole-body copper terms (coefficients shared by actuator, with temperature factor), with Coulomb, viscous and pairwise velocity-product terms
+      hold: bias -0.06, mean absolute error 1.675, largest 5.10; added terms: 35, of which non-zero on all gesture data: 1 (viscous_wrist_yaw = 0.1155); their contribution: mean 0.004 W, largest 0.32 W; folds with a non-zero added term: 4 of 6
+
+wrote structure_variants.csv (10 variants, 76 columns) and structure_variants_coefficients.csv (230 rows)

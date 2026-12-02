@@ -1,0 +1,7 @@
+﻿joints,n_joint_segments,n_with_temperature_change,slope_K_per_s_per_N2m2,slope_ci_low,slope_ci_high,ratio_to_N7520_22p5,ratio_ci_low,ratio_ci_high,ratio_ci_low_5000,ratio_ci_high_5000,ratio_without_temperature_term
+"N7520-14.3: hip pitch, hip yaw, waist yaw",545,189,0.00101942,0.000947701,0.00108231,1.54894,1.39302,1.81959,1.37025,1.81784,2.14061
+"N7520-22.5: hip roll, knee",436,220,0.000658141,0.000545479,0.000726942,,,,,,
+hip pitch alone,218,125,0.000969042,0.000865515,0.0010614,1.47239,1.26291,1.80827,1.25607,1.78322,2.06568
+hip yaw alone,218,60,0.001493,0.00115381,0.00170505,2.26851,1.87697,2.64126,1.81598,2.69112,2.67627
+waist yaw alone,109,4,0.000114354,-0.000103541,0.000380444,0.173753,-0.166291,0.610049,-0.176354,0.632527,-0.0376581
+power fit (g1_power_model_v2.json): ratio of the two copper-loss coefficients,,,,,,0.823609,,,,,

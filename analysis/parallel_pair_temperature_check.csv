@@ -1,0 +1,19 @@
+﻿quantity,name,label,proposed,pair_mean_temperature,difference,relative_change_percent
+coefficient,const,P0 (W),105.80413,105.81019,0.00606,0.00573
+coefficient,cu_N7520_14,"b, N7520-14.3",0.022,0.02128,-0.00072,-3.25906
+coefficient,cu_N7520_22,"b, N7520-22.5",0.02671,0.0268,9e-05,0.35003
+coefficient,cu_ankle_pitch,"b, ankle pitch",0.0786,0.07845,-0.00015,-0.19029
+coefficient,cu_ankle_roll,"b, ankle roll",0.27123,0.27009,-0.00114,-0.42044
+coefficient,cu_waist_roll,"b, waist roll",0.23211,0.23673,0.00463,1.99337
+coefficient,cu_waist_pitch,"b, waist pitch",0.08558,0.08631,0.00073,0.84864
+coefficient,cu_N5020_arm,"b, N5020 arm",0.32423,0.32408,-0.00015,-0.04683
+coefficient,cu_W4010,"b, W4010",0.77261,0.77498,0.00237,0.3071
+coefficient,mech_neg,eta,0.64851,0.64655,-0.00197,-0.30339
+"held-out segment-mean error, mean absolute error (W)",held-out session,111 segments,1.65433,1.66565,0.01132,
+"held-out segment-mean error, largest error (W)",held-out session,111 segments,5.79395,5.79358,-0.00036,
+"held-out segment-mean error, mean absolute error (W)",held-out action class,111 segments,2.13019,2.14098,0.01079,
+"held-out segment-mean error, largest error (W)",held-out action class,111 segments,6.515,6.52893,0.01393,
+"held-out segment-mean error, mean absolute error (W)",no gestures -> gestures,76 segments,4.60137,4.63286,0.0315,
+"held-out segment-mean error, largest error (W)",no gestures -> gestures,76 segments,11.48957,11.61516,0.12559,
+"held-out segment-mean error, mean absolute error (W)",no locomotion -> locomotion,21 segments,2.53731,2.56262,0.02531,
+"held-out segment-mean error, largest error (W)",no locomotion -> locomotion,21 segments,5.48585,5.71259,0.22674,

@@ -1,0 +1,61 @@
+$ python analysis/19_stance_sequence.py .
+
+stance at the start of each segment, in time order (D = deep, ankle < -0.20 rad; s = shallow):
+boot 0 2026-08-04: ????????   runs: 11111111  n=8
+boot 1 2026-11-06: DDDDDDDDDDDD   runs: 123123123123  n=12
+boot 2 2026-11-11: ssssssssssssssssssssss   runs: 1233213212311321321321  n=22
+boot 3 2026-11-11: DD   runs: 32  n=2
+boot 4 2026-11-13: DDDDDDD   runs: 1111111  n=7
+boot 5 2026-11-13: DDDDDDDDDDDDDDDDDDDD   runs: 22222233333311111111  n=20
+boot 6 2026-11-13: DDsssssssssss   runs: 3444444555555  n=13
+boot 7 2026-11-18: ssssssssssssssssss   runs: 321321321321321231  n=18
+boot 8 2026-11-18: sssssssss   runs: 123123123  n=9
+
+2026-11-13 by run (round) and boot:
+          n  deep     qa      ta        P
+boot run                                 
+4    1    7     7 -0.291  14.530  155.023
+5    1    8     8 -0.283  13.762  146.948
+     2    6     6 -0.271  13.625  144.910
+     3    6     6 -0.265  12.705  142.607
+6    3    1     1 -0.291  13.931  148.761
+     4    6     1 -0.143  -0.479  119.026
+     5    6     0 -0.130  -2.154  117.603
+
+all dates by run:
+                     n  deep     qa        P
+date       boot run                         
+2026-08-04 0    1    8     0    NaN  124.744
+2026-11-06 1    1    4     4 -0.285  148.314
+                2    4     4 -0.285  151.765
+                3    4     4 -0.265  144.456
+2026-11-11 2    1    8     0 -0.140  124.563
+                2    7     0 -0.141  123.502
+                3    7     0 -0.141  123.764
+           3    2    1     1 -0.248  132.134
+                3    1     1 -0.248  131.590
+2026-11-13 4    1    7     7 -0.291  155.023
+           5    1    8     8 -0.283  146.948
+                2    6     6 -0.271  144.910
+                3    6     6 -0.265  142.607
+           6    3    1     1 -0.291  148.761
+                4    6     1 -0.143  119.026
+                5    6     0 -0.130  117.603
+2026-11-18 7    1    6     0 -0.142  123.439
+                2    6     0 -0.142  121.548
+                3    6     0 -0.140  117.399
+           8    1    3     0 -0.115  114.962
+                2    3     0 -0.128  117.747
+                3    3     0 -0.121  114.903
+
+stance at start vs end of the same segment:
+end      D   s
+stance        
+?        0   8
+D       22  21
+s        4  56
+
+segments where the stance differs from the previous segment of the same boot:
+                                              date  boot action  run prev stance  gap_min       P
+segid                                                                                            
+2026-11-13|hug - Run 4 - exec157033049  2026-11-13     6    hug    4    D      s     1.67  115.44

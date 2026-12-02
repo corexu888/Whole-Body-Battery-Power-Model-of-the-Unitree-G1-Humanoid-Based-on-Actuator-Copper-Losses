@@ -1,0 +1,31 @@
+$ python analysis/23_review_checks.py .
+
+== A. sensitivity to the sensor kernel (proposed model, W) ==
+                          scheme  rows  session_seg_mae  session_seg_max  rmse_static  rmse_loco  win2s_static_mae  win2s_loco_mae  nogesture_seg_mae  nogesture_seg_max
+    identified response (9 taps)  5840             1.65             5.79         3.46      14.41              1.93            4.98               4.60              11.49
+                boxcar, lags 1-6  5888             1.69             5.80         4.07      15.15              2.06            5.48               3.30               9.60
+            pure delay, 4 frames  5933             2.96            12.45         6.24      31.51              3.64           10.37              10.74              38.44
+            no alignment (lag 0)  6009             4.31            12.41        13.04      31.33              5.94           10.88              15.25              39.03
+fit on segment means (no kernel)   111             1.88             7.95          NaN        NaN               NaN             NaN              15.13              73.06
+
+== A2. kernel identified without the test data ==
+kernel of Section 2.3, Eq. (1): [0.    0.062 0.187 0.17  0.166 0.176 0.141 0.091 0.007]
+from non-gesture data only    : [0.086 0.062 0.121 0.13  0.188 0.086 0.116 0.142 0.068]  rows 1415  mean delay 0.42 s
+no gestures in kernel or fit -> gestures: segment MAE 4.74 W, largest 11.45 W (with the kernel of Section 2.3: 4.60 / 11.49)
+held-out session, kernel and coefficients both from the other sessions: segment MAE 1.65 W, median 1.07, largest 5.91 W (with the kernel of Section 2.3: 1.65 / 1.11 / 5.79), n = 111
+spread of the nine fold kernels (max - min per tap): [0.027 0.043 0.017 0.018 0.028 0.04  0.061 0.022 0.034]
+
+== B. arm use by gesture (hold minus standing before the motion, W; coefficients of the proposed model, without the temperature factor) ==
+             n    meas   left  right  waist   legs  weaker_arm_share     kind  waist_legs_share
+action                                                                                         
+hands up    14   42.84   7.16   7.15  10.97  15.92              0.50  two-arm              0.63
+heart       13   80.46  10.92   8.12  30.55  28.99              0.43  two-arm              0.74
+high five    4   21.61   1.19  10.87   6.56   2.71              0.10  one-arm              0.43
+hug         13   78.12  18.94  17.47  14.94  26.32              0.48  two-arm              0.53
+reject      13  107.57  48.44  33.98  11.69   9.85              0.41  two-arm              0.20
+shake hand  13    8.79   0.75   9.29   1.15  -1.30              0.07  one-arm             -0.02
+xray         4   54.46   6.10   7.22  22.83  18.07              0.46  two-arm              0.75
+all 74 segments                                              n=74  waist+legs 29.3 W of 60.5 W measured = 48.4%  (95% by segment 41.3-55.2%, by session 38.9-53.8%; 6 sessions) | segments with share > 50%: 40
+two-arm gestures: hands up, heart, hug, reject, xray         n=57  waist+legs 37.4 W of 75.0 W measured = 49.8%  (95% by segment 43.0-57.3%, by session 41.3-55.0%; 6 sessions) | segments with share > 50%: 39
+two-arm without reject                                       n=44  waist+legs 42.1 W of 65.4 W measured = 64.3%  (95% by segment 60.1-68.0%, by session 55.4-68.9%; 6 sessions) | segments with share > 50%: 38
+one-arm gestures                                             n=17  waist+legs 2.1 W of 11.8 W measured = 17.5%  (95% by segment -10.7-32.8%, by session -70.4-36.7%; 6 sessions) | segments with share > 50%: 1

@@ -1,0 +1,15 @@
+$ python analysis/25_blackbox_nested_tuning.py .
+
+{'model': 'ridge', 'session_mae': np.float64(2.0161670858167704), 'session_max': np.float64(8.111334842802535), 'action_mae': np.float64(3.3786290306109326), 'action_max': np.float64(18.375195211623986), 'worst_action': 'reject +13.9', 'nogest_mae': np.float64(56.24738264413475), 'nogest_max': np.float64(337.9030234676554), 'noloco_mae': np.float64(5.304139553192506), 'noloco_max': np.float64(11.468045299716248), 'minutes': 0.1461842139561971}
+   most frequent choice: {"{'m__alpha': np.float64(100.0)}": 19, "{'m__alpha': np.float64(10.0)}": 4}
+{'model': 'gradient boosting', 'session_mae': np.float64(3.427189996047475), 'session_max': np.float64(20.3997096072527), 'action_mae': np.float64(6.5392042531984105), 'action_max': np.float64(36.3932978677602), 'worst_action': 'reject -20.7', 'nogest_mae': np.float64(12.882689509235002), 'nogest_max': np.float64(38.78339695392441), 'noloco_mae': np.float64(11.709896026535846), 'noloco_max': np.float64(28.34343889568949), 'minutes': 2.421176854769389}
+   most frequent choice: {"{'learning_rate': 0.1, 'max_depth': 4}": 13, "{'learning_rate': 0.1, 'max_depth': 2}": 9}
+{'model': 'random forest', 'session_mae': np.float64(3.7494736195885268), 'session_max': np.float64(30.526047808785744), 'action_mae': np.float64(6.6526288709618555), 'action_max': np.float64(32.01932314624408), 'worst_action': 'reject -19.5', 'nogest_mae': np.float64(16.52050412172874), 'nogest_max': np.float64(45.37773410411594), 'noloco_mae': np.float64(24.471549059888996), 'noloco_max': np.float64(40.5241176008734), 'minutes': 2.640667756398519}
+   most frequent choice: {"{'min_samples_leaf': 2}": 17, "{'min_samples_leaf': 10}": 6}
+{'model': 'MLP 64-64', 'session_mae': np.float64(5.214766344833913), 'session_max': np.float64(26.1287853782527), 'action_mae': np.float64(72.12885950972628), 'action_max': np.float64(669.0946539405762), 'worst_action': 'reject +531.6', 'nogest_mae': np.float64(266.4735375615555), 'nogest_max': np.float64(1566.6267976595918), 'noloco_mae': np.float64(323.84185600430067), 'noloco_max': np.float64(400.08407309919613), 'minutes': 12.916211195786794}
+   most frequent choice: {"{'m__alpha': 10.0}": 16, "{'m__alpha': 0.001}": 5}
+            model  session_mae  session_max  action_mae  action_max  worst_action  nogest_mae  nogest_max  noloco_mae  noloco_max  minutes
+            ridge         2.02         8.11        3.38       18.38  reject +13.9       56.25      337.90        5.30       11.47     0.15
+gradient boosting         3.43        20.40        6.54       36.39  reject -20.7       12.88       38.78       11.71       28.34     2.42
+    random forest         3.75        30.53        6.65       32.02  reject -19.5       16.52       45.38       24.47       40.52     2.64
+        MLP 64-64         5.21        26.13       72.13      669.09 reject +531.6      266.47     1566.63      323.84      400.08    12.92

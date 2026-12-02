@@ -1,0 +1,3 @@
+﻿set,n_holds,prediction_lower_by_W_mean,prediction_lower_by_W_largest,hottest_arm_motor_rise_K_mean,measured_power_second_half_W_mean,hold_with_largest_shift,measured_power_second_half_of_that_hold_W
+other gestures,62,0.725324,2.76512,3.65699,181.405,2026-11-18|Arm\Heart - Run 3,230.199
+reject,13,3.18622,8.02884,13.6718,237.577,2026-11-18|Arm\Reject - Run 1,279.052

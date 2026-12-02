@@ -1,0 +1,98 @@
+$ python analysis/10_extra_checks.py .
+
+== a. time-alignment sensitivity: shift the BMS response by s frames (LOBO-CV) ==
+ shift -2 frames: rmse arm 6.42  rmse loco 16.32  n=5888
+ shift -1 frames: rmse arm 4.81  rmse loco 15.21  n=5862
+ shift +0 frames: rmse arm 3.50  rmse loco 14.31  n=5840
+ shift +1 frames: rmse arm 3.93  rmse loco 14.33  n=5817
+ shift +2 frames: rmse arm 5.83  rmse loco 15.26  n=5798
+
+== b. alternative estimation: steady frames only (no BMS filter), all coefficients vs the reference structure ==
+ steady fresh rows: 4180 from 111 segments
+                     modelB  steady_only
+const              106.5261     104.9840
+cu_hip_pitch         0.0116       0.0060
+cu_hip_roll          0.0272       0.0307
+cu_hip_yaw           0.0003       0.0069
+cu_knee              0.0268       0.0306
+cu_ankle_pitch       0.0793       0.0795
+cu_ankle_roll        0.2591       0.2923
+cu_waist_yaw         0.6694       1.2968
+cu_waist_roll        0.2724       0.2756
+cu_waist_pitch       0.1002       0.0977
+cu_shoulder_pitch    0.2999       0.3597
+cu_shoulder_roll     0.2510       0.2228
+cu_shoulder_yaw      0.4563       0.4107
+cu_elbow             0.3830       0.3811
+cu_wrist_roll        0.0000       0.0000
+cu_wrist_pitch       0.0000       0.3561
+cu_wrist_yaw         0.5986       0.6886
+mech_pos             1.0000       1.0000
+mech_neg             0.6176       0.0000
+ reference structure on steady rows: bias -0.11  rmse 2.42
+
+== c. same model on the mainboard reading (10 Hz, per frame, no filter) with one intercept per boot ==
+                   modelB(BMS)  mainboard
+boot0                      NaN    98.4700
+boot1                      NaN    99.0722
+boot2                      NaN    86.4148
+boot3                      NaN    80.4777
+boot4                      NaN    85.7761
+boot5                      NaN    87.1691
+boot6                      NaN    83.4077
+boot7                      NaN    87.2615
+boot8                      NaN    89.4676
+const                 106.5261        NaN
+cu_ankle_pitch          0.0793     0.0713
+cu_ankle_roll           0.2591     0.4464
+cu_elbow                0.3830     0.3300
+cu_hip_pitch            0.0116     0.0231
+cu_hip_roll             0.0272     0.0268
+cu_hip_yaw              0.0003     0.0165
+cu_knee                 0.0268     0.0205
+cu_shoulder_pitch       0.2999     0.2058
+cu_shoulder_roll        0.2510     0.3493
+cu_shoulder_yaw         0.4563     0.5240
+cu_waist_pitch          0.1002     0.1109
+cu_waist_roll           0.2724     0.0252
+cu_waist_yaw            0.6694     0.2927
+cu_wrist_pitch          0.0000     0.1143
+cu_wrist_roll           0.0000     0.2466
+cu_wrist_yaw            0.5986     0.0000
+mech_neg                0.6176     0.8515
+mech_pos                1.0000     1.0000
+ frame-level rmse vs mainboard: arm/static 4.12 W, locomotion 29.32 W
+ single-intercept fit to mainboard target -> per-boot bias:
+{0: -8.9, 1: -8.32, 2: 1.6, 3: 6.31, 4: 1.69, 5: -0.05, 6: 4.11, 7: 0.93, 8: 1.26}  (P0_mb = 86.6)
+ single-intercept fit to BMS target (in-sample) -> per-boot bias:
+{0: -1.6, 1: 0.68, 2: -0.3, 3: 4.31, 4: -2.93, 5: 0.35, 6: 1.01, 7: 0.43, 8: -0.32}
+
+== d. peaks: instantaneous model vs mainboard reading (+ boot offset) ==
+               peak_meas  peak_pred  d_mean  d_min  d_max   n
+action                                                       
+hands up           185.9      187.6     1.7  -10.1   18.0  16
+heart              371.3      369.0    -2.2  -36.6   39.1  13
+high five          199.8      209.2     9.4   -7.0   35.4   4
+hug                219.9      218.3    -1.5  -16.3    5.8  14
+reject             306.8      285.3   -21.5  -74.1   80.2  13
+shake hand         154.0      151.7    -2.3  -20.3    7.1  13
+squat              351.9      363.2    11.3   11.3   11.3   1
+stand still        137.2      134.8    -2.4   -6.9    1.6  13
+step in place      450.9      377.6   -73.3 -223.7   43.8   6
+turn around        284.2      298.1    13.9  -41.1   83.9   9
+walk forward       360.0      369.5     9.5  -41.9   42.1   6
+xray               218.3      207.2   -11.0  -23.5   -3.7   4
+BMS-reading peak per segment (model passed through the BMS response): mean diff by action
+action  hands up  heart  high five  hug  reject  shake hand  squat  stand still  step in place  turn around  walk forward  xray
+mean        -1.1   -0.5       -5.0 -1.8     1.2        -1.6    9.7         -1.8          -23.4         -2.7          -4.5   3.7
+min         -6.2  -23.8      -12.1 -3.6   -16.1        -6.8    9.7         -5.5          -38.1        -17.1         -19.9  -1.1
+max          3.8   21.9       10.7  0.1    17.3         0.5    9.7          2.0           -8.3          8.9           4.2  10.4
+
+== e. window-level errors (LOBO-CV), non-overlapping windows inside segments ==
+  2-s windows | arm/static: mae 1.99 p90 4.25 p99 7.23 max 16.07 (n=1213) | locomotion: mae 5.28 p90 12.68 p99 26.22 max 29.09 (n=225)
+  5-s windows | arm/static: mae 1.77 p90 3.94 p99 6.57 max 8.28 (n=472) | locomotion: mae 4.05 p90 9.21 p99 14.30 max 16.91 (n=85)
+ 10-s windows | arm/static: mae 1.57 p90 3.48 p99 5.65 max 6.24 (n=240) | locomotion: mae 3.49 p90 8.04 p99 11.15 max 11.50 (n=41)
+
+== f. June text dump (robot A, other script, ~1 Hz); input not part of the released data ==
+
+[the script stopped here with: FileNotFoundError: [Errno 2] No such file or directory: '.\\data\\2026-06-08_robotA_arm_gestures_text_dump\\heart_monitor.txt']

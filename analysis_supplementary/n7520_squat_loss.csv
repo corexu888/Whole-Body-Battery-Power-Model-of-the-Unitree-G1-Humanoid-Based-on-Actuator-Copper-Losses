@@ -1,0 +1,4 @@
+﻿coefficient_set,b_N7520_14,loss_all_frames_W,loss_frames_outside_damping_state_W,loss_all_frames_with_temperature_factor_W,loss_frames_outside_damping_state_with_temperature_factor_W,largest_loss_of_a_frame_W,segment,frames,frames_outside_damping_state,duration_s,largest_abs_torque_hip_pitch_Nm,largest_abs_torque_hip_yaw_Nm,largest_abs_torque_waist_yaw_Nm
+proposed model (coefficient free),0.021997,2.6323,4.2197,2.6323,4.2197,19.7266,2026-08-04|squat,270,168,28.5568,21.2695,13.5911,3.3558
+ratio fixed at 1.55,0.037383,4.4735,7.1712,4.4735,7.1712,33.5247,2026-08-04|squat,270,168,28.5568,21.2695,13.5911,3.3558
+ratio fixed at 2.4757,0.052375,6.2675,10.0471,6.2676,10.0471,46.9692,2026-08-04|squat,270,168,28.5568,21.2695,13.5911,3.3558

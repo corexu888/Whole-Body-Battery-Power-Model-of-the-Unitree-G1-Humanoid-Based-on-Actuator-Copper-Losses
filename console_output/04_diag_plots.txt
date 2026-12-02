@@ -1,0 +1,3 @@
+$ python analysis/04_diag_plots.py .
+
+saved

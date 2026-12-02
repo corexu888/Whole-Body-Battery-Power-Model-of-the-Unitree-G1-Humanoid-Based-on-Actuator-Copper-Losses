@@ -1,0 +1,5 @@
+﻿frame_set,motion,segments,frames,joint_frames,braking_joint_frames,braking_joint_frames_with_positive_terminal_power,share_of_braking_joint_frames_with_positive_terminal_power_percent,joint_frames_with_negative_terminal_power,frames_with_a_negative_terminal_percent,mean_power_at_negative_terminals_W,mean_power_per_negative_terminal_W,mean_braking_mechanical_power_W
+all frames outside the damping state,locomotion,21,4674,135546,56305,42992,76.3556,13313,75.3958,3.5812,1.2573,9.1146
+all frames outside the damping state,elsewhere,91,24968,724072,295800,273493,92.4588,22307,51.4378,0.1383,0.1548,0.7868
+frames that are rows of the fit (fresh BMS sample),locomotion,21,909,26361,10883,8196,75.3101,2687,75.7976,3.7897,1.282,9.445
+frames that are rows of the fit (fresh BMS sample),elsewhere,90,4931,142999,58193,53772,92.4029,4421,50.6794,0.1477,0.1647,0.816

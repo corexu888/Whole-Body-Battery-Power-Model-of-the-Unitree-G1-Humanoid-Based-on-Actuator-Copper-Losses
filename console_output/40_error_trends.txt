@@ -1,0 +1,41 @@
+$ python analysis/40_error_trends.py .
+
+check: held-out session, segment means: MAE 1.65 W, largest 5.79 W, n = 111
+
+== A. held-out error of a segment against operating conditions: 111 segments, 9 sessions ==
+largest difference to err_v2 of v2_segment_errors_cv.csv: 0.0005 W (111 segments compared)
+largest difference to error_W of Table S1: 0.0050 W (111 segments compared)
+sessions with the most negative and the most positive mean error: 5 (-4.01 W, 7 segments, mean motor temperature 41.2 C) and 4 (+5.28 W, 2 segments, 47.3 C); coolest session: 5
+locomotion segments: 21, by session: {2: 12, 9: 9}
+slope of the held-out error with 95% intervals: points independent, +-1.96 standard errors | points independent, Student t | sessions resampled, 500 replicates, seed 7 | sessions resampled, all 24310 possible resamples of 9 sessions
+   pack voltage                          | all segments                            | session means kept                  | n = 111 | slope -0.2161 W/V, r = -0.10 | -0.6160 to +0.1838 | -0.6205 to +0.1883 | -2.0178 to +0.4697 | -2.0231 to +0.4684
+   state of charge                       | all segments                            | session means kept                  | n = 111 | slope -0.0036 W per %, r = -0.02 | -0.0394 to +0.0322 | -0.0398 to +0.0326 | -0.1466 to +0.0493 | -0.1413 to +0.0514
+   measured mean power of the segment    | all segments                            | session means kept                  | n = 111 | slope -0.0347 W per W, r = -0.29 | -0.0562 to -0.0133 | -0.0564 to -0.0130 | -0.0822 to -0.0049 | -0.0857 to -0.0056
+   mean motor temperature of the segment | all segments                            | session means kept                  | n = 111 | slope +0.3241 W/K, r = +0.37 | +0.1706 to +0.4775 | +0.1689 to +0.4792 | +0.0719 to +0.7911 | +0.0700 to +0.8058
+   mean motor temperature of the segment | all segments                            | session means one point per session | n =   9 | slope +0.7649 W/K, r = +0.74 | +0.2540 to +1.2758 | +0.1485 to +1.3812 | - | -
+   mean motor temperature of the segment | all segments                            | session means removed               | n = 111 | slope -0.1769 W/K, r = -0.12 | -0.4534 to +0.0997 | -0.4565 to +0.1028 | -0.9163 to +0.1799 | -0.8338 to +0.1735
+   mean motor temperature of the segment | all segments without sessions 4 and 5   | session means kept                  | n = 102 | slope +0.1550 W/K, r = +0.21 | +0.0105 to +0.2994 | +0.0088 to +0.3012 | -0.0653 to +0.3428 | -0.0647 to +0.3537
+   mean motor temperature of the segment | locomotion segments                     | session means removed               | n =  21 | slope -1.3497 W/K, r = -0.47 | -2.5049 to -0.1944 | -2.5833 to -0.1160 | - | -
+   pack voltage                          | all segments                            | session means removed               | n = 111 | slope -1.8295 W/V, r = -0.43 | -2.5511 to -1.1079 | -2.5592 to -1.0998 | -2.8589 to +0.1826 | -2.8550 to +0.1773
+   state of charge                       | all segments                            | session means removed               | n = 111 | slope -0.1185 W per %, r = -0.31 | -0.1867 to -0.0502 | -0.1875 to -0.0495 | -0.3227 to +0.0193 | -0.3068 to +0.0197
+   measured mean power of the segment    | all segments                            | session means removed               | n = 111 | slope -0.0189 W per W, r = -0.18 | -0.0383 to +0.0004 | -0.0385 to +0.0006 | -0.0709 to +0.0112 | -0.0766 to +0.0121
+session means removed, all segments: the standard error grows by a factor of 1.039 if the 9 session means are counted as fitted parameters; Student t interval with the 101 degrees of freedom that remain: -0.4676 to +0.1139
+session means removed, locomotion segments: the standard error grows by a factor of 1.027 if the 2 session means are counted as fitted parameters; Student t interval with the 18 degrees of freedom that remain: -2.6218 to -0.0775
+
+== B. energy of the moving window of the locomotion segments, session withheld (Table 5) ==
+telemetry against Table S1, 18 segments: largest difference of the measured energy 0.004 J, of the error 0.005 J and 0.003%; of the rounded window limits 0.00 s
+constant term 105.80 W; errors are predicted minus measured; mean power = energy of a window / its duration, averaged over the segments
+   source    window_limits grouped_by         group  segments  duration_s  mean_power_W  energy_J  mae_J  mae_pct  bias_J  bias_pct  largest_pct  mae_pct_above_P0  eq_w_mae_pct  eq_w_bias_pct
+ Table S1 rounded to 0.1 s     motion  walk forward         6        8.53        212.39   1812.34  47.23     2.62   -5.80     -0.34         4.18              5.22           NaN            NaN
+ Table S1 rounded to 0.1 s     motion step in place         6       18.80        195.51   3675.54  61.95     1.68  -44.56     -1.20         2.61              3.66           NaN            NaN
+ Table S1 rounded to 0.1 s     motion   turn around         6        2.78        203.23    565.74  16.70     3.02   14.06      2.21         5.79              6.34           NaN            NaN
+ Table S1 rounded to 0.1 s        all           all        18       10.04        203.71   2017.87  41.96     2.44  -12.10      0.22         5.79              5.07           NaN            NaN
+ Table S1 rounded to 0.1 s    session     session 2         9       10.17        203.78   2036.26  39.38     2.27  -15.59     -0.15         5.79              4.71           NaN            NaN
+ Table S1 rounded to 0.1 s    session     session 9         9        9.91        203.64   1999.48  44.54     2.60   -8.61      0.59         4.13              5.43           NaN            NaN
+telemetry      not rounded     motion  walk forward         6        8.51        212.99   1812.33  47.23     2.62   -5.80     -0.34         4.18              5.20          2.76          -0.41
+telemetry      not rounded     motion step in place         6       18.82        195.35   3675.54  61.95     1.68  -44.56     -1.20         2.61              3.66          1.88          -1.46
+telemetry      not rounded     motion   turn around         6        2.78        204.53    565.74  16.70     3.01   14.06      2.21         5.79              6.29          3.02           1.97
+telemetry      not rounded        all           all        18       10.03        204.29   2017.87  41.96     2.44  -12.10      0.22         5.79              5.05          2.56           0.03
+telemetry      not rounded    session     session 2         9       10.16        203.78   2036.27  39.38     2.27  -15.59     -0.15         5.79              4.71          2.77          -0.32
+telemetry      not rounded    session     session 9         9        9.90        204.80   1999.48  44.54     2.60   -8.61      0.59         4.13              5.39          2.34           0.39
+left out of Table 5: 3 segments (fewer than four BMS samples in the window); windows of 1.23 to 1.35 s with 3 to 3 BMS readings

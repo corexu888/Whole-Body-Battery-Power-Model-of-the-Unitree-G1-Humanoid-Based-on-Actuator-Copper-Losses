@@ -1,0 +1,41 @@
+$ python analysis/05_bms_response.py .
+
+fresh-BMS rows: 5473
+
+[segments without locomotion] n=4639  sum(h)=1.005  centroid lag=0.43 s  resid sd=2.67 W  (sd y=37.9)
+ NNLS h (k=0..): [0.    0.062 0.186 0.169 0.165 0.175 0.14  0.091 0.007 0.    0.    0.
+ 0.    0.    0.    0.    0.    0.    0.    0.    0.    0.005 0.    0.
+ 0.    0.003]
+ OLS  h (k=0..): [-0.017  0.086  0.181  0.167  0.168  0.174  0.137  0.098  0.023 -0.024
+  0.017  0.014 -0.05   0.023 -0.012  0.002  0.01   0.    -0.001 -0.004
+  0.004  0.005 -0.001  0.003 -0.009  0.008]
+   point sample at lag 3: resid sd 6.97;   point sample at lag 4: resid sd 6.06;   point sample at lag 5: resid sd 6.21;   point sample at lag 6: resid sd 8.73;   point sample at lag 7: resid sd 11.41;   point sample at lag 8: resid sd 13.71;
+   boxcar lags 1-5: resid sd 4.21;   boxcar lags 2-6: resid sd 2.89;   boxcar lags 3-7: resid sd 4.03;   boxcar lags 2-7: resid sd 3.02;   boxcar lags 1-6: resid sd 3.13;   boxcar lags 3-8: resid sd 5.06;   boxcar lags 4-8: resid sd 6.61;   boxcar lags 1-10: resid sd 5.25;   boxcar lags 2-11: resid sd 6.91;   boxcar lags 0-9: resid sd 4.17;
+
+[locomotion] n=834  sum(h)=0.978  centroid lag=0.60 s  resid sd=15.09 W  (sd y=36.4)
+ NNLS h (k=0..): [0.071 0.046 0.109 0.108 0.159 0.073 0.089 0.094 0.021 0.028 0.021 0.031
+ 0.052 0.018 0.    0.018 0.    0.    0.    0.031 0.    0.    0.    0.003
+ 0.005 0.   ]
+ OLS  h (k=0..): [ 0.068  0.047  0.108  0.113  0.158  0.071  0.097  0.095  0.02   0.03
+  0.021  0.039  0.052  0.021 -0.01   0.024 -0.002 -0.008 -0.015  0.041
+ -0.004  0.006 -0.02   0.015  0.008 -0.001]
+   point sample at lag 3: resid sd 33.42;   point sample at lag 4: resid sd 34.28;   point sample at lag 5: resid sd 37.92;   point sample at lag 6: resid sd 38.09;   point sample at lag 7: resid sd 36.28;   point sample at lag 8: resid sd 36.11;
+   boxcar lags 1-5: resid sd 18.80;   boxcar lags 2-6: resid sd 18.20;   boxcar lags 3-7: resid sd 17.71;   boxcar lags 2-7: resid sd 16.86;   boxcar lags 1-6: resid sd 17.74;   boxcar lags 3-8: resid sd 17.42;   boxcar lags 4-8: resid sd 18.48;   boxcar lags 1-10: resid sd 16.37;   boxcar lags 2-11: resid sd 16.83;   boxcar lags 0-9: resid sd 16.16;
+
+[all] n=5473  sum(h)=1.004  centroid lag=0.47 s  resid sd=6.70 W  (sd y=37.7)
+ NNLS h (k=0..): [0.057 0.057 0.135 0.159 0.19  0.109 0.108 0.117 0.017 0.012 0.    0.
+ 0.021 0.    0.    0.    0.    0.    0.    0.015 0.    0.    0.    0.003
+ 0.004 0.   ]
+ OLS  h (k=0..): [ 0.052  0.058  0.137  0.168  0.185  0.106  0.115  0.116  0.015  0.014
+  0.001  0.011  0.03  -0.005 -0.028  0.009 -0.    -0.007 -0.018  0.039
+ -0.002  0.008 -0.021  0.017  0.012 -0.008]
+   point sample at lag 3: resid sd 14.54;   point sample at lag 4: resid sd 14.50;   point sample at lag 5: resid sd 15.87;   point sample at lag 6: resid sd 16.90;   point sample at lag 7: resid sd 17.63;   point sample at lag 8: resid sd 18.92;
+   boxcar lags 1-5: resid sd 8.30;   boxcar lags 2-6: resid sd 7.59;   boxcar lags 3-7: resid sd 7.85;   boxcar lags 2-7: resid sd 7.14;   boxcar lags 1-6: resid sd 7.50;   boxcar lags 3-8: resid sd 8.24;   boxcar lags 4-8: resid sd 9.44;   boxcar lags 1-10: resid sd 8.01;   boxcar lags 2-11: resid sd 9.14;   boxcar lags 0-9: resid sd 7.38;
+boot 0 2026-08-04: P_bms = 0.984 * P_mb + 13.2   (n=8, P_mb range 119-173)
+boot 1 2026-11-06: P_bms = 0.981 * P_mb + 12.4   (n=12, P_mb range 145-176)
+boot 2 2026-11-11: P_bms = 1.005 * P_mb + 19.1   (n=22, P_mb range 106-148)
+boot 4 2026-11-13: P_bms = 1.022 * P_mb + 21.8   (n=7, P_mb range 123-155)
+boot 5 2026-11-13: P_bms = 1.044 * P_mb + 13.3   (n=20, P_mb range 119-167)
+boot 6 2026-11-13: P_bms = 0.982 * P_mb + 24.1   (n=14, P_mb range 95-142)
+boot 7 2026-11-18: P_bms = 1.002 * P_mb + 19.1   (n=18, P_mb range 99-154)
+boot 8 2026-11-18: P_bms = 0.957 * P_mb + 23.8   (n=9, P_mb range 120-155)

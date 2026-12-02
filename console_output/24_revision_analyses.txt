@@ -1,0 +1,86 @@
+$ python analysis/24_revision_analyses.py .
+
+== 1. held-out session: one row per fold (W) ==
+     robot        date  segments   mae  bias  largest
+boot                                                 
+0        A  2026-08-04         8  2.33 -1.78     3.91
+1        B  2026-11-06        12  2.94  1.04     5.79
+2        B  2026-11-11        22  0.83 -0.39     2.92
+3        B  2026-11-11         2  5.28  5.28     5.64
+4        B  2026-11-13         7  4.01 -4.01     5.67
+5        B  2026-11-13        20  1.06  0.55     3.01
+6        B  2026-11-13        13  1.29  1.29     2.49
+7        B  2026-11-18        18  0.80  0.74     1.85
+8        B  2026-11-18         9  2.30  0.20     4.41
+MAE weighted by segment 1.65 W; mean of the nine session MAEs 2.31 W; median of session MAEs 2.30 W
+
+== 2. 95% intervals: resampling segments (300) vs resampling whole sessions (500) ==
+                    coef    seg_lo    seg_hi  session_lo  session_hi  width_ratio
+const           105.8041  105.0989  106.6297    103.8253    107.4856       2.3911
+cu_N7520_14       0.0220    0.0090    0.0330      0.0056      0.0360       1.2640
+cu_N7520_22       0.0267    0.0247    0.0294      0.0234      0.0309       1.5931
+cu_ankle_pitch    0.0786    0.0760    0.0809      0.0717      0.0837       2.4237
+cu_ankle_roll     0.2712    0.2193    0.3166      0.1755      0.3775       2.0760
+cu_waist_roll     0.2321    0.1594    0.3055      0.1743      0.3041       0.8891
+cu_waist_pitch    0.0856    0.0761    0.0975      0.0742      0.1035       1.3667
+cu_N5020_arm      0.3242    0.3055    0.3371      0.3051      0.3448       1.2538
+cu_W4010          0.7726    0.6449    0.9460      0.5535      0.9641       1.3636
+mech_pos          1.0000    1.0000    1.0000      1.0000      1.0000          NaN
+mech_neg          0.6485    0.4304    0.7870      0.4033      0.8934       1.3748
+
+== 3. prediction interval, all variance parts estimated without the test session ==
+coverage of +-1.96 sd: 108 of 111 segments (97%); of +-1 sd: 85%; mean sd 3.16 W (session part 1.80-3.02, segment part 1.31-1.70)
+boot                0      1      2     3     4      5      6      7     8
+n                8.00  12.00  22.00  2.00  7.00  20.00  13.00  18.00  9.00
+covered          8.00  12.00  22.00  0.00  6.00  20.00  13.00  18.00  9.00
+sd               2.97   3.19   3.15  2.42  2.58   3.53   3.18   3.18  3.09
+sd_session_part  2.47   2.80   2.64  1.80  2.01   3.02   2.70   2.67  2.67
+
+== 4. net power during the hold by gesture; intervals from the 300 bootstrap coefficient sets (W) ==
+               kind   n    meas   arms  arms_lo  arms_hi  waist  waist_lo  waist_hi   legs  legs_lo  legs_hi  wl_share
+action                                                                                                                
+shake hand  one-arm  13    8.79  10.11     9.93    10.29   1.15      0.83      1.60  -1.33    -1.84    -0.92     -0.02
+high five   one-arm   4   21.61  12.32    11.56    12.83   6.62      5.68      7.80   2.79     1.89     3.54      0.44
+hands up    two-arm  14   42.84  14.41    13.65    14.95  11.11      9.67     12.90  16.03    14.26    17.54      0.63
+xray        two-arm   4   54.46  13.47    12.70    14.00  23.90     21.31     27.16  18.17    15.27    20.41      0.77
+hug         two-arm  13   78.12  36.93    35.04    38.25  15.23     13.28     17.66  26.49    24.10    28.37      0.53
+heart       two-arm  13   80.46  19.40    18.29    20.16  31.70     27.95     36.44  29.26    24.44    32.88      0.76
+reject      two-arm  13  107.57  85.79    84.37    87.17  11.85     10.38     13.70   9.87     7.42    11.90      0.20
+all gestures                                                   n=74: waist+legs 29.7 W / measured 60.5 W = 49.1% (95% 42.5-56.4%, segments and coefficients resampled); segments above 50%: 40
+two-arm gestures (hands up, xray, hug, heart, reject)          n=57: waist+legs 38.0 W / measured 75.0 W = 50.6% (95% 43.6-58.2%, segments and coefficients resampled); segments above 50%: 39
+two-arm gestures without reject                                n=44: waist+legs 42.8 W / measured 65.4 W = 65.4% (95% 61.0-70.1%, segments and coefficients resampled); segments above 50%: 38
+one-arm gestures                                               n=17: waist+legs 2.1 W / measured 11.8 W = 17.6% (95% -11.1-33.7%, segments and coefficients resampled); segments above 50%: 1
+correlation between copper regressors (fitting rows), pairs with |r| > 0.6:
+   cu_N7520_14 ~ cu_waist_pitch: r = 0.77
+   cu_N5020_arm ~ cu_W4010: r = 0.83
+r(N7520_14, N7520_22) = 0.48; variance inflation factors: {'cu_N7520_14': 12.6, 'cu_N7520_22': 5.2, 'cu_ankle_pitch': 1.5, 'cu_ankle_roll': 1.5, 'cu_waist_roll': 1.5, 'cu_waist_pitch': 10.1, 'cu_N5020_arm': 7.9, 'cu_W4010': 5.8}
+
+== 5. temperature factor ==
+if the record were cut at the start of the hold (reference taken there), the predicted hold power would be lower by:
+                size  mean   max
+set                             
+other gestures    62  0.18  0.83
+reject            13  0.47  0.82
+largest temperature rise of an arm motor between segment start and hold start: mean 1.2 K (reject 2.1 K)
+drift inside holds (W per 10 s) by arm temperature at segment start:
+                             n  T_start  no_factor    v2
+set            start                                    
+other gestures cooler half  31    42.34       1.43  0.19
+               warmer half  31    46.27       1.41  0.38
+reject         cooler half   7    42.75       5.30  1.20
+               warmer half   6    46.78       5.78 -1.30
+holds in the drift analysis: 75 | gesture segments with a hold flag: 75 | not used (fewer than 12 BMS samples in the hold): []
+
+== 6. standing before and after the motion of the same segment (robot B, arms down, quiet); first pass, see 26_review2_checks.py ==
+        transition  n  sessions  P_before  P_after     dP  dP_lo  dP_hi  d_model  d_ankle_deg  d_knee_deg  d_T_ankle  d_T_arm  gap_s
+      deep -> deep  1         1    146.33   135.50 -10.83    NaN    NaN   -12.31         4.56       -6.47      -3.36     0.48  25.23
+   shallow -> deep  1         1    125.03   130.40   5.37    NaN    NaN     5.07        -2.17        3.84       5.13     0.82  23.62
+shallow -> shallow 15         2    121.41   124.14   2.72   0.66   4.79     2.79         0.00        0.45       2.58     1.66  24.45
+
+== 7. segment subsets ==
+gesture segments in the telemetry: 77 | in the fit: 76 | in the net-power set of Section 3.4 (Tables 8 and 9): 74 | holds in the drift analysis: 75
+   not in the net-power set: 2026-11-13|hands up - Run 1 - exec157032744 | fewer than 150 frames | frames 39
+   not in the net-power set: 2026-11-13|hug - Run 1 - exec157032846 | contains damping frames | frames 311
+   not in the net-power set: 2026-11-13|hands up - Run 3 - exec157033007 | fewer than 150 frames | frames 4
+supplement table: 112 segments -> manuscript\supplement_segments.csv
+BMS response weights (lags 0..8 frames): [0.0, 0.0623, 0.1869, 0.1698, 0.1658, 0.1759, 0.1407, 0.0915, 0.007]

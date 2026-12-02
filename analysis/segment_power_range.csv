@@ -1,0 +1,4 @@
+﻿mean_taken_over,segments,lowest_segment_mean_W,highest_segment_mean_W,P0_W,P0_share_lowest_percent,P0_share_highest_percent,segment_with_lowest_mean,segment_with_highest_mean
+all frames of the segment,112,117.552,187.946,105.804,56.295,90.006,2026-11-13|stand still - Run 5 - exec157033157,2026-11-13|reject - Run 1 - exec157032925
+all frames outside the damping state,112,117.552,187.946,105.804,56.295,90.006,2026-11-13|stand still - Run 5 - exec157033157,2026-11-13|reject - Run 1 - exec157032925
+"rows of the fit (frames with a fresh BMS sample, Section 2.7)",111,117.658,189.636,105.804,55.793,89.925,2026-11-13|stand still - Run 5 - exec157033157,2026-11-13|reject - Run 1 - exec157032925

@@ -1,0 +1,12 @@
+$ python analysis/22_mech_coefficient_check.py .
+
+                     target                                          model      P0  mech_pos  mech_pos_lo  mech_pos_hi  mech_neg  mech_neg_lo  mech_neg_hi  heldout_session_seg_mae  heldout_session_seg_max  mech_net  mech_net_lo  mech_net_hi
+                        BMS v2: positive mech fixed at 1, braking in [0,1] 105.804     1.000        1.000        1.000     0.649        0.452        0.802                    1.654                    5.794       NaN          NaN          NaN
+                        BMS           positive mech free, braking in [0,1] 104.533     0.696        0.484        0.809     0.491        0.083        0.696                    1.594                    5.785       NaN          NaN          NaN
+                        BMS               positive mech free, braking free 104.533     0.696        0.479        0.818     0.491        0.064        0.708                    1.594                    5.785       NaN          NaN          NaN
+                        BMS   one free coefficient on net mechanical power 103.744       NaN          NaN          NaN       NaN          NaN          NaN                    1.599                    5.735     0.647        0.450        0.778
+main board + session offset v2: positive mech fixed at 1, braking in [0,1] 104.200     1.000        1.000        1.000     0.873        0.792        0.952                      NaN                      NaN       NaN          NaN          NaN
+main board + session offset           positive mech free, braking in [0,1] 103.684     0.828        0.644        1.036     0.730        0.545        0.952                      NaN                      NaN       NaN          NaN          NaN
+main board + session offset               positive mech free, braking free 103.684     0.828        0.566        1.062     0.730        0.462        0.931                      NaN                      NaN       NaN          NaN          NaN
+main board + session offset   one free coefficient on net mechanical power 103.371       NaN          NaN          NaN       NaN          NaN          NaN                      NaN                      NaN     0.819        0.645        1.051
+mean positive mechanical power (BMS rows): locomotion 16.0 W, other 1.2 W; braking: locomotion -9.7 W, other -0.8 W

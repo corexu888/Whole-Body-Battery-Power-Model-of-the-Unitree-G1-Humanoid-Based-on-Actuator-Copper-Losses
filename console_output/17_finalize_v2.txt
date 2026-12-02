@@ -1,0 +1,85 @@
+$ python analysis/17_finalize_v2.py .
+
+== coefficients of the proposed model (all data), 95% interval from 300 resamples of segments ==
+                    coef        lo        hi                   confidence
+const           105.8041  105.0989  106.6297                         high
+cu_N7520_14       0.0220    0.0089    0.0330                       medium
+cu_N7520_22       0.0267    0.0247    0.0294                         high
+cu_ankle_pitch    0.0786    0.0760    0.0809                         high
+cu_ankle_roll     0.2712    0.2193    0.3166                         high
+cu_waist_roll     0.2321    0.1594    0.3055                       medium
+cu_waist_pitch    0.0856    0.0761    0.0975                         high
+cu_N5020_arm      0.3242    0.3055    0.3371                         high
+cu_W4010          0.7726    0.6449    0.9460                         high
+mech_pos          1.0000    1.0000    1.0000  fixed (energy conservation)
+mech_neg          0.6485    0.4304    0.7869                       medium
+
+== held-out segment-mean errors (W): v1 = reference structure (one coefficient per joint type), tied = shared coefficients without the temperature factor, v2 = proposed model (shared coefficients + temperature rise) ==
+                                                 mae              median                p90                 max                bias             
+model                                           tied     v1    v2   tied    v1    v2   tied     v1    v2   tied     v1     v2  tied     v1    v2
+test                                                                                                                                            
+fit on arm gestures only, test on the rest      2.42   2.56  2.44   2.18  2.47  2.23   5.47   5.71  5.49   6.69   7.40   6.74 -0.10  -0.19 -0.16
+fit on robot B, test on robot A                 2.28   2.58  2.33   2.40  1.88  2.56   3.51   4.56  3.62   4.24   4.91   3.91 -1.87  -2.16 -1.78
+fit without arm gestures, test on arm gestures  4.73  11.67  4.60   3.88  7.20  3.87  10.23  31.52  9.91  12.16  42.45  11.49 -4.64 -11.64 -4.52
+fit without locomotion, test on locomotion      2.54   2.29  2.54   2.17  1.89  2.14   4.55   4.52  4.60   5.69   5.57   5.49  0.02   0.85  0.02
+held-out action class (12 folds)                2.21   2.93  2.13   1.38  1.57  1.45   5.55   9.22  5.19   7.56  14.76   6.52 -0.55   0.84 -0.45
+held-out date 2026-08-04                        2.28   2.58  2.33   2.40  1.88  2.56   3.51   4.56  3.62   4.24   4.91   3.91 -1.87  -2.16 -1.78
+held-out date 2026-11-06                        2.90   2.77  2.94   2.89  2.76  3.16   4.35   4.41  4.24   5.90   6.58   5.79  1.18   0.91  1.04
+held-out date 2026-11-11                        1.15   1.25  1.17   0.69  0.85  0.69   2.62   3.33  2.64   5.53   5.12   5.59  0.15  -0.15  0.08
+held-out date 2026-11-13                        2.19   1.82  2.13   1.55  1.24  1.53   5.00   4.44  5.00   7.44   6.23   7.26 -1.47  -0.94 -1.40
+held-out date 2026-11-18                        1.41   1.07  1.40   1.03  0.77  1.00   2.67   1.93  2.60   4.61   3.74   4.34  0.60   0.49  0.70
+held-out power-on session (9 folds)             1.64   1.60  1.65   1.09  1.12  1.11   3.75   3.80  3.67   5.90   6.58   5.79  0.13   0.07  0.13
+v1    | held-out power-on session (9 folds) | session bias -3.7 … +5.0; drift inside holds: reject +4.6 W/10 s (13 holds), other gestures +1.4 W/10 s (62 holds)
+v1    | held-out action class (12 folds) | worst class: reject +10.2
+tied  | held-out power-on session (9 folds) | session bias -4.0 … +5.3; drift inside holds: reject +5.5 W/10 s (13 holds), other gestures +1.4 W/10 s (62 holds)
+tied  | held-out action class (12 folds) | worst class: reject -6.2
+v2    | held-out power-on session (9 folds) | session bias -4.0 … +5.3; drift inside holds: reject +0.0 W/10 s (13 holds), other gestures +0.3 W/10 s (62 holds)
+v2    | held-out action class (12 folds) | worst class: reject -5.4
+
+damping state (not fitted): measured vs proposed model (column v2) by robot (W):
+        n   meas     v2
+robot                  
+A      21  107.2  105.9
+B       7  115.2  114.9
+
+== uncertainty of a segment mean (proposed model) ==
+session-to-session sd 2.50 W, segment-to-segment sd 1.57 W, parameter sd per segment: median 0.38, max 0.97 W
+held-out session: |error| <= 1.96 sd in 100% of 111 segments; <= 1 sd in 83%
+held-out action class: |error| <= 1.96 sd in 99% of segments
+                n  bias  max_abs  param_sd  total_sd  covered
+action                                                       
+hands up       15 -0.82     5.06      0.31      2.97     1.00
+heart          13  0.78     2.85      0.50      2.99     1.00
+high five       4 -1.00     3.72      0.24      2.96     1.00
+hug            14  0.03     4.18      0.46      2.99     1.00
+reject         13 -5.41     6.52      1.63      3.39     1.00
+shake hand     13  0.05     2.65      0.24      2.96     1.00
+squat           1  1.23     1.23      0.69      3.03     1.00
+stand still    13  0.67     5.58      0.30      2.97     1.00
+step in place   6 -2.48     5.19      0.74      3.04     1.00
+turn around     9  3.54     6.44      0.40      2.98     0.89
+walk forward    6 -0.47     3.13      0.83      3.06     1.00
+xray            4  0.41     1.74      0.33      2.97     1.00
+
+== session offset calibration (proposed model, held-out session): offset = measured - model over the first part of the session ==
+ boot         calib  offset  n_rest  mae_before  mae_after  max_before  max_after
+    0    first 10 s    3.55       7        2.10       2.06        3.50       4.80
+    0 first segment    3.91       7        2.10       2.43        3.50       5.17
+    1    first 10 s    1.46      11        3.05       3.60        5.79       7.25
+    1 first segment    1.75      11        3.05       3.73        5.79       7.54
+    2    first 10 s    0.58      21        0.86       0.79        2.92       2.34
+    2 first segment   -0.18      21        0.86       0.92        2.92       3.10
+    4    first 10 s    3.78       6        4.01       1.26        5.67       2.30
+    4 first segment    4.03       6        4.01       1.20        5.67       2.55
+    5    first 10 s   -2.67      19        0.99       2.25        3.01       3.88
+    5 first segment   -2.46      19        0.99       2.08        3.01       3.67
+    6    first 10 s   -1.82      12        1.34       0.74        2.49       1.44
+    6 first segment   -0.67      12        1.34       0.71        2.49       1.82
+    7    first 10 s    0.13      17        0.83       0.93        1.85       1.98
+    7 first segment    0.28      17        0.83       1.08        1.85       2.14
+    8    first 10 s   -2.89       8        2.16       3.09        4.41       7.30
+    8 first segment   -3.42       8        2.16       3.63        4.41       7.83
+first 10 s: segment MAE over the remaining segments 1.55 -> 1.69 W; worst segment 5.8 -> 7.3 W
+first segment: segment MAE over the remaining segments 1.55 -> 1.78 W; worst segment 5.8 -> 7.8 W
+
+wrote g1_power_model_v2.json: P0 105.80  eta_regen 0.649

@@ -1,0 +1,61 @@
+$ python analysis/43_sensor_statistics.py .
+
+== A. Section 2.2 ==
+pack voltage 47.729-52.917 V, state of charge 46-98 %; 112 segments, 29781 frames, 51.24 min; segment duration: median 29.89 s, longest 37.53 s
+
+== B. time between two BMS readings (Sections 2.3 and 2.9) ==
+all segments: 5937 intervals, mean 0.5078 s, median 0.5160 s, range 0.106-3.333 s (1st to 99th percentile 0.410-1.029 s); median of the segment medians 0.5160 s
+   length in frames (share of the intervals): 4 frames 16.7%, 5 frames 81.3%, 10 frames 1.0%
+moving windows of 18 locomotion segments: 348 intervals, mean 0.5000 s, median 0.5161 s, range 0.410-0.624 s
+
+== C. BMS response of Eq. (1) (Section 2.3) ==
+fresh samples: 4639 (all segments 5473; in the damping state 28, squat segment 49; 7 sessions); sum of the 26 raw weights 1.0049; lags with weight: [1, 2, 3, 4, 5, 6, 7, 8, 21, 25]; sum over lags 0-8 0.9969, over lags 9-25 0.0080
+raw weights, lags 0-25: [0.     0.0619 0.1864 0.1691 0.1655 0.1755 0.1404 0.0907 0.0075 0.
+ 0.     0.     0.     0.     0.     0.     0.     0.     0.     0.
+ 0.     0.0049 0.     0.     0.     0.0031]
+normalised, lags 0-8 (rounded to three decimals first, as g1power.BMS_FIR): [0.     0.0623 0.1869 0.1698 0.1658 0.1759 0.1407 0.0915 0.007 ] | largest difference to g1power.BMS_FIR 0.0e+00
+normalised, lags 0-8 (no intermediate rounding):                           [0.     0.0621 0.187  0.1696 0.166  0.176  0.1408 0.091  0.0075]
+mean delay 4.03 frames = 0.416 s (frame interval 0.1033 s); width: 0.64 s (same standard deviation), 0.67 s (equivalent width), 0.52 s (lags above half maximum)
+
+== D. main board (Section 2.3) ==
+current step 0.0500 A; current changes in 60.39% of 29668 consecutive frame pairs (segments without locomotion 57.15%, locomotion 77.79%)
+response to the lagged model output, lags [-1, 0, 1, 2, 3, 4], static    : [0.    0.713 0.287 0.    0.    0.   ]  sum 1.000
+response to the lagged model output, lags [-1, 0, 1, 2, 3, 4], locomotion: [0.    0.586 0.159 0.    0.253 0.   ]  sum 0.998
+response to the lagged model output, lags [-1, 0, 1, 2, 3, 4], all       : [0.018 0.633 0.175 0.    0.174 0.   ]  sum 1.000
+   check against v2_mb_fir.json (all data, normalised): largest difference 2.5e-16
+   the same for the main-board current, static: [0.    0.713 0.287 0.    0.    0.   ]
+gain (sum of the weights of Eq. (1)) 1.0049; slope of segment means within sessions 1.0007 (per session 0.957-1.044)
+offset per session (W):
+ session robot  segments  offset_W  offset_mean_of_segment_means_W  offset_sd_between_segments_W  bias_single_intercept_mainboard_W  bias_single_intercept_bms_W
+       1     A         8     10.96                           11.03                          0.81                              -8.90                        -1.60
+       2     B        12      8.90                            9.05                          0.93                              -8.32                         0.68
+       3     B        22     19.75                           19.76                          0.41                               1.60                        -0.30
+       4     B         2     21.03                           21.02                          0.45                               6.31                         4.31
+       5     B         7     24.54                           24.48                          0.51                               1.69                        -2.93
+       6     B        20     19.18                           19.09                          0.92                              -0.05                         0.35
+       7     B        13     21.90                           21.97                          0.99                               4.11                         1.01
+       8     B        18     19.42                           19.38                          0.58                               0.93                         0.43
+       9     B         9     18.13                           18.25                          1.21                               1.26                        -0.32
+offset, mean over samples: 8.90-24.54 W, sd 5.07 W, robot A 10.96 W, robot B 8.90-24.54 W | mean of segment means: 9.05-24.48 W, sd 5.02 W, robot A 11.03 W | between the segments of one session: sd 0.77 W
+   check against offset_forensics_sessions.csv (column dP, written by 27_sensor_offset_forensics.py): largest difference 4.6e-06 W
+single intercept, one coefficient per joint type, all data: session bias -8.90 to +6.31 W (main-board power), -2.93 to +4.31 W (BMS power)
+
+== E. Supplementary Note S1 ==
+correlation of the offset over the 9 sessions:    pack_voltage +0.47, state_of_charge +0.42, power -0.47, mainboard_temperature -0.67, time_since_power_on -0.51
+   with session values from sample means:        pack_voltage +0.45, state_of_charge +0.40, power -0.47, mainboard_temperature -0.67, time_since_power_on -0.48
+correlation within a session (111 segments):      pack_voltage -0.48, state_of_charge -0.50, power +0.02, mainboard_temperature +0.16, time_since_power_on +0.51
+offset against pack voltage within the sessions: -1.009 W/V (95% -1.353 to -0.664; 109 segments of 8 sessions); with all 9 sessions -1.010 W/V
+
+== F. check of the alignment (Section 2.7; stored in Supplementary Table S1) ==
+rows of the fit 5840 in 111 segments; first row of a segment 0.82-1.76 s after its start
+
+== G. sensor response re-identified inside the training data (Section 3.3; MAE / largest error of the segment mean, W) ==
+                       test_segments  mae_W  largest_W  mae_response_of_section_2_3_W  largest_response_of_section_2_3_W  mae_26_lags_W  largest_26_lags_W
+split                                                                                                                                                     
+held-out session                 111  1.649      5.908                          1.654                              5.794          1.652              5.945
+held-out action class            111  2.088      6.359                          2.130                              6.515          2.135              6.491
+no gestures                       76  4.740     11.451                          4.601                             11.490          5.593             13.862
+no locomotion                     21  2.529      5.446                          2.537                              5.486          2.543              5.479
+9 responses of the session folds: largest minus smallest weight per lag [0.027 0.043 0.017 0.018 0.028 0.04  0.061 0.022 0.034] -> 0.061; largest difference to the response of Section 2.3: 0.074; weight of lag 0: 0.039-0.066
+
+written: sensor_statistics.csv (167 rows), bms_response_weights.csv, session_offsets.csv, kernel_reidentification.csv
