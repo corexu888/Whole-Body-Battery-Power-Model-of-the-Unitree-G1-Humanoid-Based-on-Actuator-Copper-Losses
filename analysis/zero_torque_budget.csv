@@ -1,0 +1,32 @@
+quantity,value,lowest,highest,interval_low,interval_high,recordings,unit,definition
+BMS power at zero torque,105.9,105.246,106.407,,,11,W,"mean over the recordings of tests (ii), (iii) and (iv) with the pack of 98% state of health"
+"BMS power at zero torque, normal power-on state",105.849,105.246,106.219,,,10,W,the same without the recordings in the shifted power-on state of the main-board reading
+"main-board power at zero torque, normal power-on state",85.379,82.8439,87.1297,,,10,W,"mean over the recordings of tests (ii), (iii) and (iv) with the pack of 98% state of health, normal power-on state of the main-board reading"
+pack voltage of these recordings,51.7015,49.9673,52.6845,,,10,V,BMS voltage
+main-board power per volt of pack voltage,1.61513,,,1.24027,1.98999,5,W/V,slope over the recordings of test (iv); the main-board current does not follow the pack voltage (Note S1)
+"BMS power minus main-board power at zero torque, normal power-on state",20.4699,18.7558,23.3746,,,10,W,"offset between the two sensors, recordings of tests (ii), (iii) and (iv) with the pack of 98% state of health"
+"main-board power at zero torque, shifted power-on state",96.25,96.25,96.25,,,1,W,recordings in which the main-board voltage reads less than 0.06 V below the BMS voltage
+constant term P0 of the proposed model,105.804,,,103.825,107.486,,W,fitted on all data (Table 3); interval with sessions resampled
+part of the constant term that passes the main-board sensor,85.379,82.8439,87.1297,,,10,W,"main-board power at zero torque, normal power-on state (row 3)"
+"part of the constant term that passes the main-board sensor, share of P0",80.6953,78.2993,82.35,,,10,%,main-board power at zero torque divided by P0
+main-board power at zero torque as a share of the BMS power at zero torque,80.6612,77.9939,82.2867,,,10,%,same recordings for both; the range is that of the single recordings
+main-board power at zero torque per actuator,2.9441,2.85669,3.00447,,,10,W,"divided by the 29 actuators; an upper bound for the standby power of one drive, because other loads may be supplied through the same sensor"
+part of the constant term that does not pass the main-board sensor,20.4251,18.6744,22.9602,,,10,W,P0 minus the main-board power at zero torque
+BMS power per watt of computer input power,0.972787,,,0.664888,1.28069,4,W/W,"test (i), four phase means; the input power of the computer was read by the operator and is not in the telemetry"
+BMS power extrapolated to zero computer input power,93.6692,,,88.1868,99.1516,4,W,intercept of the same line
+main-board power per watt of computer input power,0.0123991,,,-0.100461,0.12526,4,W/W,"test (i), four phase means"
+main-board power at zero torque in test (i),86.054,85.5807,86.4334,,,4,W,mean of the four phases of test (i)
+BMS power minus main-board power extrapolated to zero computer input power,7.81126,,,3.78238,11.8402,4,W,intercept of the offset of test (i) against the computer input power: the part of the offset that is not the computer
+stated computer input power in test (i),15.825,8.5,28.5,,,4,W,as entered in orin_load_test_phases.csv
+"robot A, damping state inside a recording session: BMS power",107.195,,,,,1,W,102 frames (10.4 s) in the damping state of session 1; not a zero-torque test
+"robot A, damping state inside a recording session: main-board power",95.4192,,,,,1,W,the same frames
+"robot A, damping state inside a recording session: main-board power as a share of the BMS power",89.015,,,,,1,%,the same frames
+session 1 (robot A): constant term minus the observed offset between the two sensors,94.8481,,,,,,W,"P0 minus column offset_W of analysis/session_offsets.csv (11.0 W; standing and moving data, BMS power minus main-board power passed through the sensor response)"
+session 2 (robot B): constant term minus the observed offset between the two sensors,96.909,,,,,,W,"P0 minus column offset_W of analysis/session_offsets.csv (8.9 W; standing and moving data, BMS power minus main-board power passed through the sensor response)"
+session 3 (robot B): constant term minus the observed offset between the two sensors,86.0537,,,,,,W,"P0 minus column offset_W of analysis/session_offsets.csv (19.8 W; standing and moving data, BMS power minus main-board power passed through the sensor response)"
+session 4 (robot B): constant term minus the observed offset between the two sensors,84.7741,,,,,,W,"P0 minus column offset_W of analysis/session_offsets.csv (21.0 W; standing and moving data, BMS power minus main-board power passed through the sensor response)"
+session 5 (robot B): constant term minus the observed offset between the two sensors,81.2666,,,,,,W,"P0 minus column offset_W of analysis/session_offsets.csv (24.5 W; standing and moving data, BMS power minus main-board power passed through the sensor response)"
+session 6 (robot B): constant term minus the observed offset between the two sensors,86.6237,,,,,,W,"P0 minus column offset_W of analysis/session_offsets.csv (19.2 W; standing and moving data, BMS power minus main-board power passed through the sensor response)"
+session 7 (robot B): constant term minus the observed offset between the two sensors,83.9051,,,,,,W,"P0 minus column offset_W of analysis/session_offsets.csv (21.9 W; standing and moving data, BMS power minus main-board power passed through the sensor response)"
+session 8 (robot B): constant term minus the observed offset between the two sensors,86.38,,,,,,W,"P0 minus column offset_W of analysis/session_offsets.csv (19.4 W; standing and moving data, BMS power minus main-board power passed through the sensor response)"
+session 9 (robot B): constant term minus the observed offset between the two sensors,87.679,,,,,,W,"P0 minus column offset_W of analysis/session_offsets.csv (18.1 W; standing and moving data, BMS power minus main-board power passed through the sensor response)"

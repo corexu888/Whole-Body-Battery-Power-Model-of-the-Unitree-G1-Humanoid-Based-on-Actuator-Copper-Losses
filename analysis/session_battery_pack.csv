@@ -1,0 +1,10 @@
+session,date,robot,segments,pack_state_of_health_pct,distinct_values_in_session,state_of_charge_first_pct,state_of_charge_last_pct,pack_voltage_mean_V,pack_in_test_iii,zero_torque_bms_power_of_this_pack_W,recordings_of_this_pack,held_out_bias_of_session_W,held_out_mean_absolute_error_W,segments_in_fit
+1,2026-08-04,A,8,99,1,60,46,48.9963,no,,0,-1.785,2.327,8
+2,2026-11-06,B,12,98,1,88,67,51.245,yes,105.9,11,1.036,2.937,12
+3,2026-11-11,B,22,92,1,92,79,52.3037,no,,0,-0.39,0.826,22
+4,2026-11-11,B,2,98,1,67,67,50.2278,yes,105.9,11,5.277,5.277,2
+5,2026-11-13,B,7,95,1,87,79,51.9952,yes,110.302,1,-4.009,4.009,7
+6,2026-11-13,B,20,98,1,97,78,52.2001,yes,105.9,11,0.553,1.06,20
+7,2026-11-13,B,14,98,1,78,70,50.9088,yes,105.9,11,1.287,1.287,13
+8,2026-11-18,B,18,100,1,98,90,52.2833,yes,104.569,1,0.742,0.797,18
+9,2026-11-18,B,9,100,1,97,88,52.0352,yes,104.569,1,0.197,2.301,9

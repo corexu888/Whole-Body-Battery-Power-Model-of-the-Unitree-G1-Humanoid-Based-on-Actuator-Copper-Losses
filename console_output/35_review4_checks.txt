@@ -1,5 +1,3 @@
-$ python analysis_supplementary/35_review4_checks.py .
-
 check: held-out session, segment means: MAE 1.65 W, largest 5.79 W, n = 111
 
 == A. BMS minus main-board power per session (W; the offset of Section 2.3) ==
@@ -25,14 +23,14 @@ one coefficient per joint type, no temperature factor         1.60         6.58 
 
 == C. net power during the hold, 74 gesture segments, session held out (W; Section 3.4, Table 8) ==
                                                                                                     model  parameters  bias  mae  largest  segments
- whole-body copper terms, one coefficient per joint type, fitted to the net power of the gesture segments          17 -0.31 1.61     5.96        74
-whole-body copper terms, coefficients shared by actuator, fitted to the net power of the gesture segments           9 -0.14 1.72     5.31        74
-                                                                     the same with the temperature factor           9 -0.07 1.68     5.10        74
-                                   proposed ten-parameter model, fitted to the total power of all motions          10  0.18 1.74     4.81        74
-measured net power: mean 60.5 W over 74 segments; mechanical terms in the hold-minus-standing difference: mean 0.14 W, largest 0.56 W
-ten-parameter model by gesture (bias, W): {'hands up': -1.2, 'heart': 0.1, 'high five': 0.2, 'hug': 0.7, 'reject': -0.1, 'shake hand': 1.2, 'xray': 1.6}
-   one coefficient per joint type: 16 copper-loss coefficients + braking coefficient: braking coefficient 0.84 on all gesture data (0.81-0.88 over the session folds); rows in the fit 4363, of which in the hold 1275; mechanical terms in the hold: mean 0.12 W, largest segment 0.60 W; in the standing before: mean 0.08 W, largest 0.24 W; hold error with the braking coefficient set to zero (in-sample): MAE 1.72 W
-   shared, with temperature factor: 8 copper-loss coefficients + braking coefficient: braking coefficient 0.92 on all gesture data (0.90-0.95 over the session folds); rows in the fit 4363, of which in the hold 1275; mechanical terms in the hold: mean 0.12 W, largest segment 0.58 W; in the standing before: mean 0.07 W, largest 0.23 W; hold error with the braking coefficient set to zero (in-sample): MAE 1.76 W
+ whole-body copper terms, one coefficient per joint type, fitted to the net power of the gesture segments          17 -0.33 1.63     5.96        74
+whole-body copper terms, coefficients shared by actuator, fitted to the net power of the gesture segments           9 -0.15 1.74     5.31        74
+                                                                     the same with the temperature factor           9 -0.08 1.69     5.10        74
+                                   proposed ten-parameter model, fitted to the total power of all motions          10  0.17 1.76     4.81        74
+measured net power: mean 60.9 W over 74 segments; mechanical terms in the hold-minus-standing difference: mean 0.14 W, largest 0.56 W
+ten-parameter model by gesture (bias, W): {'hands up': -1.2, 'heart': 0.1, 'high five': 0.2, 'hug': 0.6, 'reject': -0.1, 'shake hand': 1.2, 'xray': 1.6}
+   one coefficient per joint type: 16 copper-loss coefficients + braking coefficient: braking coefficient 0.84 on all gesture data (0.81-0.88 over the session folds); rows in the fit 4363, of which in the hold 1257; mechanical terms in the hold: mean 0.12 W, largest segment 0.60 W; in the standing before: mean 0.08 W, largest 0.24 W; hold error with the braking coefficient set to zero (in-sample): MAE 1.74 W
+   shared, with temperature factor: 8 copper-loss coefficients + braking coefficient: braking coefficient 0.92 on all gesture data (0.90-0.95 over the session folds); rows in the fit 4363, of which in the hold 1257; mechanical terms in the hold: mean 0.12 W, largest segment 0.58 W; in the standing before: mean 0.07 W, largest 0.23 W; hold error with the braking coefficient set to zero (in-sample): MAE 1.78 W
 
 == D. energy of the moving window (Section 3.2; Table 5 uses the time weights): equal weights against time weights ==
                segments  dur_s   E_meas  mae_J  mae_pct  bias_pct  largest_pct  E_meas_tw  mae_J_tw  mae_pct_tw  bias_pct_tw  largest_pct_tw

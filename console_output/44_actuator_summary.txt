@@ -1,0 +1,344 @@
+$ python analysis/44_actuator_summary.py .
+
+rows of the fit: 5840, segments: 111, sessions: 9
+
+======================================================================================================================================================
+Coefficient sets: fit on all data, 300 resamples of segments (seed 1), 500 resamples of sessions (seed 7)
+======================================================================================================================================================
+free        proposed model, all coefficients free (Table 3)
+            P0 105.80 W, braking coefficient 0.649; refit against the stored coefficient file: largest relative difference 1.2e-14
+ratio_2p48  ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 2.476
+            P0 106.25 W, braking coefficient 0.631; refit against the stored coefficient file: largest relative difference 1.0e-14
+ratio_1p55  ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 1.55
+            P0 106.00 W, braking coefficient 0.649; refit against the stored coefficient file: largest relative difference 1.2e-14
+check, proposed model: interval ends with segments resampled against analysis/v2_coef_table.csv (five decimals): largest difference 4.8e-06
+check, proposed model: interval ends with sessions resampled against analysis/rev_coef_session_bootstrap.csv (five decimals): largest difference 5.0e-06
+
+======================================================================================================================================================
+A. Coefficient b, motor-side value b n^2 and motor constant Km = 1/(n sqrt(b)) per coefficient group        -> actuator_coefficients.csv
+======================================================================================================================================================
+b in W N^-2 m^-2 at the joint; b n^2 in W N^-2 m^-2 at the motor shaft (= R/Kt^2 in ohm A^2 N^-2 m^-2 for a winding loss); Km in N m per square root of watt.
+Intervals: [segments resampled] and {sessions resampled}. b n^2 and Km are given for the groups with one actuator per joint.
+
+  proposed model, all coefficients free (Table 3)
+  group        actuator        n  b                                      b n^2                           Km                                    
+  N7520-14.3   N7520-14.3   14.3  0.0220 [0.0089-0.0330] {0.0056-0.0360} 4.498 [1.83-6.75] {1.14-7.35}   0.4715 [0.3849-0.7393] {0.3687-0.9383}
+  N7520-22.5   N7520-22.5   22.5  0.0267 [0.0247-0.0294] {0.0234-0.0309} 13.52 [12.5-14.9] {11.9-15.6}   0.2720 [0.2592-0.2826] {0.2529-0.2903}
+  ankle pitch  N5020-16     16.0  0.0786 [0.0760-0.0809] {0.0717-0.0837} (joint-space coefficient, see part B) (joint-space coefficient, see part B) 
+  ankle roll   N5020-16     16.0  0.2712 [0.2193-0.3166] {0.1755-0.3775} (joint-space coefficient, see part B) (joint-space coefficient, see part B) 
+  waist roll   N5020-16     16.0  0.2321 [0.1594-0.3055] {0.1743-0.3041} (joint-space coefficient, see part B) (joint-space coefficient, see part B) 
+  waist pitch  N5020-16     16.0  0.0856 [0.0761-0.0975] {0.0742-0.1035} (joint-space coefficient, see part B) (joint-space coefficient, see part B) 
+  N5020 arm    N5020-16     16.0  0.3242 [0.3055-0.3371] {0.3051-0.3448} 83 [78.2-86.3] {78.1-88.3}      0.1098 [0.1076-0.1131] {0.1064-0.1131}
+  W4010        W4010-25     25.0  0.7726 [0.6449-0.9460] {0.5535-0.9641} 482.9 [403-591] {346-603}       0.0455 [0.0411-0.0498] {0.0407-0.0538}
+  the two N7520 variants: ratio of b 0.824; ratio of the motor-side values b n^2 (14.3 over 22.5) 0.333; ratio of Km (14.3 over 22.5) 1.734
+
+  ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 2.476
+  group        actuator        n  b                                      b n^2                           Km                                    
+  N7520-14.3   N7520-14.3   14.3  0.0524 [0.0467-0.0571] {0.0453-0.0588} 10.71 [9.55-11.7] {9.26-12}     0.3056 [0.2927-0.3236] {0.2884-0.3286}
+  N7520-22.5   N7520-22.5   22.5  0.0212 [0.0189-0.0230] {0.0183-0.0237} 10.71 [9.55-11.7] {9.26-12}     0.3056 [0.2927-0.3236] {0.2884-0.3286}
+  ankle pitch  N5020-16     16.0  0.0781 [0.0753-0.0804] {0.0707-0.0830} (joint-space coefficient, see part B) (joint-space coefficient, see part B) 
+  ankle roll   N5020-16     16.0  0.2467 [0.1927-0.2964] {0.1548-0.3547} (joint-space coefficient, see part B) (joint-space coefficient, see part B) 
+  waist roll   N5020-16     16.0  0.2711 [0.2007-0.3533] {0.2056-0.4081} (joint-space coefficient, see part B) (joint-space coefficient, see part B) 
+  waist pitch  N5020-16     16.0  0.0606 [0.0557-0.0668] {0.0544-0.0688} (joint-space coefficient, see part B) (joint-space coefficient, see part B) 
+  N5020 arm    N5020-16     16.0  0.3260 [0.3086-0.3385] {0.3095-0.3443} 83.46 [79-86.7] {79.2-88.1}     0.1095 [0.1074-0.1125] {0.1065-0.1123}
+  W4010        W4010-25     25.0  0.6664 [0.5524-0.8295] {0.4677-0.8156} 416.5 [345-518] {292-510}       0.0490 [0.0439-0.0538] {0.0443-0.0585}
+  the two N7520 variants: ratio of b 2.476; ratio of the motor-side values b n^2 (14.3 over 22.5) 1.000; ratio of Km (14.3 over 22.5) 1.000
+
+  ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 1.55
+  group        actuator        n  b                                      b n^2                           Km                                    
+  N7520-14.3   N7520-14.3   14.3  0.0374 [0.0337-0.0403] {0.0330-0.0424} 7.644 [6.88-8.25] {6.74-8.67}   0.3617 [0.3482-0.3811] {0.3396-0.3851}
+  N7520-22.5   N7520-22.5   22.5  0.0241 [0.0217-0.0260] {0.0213-0.0274} 12.21 [11-13.2] {10.8-13.8}     0.2862 [0.2755-0.3016] {0.2687-0.3047}
+  ankle pitch  N5020-16     16.0  0.0784 [0.0759-0.0807] {0.0714-0.0834} (joint-space coefficient, see part B) (joint-space coefficient, see part B) 
+  ankle roll   N5020-16     16.0  0.2580 [0.2047-0.3047] {0.1645-0.3637} (joint-space coefficient, see part B) (joint-space coefficient, see part B) 
+  waist roll   N5020-16     16.0  0.2480 [0.1818-0.3240] {0.1855-0.3641} (joint-space coefficient, see part B) (joint-space coefficient, see part B) 
+  waist pitch  N5020-16     16.0  0.0729 [0.0691-0.0784] {0.0676-0.0798} (joint-space coefficient, see part B) (joint-space coefficient, see part B) 
+  N5020 arm    N5020-16     16.0  0.3248 [0.3078-0.3376] {0.3078-0.3442} 83.15 [78.8-86.4] {78.8-88.1}   0.1097 [0.1076-0.1127] {0.1065-0.1126}
+  W4010        W4010-25     25.0  0.7222 [0.5972-0.8877] {0.5176-0.8750} 451.4 [373-555] {324-547}       0.0471 [0.0425-0.0518] {0.0428-0.0556}
+  the two N7520 variants: ratio of b 1.550; ratio of the motor-side values b n^2 (14.3 over 22.5) 0.626; ratio of Km (14.3 over 22.5) 1.264
+
+======================================================================================================================================================
+B. Parallel mechanisms (two N5020-16 per joint pair): quantities defined in Sections 2.4 and 3.1                -> parallel_mechanism_coefficients.csv
+======================================================================================================================================================
+
+  proposed model, all coefficients free (Table 3)   (value [segments resampled] {sessions resampled})
+  joint-space coefficient, pitch                                 ankle 0.0786 [0.07598-0.08094] {0.07172-0.08374}   waist 0.08558 [0.07608-0.0975] {0.07424-0.1035}  W N^-2 m^-2
+  joint-space coefficient, roll                                  ankle 0.2712 [0.2193-0.3166] {0.1755-0.3775}   waist 0.2321 [0.1594-0.3055] {0.1743-0.3041}  W N^-2 m^-2
+  coefficient of a single motor                                  ankle 0.3242 [0.3055-0.3371] {0.3051-0.3448}   waist 0.3242 [0.3055-0.3371] {0.3051-0.3448}  W N^-2 m^-2
+  motor-side value of the single-motor coefficient               ankle 83 [78.2-86.3] {78.11-88.28}   waist 83 [78.2-86.3] {78.11-88.28}  W N^-2 m^-2
+  motor constant of the single motor                             ankle 0.1098 [0.1076-0.1131] {0.1064-0.1131}   waist 0.1098 [0.1076-0.1131] {0.1064-0.1131}  N m W^-1/2
+  pitch coefficient relative to the single-motor coefficient     ankle 0.2424 [0.2289-0.2622] {0.2129-0.2726}   waist 0.264 [0.2313-0.3108] {0.2258-0.3264}  
+  roll coefficient relative to the single-motor coefficient      ankle 0.8365 [0.6754-1] {0.5265-1.206}   waist 0.7159 [0.4946-0.9435] {0.5315-0.9672}  
+  linkage ratio, pitch                                           ankle 0.3482 [0.3383-0.3621] {0.3262-0.3692}   waist 0.3633 [0.34-0.3942] {0.336-0.404}  
+  linkage ratio, roll                                            ankle 0.6467 [0.5811-0.7072] {0.5131-0.7766}   waist 0.5983 [0.4973-0.6868] {0.5155-0.6954}  
+  joint torque per unit of summed motor torque, pitch            ankle 1.436 [1.381-1.478] {1.354-1.533}   waist 1.376 [1.268-1.47] {1.238-1.488}  
+  joint torque per unit of summed motor torque, roll             ankle 0.7731 [0.7071-0.8604] {0.6438-0.9746}   waist 0.8357 [0.728-1.006] {0.719-0.9699}  
+  ratio of the roll to the pitch linkage ratio                   ankle 1.858 [1.664-2.02] {1.514-2.198}   waist 1.647 [1.322-1.887] {1.404-1.914}  
+  coefficient of the loss difference between the two motors      ankle 0.292 [0.2636-0.3166] {0.2306-0.3499}   waist 0.2819 [0.2347-0.3343] {0.2424-0.3371}  W N^-2 m^-2
+
+  ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 2.476   (value [segments resampled] {sessions resampled})
+  joint-space coefficient, pitch                                 ankle 0.0781 [0.07531-0.08042] {0.07068-0.08297}   waist 0.06055 [0.05566-0.06678] {0.0544-0.06877}  W N^-2 m^-2
+  joint-space coefficient, roll                                  ankle 0.2467 [0.1927-0.2964] {0.1548-0.3547}   waist 0.2711 [0.2007-0.3533] {0.2056-0.4081}  W N^-2 m^-2
+  coefficient of a single motor                                  ankle 0.326 [0.3086-0.3385] {0.3095-0.3443}   waist 0.326 [0.3086-0.3385] {0.3095-0.3443}  W N^-2 m^-2
+  motor-side value of the single-motor coefficient               ankle 83.46 [79-86.66] {79.22-88.13}   waist 83.46 [79-86.66] {79.22-88.13}  W N^-2 m^-2
+  motor constant of the single motor                             ankle 0.1095 [0.1074-0.1125] {0.1065-0.1123}   waist 0.1095 [0.1074-0.1125] {0.1065-0.1123}  N m W^-1/2
+  pitch coefficient relative to the single-motor coefficient     ankle 0.2396 [0.2254-0.2572] {0.2088-0.2652}   waist 0.1858 [0.1687-0.2074] {0.17-0.2108}  
+  roll coefficient relative to the single-motor coefficient      ankle 0.7569 [0.5896-0.9157] {0.4582-1.119}   waist 0.8316 [0.6185-1.083] {0.6092-1.262}  
+  linkage ratio, pitch                                           ankle 0.3461 [0.3357-0.3586] {0.3231-0.3642}   waist 0.3048 [0.2904-0.322] {0.2916-0.3247}  
+  linkage ratio, roll                                            ankle 0.6152 [0.5429-0.6766] {0.4786-0.7481}   waist 0.6448 [0.5561-0.7357] {0.5519-0.7942}  
+  joint torque per unit of summed motor torque, pitch            ankle 1.445 [1.394-1.489] {1.373-1.548}   waist 1.641 [1.553-1.722] {1.54-1.715}  
+  joint torque per unit of summed motor torque, roll             ankle 0.8128 [0.739-0.9209] {0.6684-1.045}   waist 0.7754 [0.6796-0.8991] {0.6296-0.906}  
+  ratio of the roll to the pitch linkage ratio                   ankle 1.777 [1.56-1.971] {1.418-2.122}   waist 2.116 [1.808-2.406] {1.778-2.663}  
+  coefficient of the loss difference between the two motors      ankle 0.2776 [0.2473-0.303] {0.2153-0.3357}   waist 0.2562 [0.2191-0.3007] {0.2228-0.3148}  W N^-2 m^-2
+
+  ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 1.55   (value [segments resampled] {sessions resampled})
+  joint-space coefficient, pitch                                 ankle 0.07841 [0.07591-0.08073] {0.07143-0.08338}   waist 0.07291 [0.06907-0.07836] {0.06758-0.07982}  W N^-2 m^-2
+  joint-space coefficient, roll                                  ankle 0.258 [0.2047-0.3047] {0.1645-0.3637}   waist 0.248 [0.1818-0.324] {0.1855-0.3641}  W N^-2 m^-2
+  coefficient of a single motor                                  ankle 0.3248 [0.3078-0.3376] {0.3078-0.3442}   waist 0.3248 [0.3078-0.3376] {0.3078-0.3442}  W N^-2 m^-2
+  motor-side value of the single-motor coefficient               ankle 83.15 [78.8-86.43] {78.81-88.1}   waist 83.15 [78.8-86.43] {78.81-88.1}  W N^-2 m^-2
+  motor constant of the single motor                             ankle 0.1097 [0.1076-0.1127] {0.1065-0.1126}   waist 0.1097 [0.1076-0.1127] {0.1065-0.1126}  N m W^-1/2
+  pitch coefficient relative to the single-motor coefficient     ankle 0.2414 [0.228-0.2599] {0.2116-0.269}   waist 0.2245 [0.2079-0.246] {0.2107-0.2489}  
+  roll coefficient relative to the single-motor coefficient      ankle 0.7944 [0.6326-0.9461] {0.4906-1.167}   waist 0.7634 [0.5662-0.9876] {0.5621-1.135}  
+  linkage ratio, pitch                                           ankle 0.3474 [0.3376-0.3605] {0.3253-0.3668}   waist 0.335 [0.3224-0.3507] {0.3246-0.3528}  
+  linkage ratio, roll                                            ankle 0.6302 [0.5624-0.6878] {0.4953-0.7638}   waist 0.6178 [0.5321-0.7027] {0.5302-0.7533}  
+  joint torque per unit of summed motor torque, pitch            ankle 1.439 [1.387-1.481] {1.363-1.537}   waist 1.492 [1.426-1.551] {1.417-1.54}  
+  joint torque per unit of summed motor torque, roll             ankle 0.7933 [0.727-0.8891] {0.6547-1.01}   waist 0.8093 [0.7115-0.9397] {0.6638-0.9431}  
+  ratio of the roll to the pitch linkage ratio                   ankle 1.814 [1.608-1.982] {1.466-2.158}   waist 1.844 [1.563-2.093] {1.582-2.264}  
+  coefficient of the loss difference between the two motors      ankle 0.2845 [0.2546-0.309] {0.224-0.3428}   waist 0.2689 [0.2306-0.3131] {0.2359-0.3204}  W N^-2 m^-2
+
+======================================================================================================================================================
+C. Heating coefficient a of Eq. (5) per actuator group, heat capacity 1/a, two heating ratios, and temperatures    -> actuator_heating_coefficients.csv, actuator_heating_ratios.csv, actuator_temperatures.csv
+======================================================================================================================================================
+109 segments with at least 120 frames. Intervals: (200 resamples of segments) and {500 resamples of sessions}. a in K/J, 1/a in J/K; 1/a has no upper end where the lower end of a is not positive.
+These segments come from 9 sessions, the sessions of the fit, so that every resample holds the same sessions as the resample of b with the same number. Session resamples left out because a regression could not be fitted, all rows together: 0.
+
+  proposed model, all coefficients free (Table 3)
+  group                                                                                                   n  a                                          1/a                                   R2  a/a_arm
+  N5020 arm                                                                                            1090  0.0577 (0.0541-0.0610) {0.0525-0.0616}     17.3 (16.4-18.5) {16.2-19.0}        0.93     1.00
+  N7520-14.3                                                                                            545  0.0463 (0.0431-0.0491) {0.0425-0.0530}     21.6 (20.4-23.2) {18.9-23.5}        0.59     0.80
+  N7520-22.5                                                                                            436  0.0246 (0.0217-0.0267) {0.0035-0.0308}     40.6 (37.4-46.1) {32.5-284.7}       0.55     0.43
+  W4010                                                                                                 436  0.1004 (0.0866-0.1101) {0.0849-0.1148}     10.0 (9.1-11.5) {8.7-11.8}          0.86     1.74
+  ankle motors (N5020-16, two per ankle), loss of the pair split equally                                436  0.0128 (0.0080-0.0193) {0.0003-0.0345}     78.1 (51.7-125.4) {29.0-2897.0}     0.21     0.22
+  waist motors (N5020-16, two), loss of the pair split equally                                          218  0.0620 (0.0514-0.0677) {0.0548-0.0679}     16.1 (14.8-19.5) {14.7-18.2}        0.78     1.08
+  waist motors (N5020-16, two), loss of the single motor (product term with a free coefficient)         218  0.0668 (0.0625-0.0715) {0.0604-0.0749}     15.0 (14.0-16.0) {13.3-16.6}        0.91     1.16
+
+  ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 2.476
+  group                                                                                                   n  a                                          1/a                                   R2  a/a_arm
+  N5020 arm                                                                                            1090  0.0573 (0.0538-0.0607) {0.0523-0.0613}     17.4 (16.5-18.6) {16.3-19.1}        0.93     1.00
+  N7520-14.3                                                                                            545  0.0195 (0.0181-0.0206) {0.0178-0.0223}     51.4 (48.5-55.2) {44.9-56.0}        0.59     0.34
+  N7520-22.5                                                                                            436  0.0311 (0.0274-0.0337) {0.0044-0.0389}     32.1 (29.6-36.5) {25.7-225.5}       0.55     0.54
+  W4010                                                                                                 436  0.1164 (0.1004-0.1276) {0.0984-0.1331}     8.6 (7.8-10.0) {7.5-10.2}           0.86     2.03
+  ankle motors (N5020-16, two per ankle), loss of the pair split equally                                436  0.0131 (0.0080-0.0197) {0.0003-0.0351}     76.5 (50.7-124.6) {28.5-3133.4}     0.21     0.23
+  waist motors (N5020-16, two), loss of the pair split equally                                          218  0.0865 (0.0704-0.0957) {0.0747-0.0956}     11.6 (10.4-14.2) {10.5-13.4}        0.77     1.51
+  waist motors (N5020-16, two), loss of the single motor (product term with a free coefficient)         218  0.0934 (0.0872-0.1009) {0.0830-0.1055}     10.7 (9.9-11.5) {9.5-12.0}          0.89     1.63
+
+  ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 1.55
+  group                                                                                                   n  a                                          1/a                                   R2  a/a_arm
+  N5020 arm                                                                                            1090  0.0575 (0.0540-0.0609) {0.0524-0.0615}     17.4 (16.4-18.5) {16.3-19.1}        0.93     1.00
+  N7520-14.3                                                                                            545  0.0273 (0.0254-0.0289) {0.0250-0.0312}     36.7 (34.6-39.4) {32.1-40.0}        0.59     0.47
+  N7520-22.5                                                                                            436  0.0273 (0.0240-0.0296) {0.0039-0.0341}     36.6 (33.8-41.6) {29.3-257.1}       0.55     0.47
+  W4010                                                                                                 436  0.1074 (0.0927-0.1178) {0.0908-0.1228}     9.3 (8.5-10.8) {8.1-11.0}           0.86     1.87
+  ankle motors (N5020-16, two per ankle), loss of the pair split equally                                436  0.0129 (0.0080-0.0195) {0.0003-0.0348}     77.3 (51.2-125.1) {28.7-3012.0}     0.21     0.22
+  waist motors (N5020-16, two), loss of the pair split equally                                          218  0.0726 (0.0597-0.0795) {0.0639-0.0797}     13.8 (12.6-16.8) {12.6-15.7}        0.78     1.26
+  waist motors (N5020-16, two), loss of the single motor (product term with a free coefficient)         218  0.0782 (0.0732-0.0841) {0.0704-0.0883}     12.8 (11.9-13.7) {11.3-14.2}        0.91     1.36
+
+check, proposed model, against analysis/f2_thermal_fit.csv (five decimals): largest difference of a 3.9e-06 K/J, of its interval ends 3.8e-06 K/J
+check, proposed model, single motors of the waist against analysis/heating_rate_fits.csv (six digits): largest difference of a and of its interval ends 2.9e-08 K/J
+
+Ratios: value (segments resampled) {sessions resampled}. In a resample with a denominator that is zero or negative the ratio is not bounded and counts as above every value.
+  heating slope per unit of mean squared torque, N7520-14.3 over N7520-22.5 | coefficient set: none (no coefficient b enters this ratio)
+     1.549 (1.393-1.82) {1.247-10.39}; median of the session resamples 1.591; not bounded in 0 of 200 resamples of segments and in 4 of 500 resamples of sessions (without a fit: 0 and 0)
+     below 0.8236, the ratio of the two N7520 coefficients b in the set "proposed model, all coefficients free (Table 3)": 0.0% of the session resamples
+     below 2.476, the ratio of the two N7520 coefficients b in the set "ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 2.476": 90.8% of the session resamples
+  heating coefficient of the single waist motors over that of the arm joints | coefficient set: proposed model, all coefficients free (Table 3)
+     1.159 (1.064-1.271) {1.049-1.318}; median of the session resamples 1.163; not bounded in 0 of 200 resamples of segments and in 0 of 500 resamples of sessions (without a fit: 0 and 0)
+  heating coefficient of the single waist motors over that of the arm joints | coefficient set: ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 2.476
+     1.629 (1.492-1.809) {1.435-1.887}; median of the session resamples 1.635; not bounded in 0 of 200 resamples of segments and in 0 of 500 resamples of sessions (without a fit: 0 and 0)
+  heating coefficient of the single waist motors over that of the arm joints | coefficient set: ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 1.55
+     1.36 (1.252-1.498) {1.215-1.556}; median of the session resamples 1.365; not bounded in 0 of 200 resamples of segments and in 0 of 500 resamples of sessions (without a fit: 0 and 0)
+check, ratio of the N7520 slopes against analysis/n7520_heating_ratio.csv (six digits): largest difference of the ratio and of its interval ends with segments resampled 3.3e-06
+check, proposed model, single waist motors over arm joints against analysis/heating_rate_fits.csv (six digits): difference of the ratio 4.8e-06
+
+Reported motor temperature (degC), all frames of all 112 segments; start = mean of the first 15 frames of a segment. For the parallel pairs the channel names the index under which the motor is reported.
+  group                                    highest  where first (channel | segment | session | start of that segment)            in segments (sessions)    seg. mean  start, range (mean)
+  N7520-14.3                                    44  right_hip_yaw | Step in place - Run 1 | 2 | 41 degC                          5 (2; 4)                       44.0  32.0-44.0 (36.3)
+  N7520-22.5                                    53  right_hip_roll | Walk forward - Run 2 | 2 | 52 degC                          1 (2)                          52.2  32.0-52.0 (39.3)
+  N5020 arm                                     91  left_shoulder_yaw | Arm\Reject - Run 1 | 8 | 49 degC                         1 (8)                          62.5  37.0-53.0 (45.3)
+  W4010                                         64  left_wrist_yaw | reject - Run 5 - exec157033154 | 7 | 48 degC                2 (7; 8)                       52.4  36.0-49.0 (43.2)
+  ankle motors (N5020-16, four)                102  left_ankle_roll | hands up - Run 1 - exec157032744 | 6 | 102 degC            1 (6)                         102.0  41.0-102.0 (54.9)
+  waist motors (N5020-16, two)                  76  waist_pitch | xray | 1 | 48 degC                                             1 (1)                          62.2  37.0-57.9 (44.3)
+  all arm motors (N5020 arm and W4010)          91  left_shoulder_yaw | Arm\Reject - Run 1 | 8 | 49 degC                         1 (8)                          62.5  36.0-53.0 (44.7)
+  all 29 motors                                102  left_ankle_roll | hands up - Run 1 - exec157032744 | 6 | 102 degC            1 (6)                         102.0  32.0-102.0 (43.9)
+
+======================================================================================================================================================
+D. Torque of each coefficient group over all frames outside the damping state, and the copper loss at that torque     -> actuator_load.csv
+======================================================================================================================================================
+Torque: absolute joint torque pooled over the joints of the group (N m). Loss of one joint: b tau^2 (W), {interval of b with sessions resampled}.
+For a parallel group one joint is one joint-space coordinate, that is the two motors together.
+
+  group        joints      rms      99%  largest   loss at the rms torque       loss at the 99% torque      
+  proposed model, all coefficients free (Table 3)
+  N7520-14.3        5     4.45    14.68    34.19   0.44 {0.11-0.71}             4.7 {1.2-7.7}               
+  N7520-22.5        4     8.94    31.93    49.22   2.13 {1.87-2.47}             27.2 {23.9-31.5}            
+  ankle pitch       2     9.51    18.87    44.92   7.11 {6.49-7.58}             28.0 {25.5-29.8}            
+  ankle roll        2     2.58     6.55    12.70   1.81 {1.17-2.51}             11.7 {7.5-16.2}             
+  waist roll        1     1.87     4.71    12.99   0.81 {0.61-1.06}             5.2 {3.9-6.8}               
+  waist pitch       1     7.26    21.39    23.03   4.52 {3.92-5.46}             39.1 {34.0-47.3}            
+  N5020 arm        10     1.80     6.00    15.62   1.06 {0.99-1.12}             11.7 {11.0-12.4}            
+  W4010             4     0.59     2.88     6.12   0.27 {0.19-0.33}             6.4 {4.6-8.0}               
+  ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 2.476: loss at the 99% torque N7520-14.3 11.3, N7520-22.5 21.6, ankle pitch 27.8, ankle roll 10.6, waist roll 6.0, waist pitch 27.7, N5020 arm 11.7, W4010 5.5 W
+  ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 1.55: loss at the 99% torque N7520-14.3 8.1, N7520-22.5 24.6, ankle pitch 27.9, ankle roll 11.1, waist roll 5.5, waist pitch 33.4, N5020 arm 11.7, W4010 6.0 W
+check, proposed model, against analysis/rev2_excitation.csv (three decimals): largest difference of the torques 5.0e-04 N m, of the copper loss of the group 4.5e-04 W
+
+======================================================================================================================================================
+E. Loss of the two motors of an ankle and the torques that go with it (coefficients of the proposed model)          -> ankle_motor_loss_division.csv
+======================================================================================================================================================
+Motor 1 is reported under the pitch index, motor 2 under the roll index. Loss of a motor = (pitch term + roll term)/2 +/- product term (Section 2.4).
+The torque of a motor is sqrt(loss / b_m) with b_m = 0.3242 W N^-2 m^-2 of the arm joints: a root-mean-square torque at the output of one N5020-16.
+
+  left ankle | segments with a motor of the left ankle above 80 degC on average (robot B without locomotion, whole segments; Section 3.5)
+     27 segments (sessions 5; 6; 7; deep stance 27, shallow 0); motor 2 is the hotter in 27 of them; temperatures 55.7 degC (motor 1) and 88.9 degC (motor 2)
+     pitch torque: mean +14.05 N m, rms 14.54 N m; roll torque: mean -4.07 N m, rms 4.10 N m
+     pitch term 16.61 W, roll term 4.55 W, product term -8.41 W -> motor 1 2.17 W, motor 2 19.00 W (ratio 8.8); equal split 10.58 W each; without roll torque 8.31 W each
+     constant torques with the same division: pitch 14.71 N m, roll 3.92 N m (then 8.50 W each without roll torque); torque of motor 1 2.59 N m, of motor 2 7.65 N m
+
+  right ankle | segments with a motor of the left ankle above 80 degC on average (robot B without locomotion, whole segments; Section 3.5)
+     27 segments (sessions 5; 6; 7; deep stance 27, shallow 0); motor 2 is the hotter in 27 of them; temperatures 55.6 degC (motor 1) and 61.7 degC (motor 2)
+     pitch torque: mean +11.78 N m, rms 12.28 N m; roll torque: mean +0.72 N m, rms 0.89 N m
+     pitch term 11.86 W, roll term 0.21 W, product term -1.45 W -> motor 1 4.59 W, motor 2 7.48 W (ratio 1.6); equal split 6.04 W each; without roll torque 5.93 W each
+     constant torques with the same division: pitch 12.30 N m, roll 0.81 N m (then 5.95 W each without roll torque); torque of motor 1 3.76 N m, of motor 2 4.80 N m
+
+  left ankle | deep stance, standing phase with the arms down (robot B; Section 3.6)
+     43 segments (sessions 2; 4; 5; 6; 7; 8; deep stance 43, shallow 0); motor 2 is the hotter in 43 of them; temperatures 55.9 degC (motor 1) and 85.3 degC (motor 2)
+     pitch torque: mean +13.83 N m, rms 14.26 N m; roll torque: mean -3.74 N m, rms 3.79 N m
+     pitch term 15.99 W, roll term 3.89 W, product term -7.57 W -> motor 1 2.37 W, motor 2 17.51 W (ratio 7.4); equal split 9.94 W each; without roll torque 7.99 W each
+     constant torques with the same division: pitch 14.43 N m, roll 3.59 N m (then 8.19 W each without roll torque); torque of motor 1 2.70 N m, of motor 2 7.35 N m
+
+  right ankle | deep stance, standing phase with the arms down (robot B; Section 3.6)
+     43 segments (sessions 2; 4; 5; 6; 7; 8; deep stance 43, shallow 0); motor 2 is the hotter in 41 of them; temperatures 56.9 degC (motor 1) and 62.5 degC (motor 2)
+     pitch torque: mean +11.18 N m, rms 11.71 N m; roll torque: mean +0.69 N m, rms 1.09 N m
+     pitch term 10.78 W, roll term 0.33 W, product term -1.26 W -> motor 1 4.29 W, motor 2 6.82 W (ratio 1.6); equal split 5.55 W each; without roll torque 5.39 W each
+     constant torques with the same division: pitch 11.81 N m, roll 0.73 N m (then 5.48 W each without roll torque); torque of motor 1 3.64 N m, of motor 2 4.59 N m
+
+  left ankle | shallow stance, standing phase with the arms down (robot B; Section 3.6)
+     59 segments (sessions 3; 7; 8; 9; deep stance 0, shallow 59); motor 2 is the hotter in 26 of them; temperatures 48.6 degC (motor 1) and 49.7 degC (motor 2)
+     pitch torque: mean +0.06 N m, rms 3.28 N m; roll torque: mean -2.69 N m, rms 2.75 N m
+     pitch term 0.84 W, roll term 2.04 W, product term -0.08 W -> motor 1 1.37 W, motor 2 1.52 W (ratio 1.1); equal split 1.44 W each; without roll torque 0.42 W each
+     constant torques with the same division: pitch 0.16 N m, roll 3.26 N m (then 0.00 W each without roll torque); torque of motor 1 2.05 N m, of motor 2 2.17 N m
+
+  right ankle | shallow stance, standing phase with the arms down (robot B; Section 3.6)
+     59 segments (sessions 3; 7; 8; 9; deep stance 0, shallow 59); motor 2 is the hotter in 35 of them; temperatures 47.6 degC (motor 1) and 47.7 degC (motor 2)
+     pitch torque: mean -2.63 N m, rms 4.10 N m; roll torque: mean +0.80 N m, rms 1.16 N m
+     pitch term 1.32 W, roll term 0.37 W, product term +0.40 W -> motor 1 1.24 W, motor 2 0.44 W (ratio 2.8); equal split 0.84 W each; without roll torque 0.66 W each
+     constant torques with the same division: pitch 4.49 N m, roll 0.61 N m (then 0.79 W each without roll torque); torque of motor 1 1.96 N m, of motor 2 1.17 N m
+
+======================================================================================================================================================
+F. Standing with the arms down, robot B: modelled loss by group in the two stances against the measured difference   -> standing_loss_by_group.csv, standing_segments_by_session.csv
+======================================================================================================================================================
+102 segments of robot B with a standing phase: shallow stance 59, deep stance 43 (ankle pitch angle -7.8 deg and -15.1 deg; mean temperature of the four ankle motors 48.4 and 65.1 degC).
+Measured power: shallow 121.45 W (sd 3.81), deep 143.69 W (sd 7.54), difference 22.24 W. Loss without the temperature factor; {interval of the difference, sessions resampled}.
+
+  proposed model, all coefficients free (Table 3)
+  term (W)                                                                     shallow      deep  deep-sh.  {interval}           share
+  ankle mechanisms (ankle pitch and ankle roll, both legs; four N5020-16)         4.58     30.98    +26.41  {+24.08 to +28.26}    119%
+     of which pitch term                                                          2.16     26.77    +24.61  {+22.45 to +26.22}    111%
+     of which roll term                                                           2.41      4.21     +1.80  {+1.16 to +2.50}        8%
+  hip roll and knee (N7520-22.5)                                                  7.06      3.88     -3.18  {-3.67 to -2.79}      -14%
+  hip pitch, hip yaw and waist yaw (N7520-14.3)                                   0.78      0.59     -0.19  {-0.32 to -0.05}       -1%
+  waist mechanism (waist roll and waist pitch; two N5020-16)                      1.09      0.68     -0.41  {-0.53 to -0.31}       -2%
+  arm joints (N5020 arm)                                                          1.73      1.71     -0.02  {-0.02 to -0.02}       -0%
+  wrists (W4010)                                                                  0.11      0.16     +0.05  {+0.04 to +0.07}        0%
+  all copper losses                                                              15.35     38.01    +22.66  {+20.40 to +24.30}    102%
+  mechanical terms of Eq. (2)                                                     0.10      0.13     +0.03  {+0.03 to +0.03}        0%
+  constant term P0                                                              105.80    105.80     +0.00  {+0.00 to +0.00}        0%
+  model, Eq. (2)                                                                121.26    143.95    +22.69  {+20.43 to +24.34}    102%
+  measured power (BMS)                                                          121.45    143.69    +22.24                        100%
+  measured minus model                                                            0.19     -0.26     -0.45                         -2%
+  with the temperature factor k_j: model 121.27 W (shallow) and 143.97 W (deep), difference +22.70 W
+
+  ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 2.476
+  term (W)                                                                     shallow      deep  deep-sh.  {interval}           share
+  ankle mechanisms (ankle pitch and ankle roll, both legs; four N5020-16)         4.35     30.43    +26.09  {+23.39 to +27.91}    117%
+     of which pitch term                                                          2.15     26.60    +24.45  {+22.13 to +25.97}    110%
+     of which roll term                                                           2.20      3.83     +1.64  {+1.03 to +2.35}        7%
+  hip roll and knee (N7520-22.5)                                                  5.59      3.08     -2.52  {-2.82 to -2.18}      -11%
+  hip pitch, hip yaw and waist yaw (N7520-14.3)                                   1.87      1.41     -0.46  {-0.52 to -0.40}       -2%
+  waist mechanism (waist roll and waist pitch; two N5020-16)                      1.25      0.78     -0.47  {-0.71 to -0.36}       -2%
+  arm joints (N5020 arm)                                                          1.74      1.72     -0.02  {-0.02 to -0.02}       -0%
+  wrists (W4010)                                                                  0.09      0.14     +0.05  {+0.03 to +0.06}        0%
+  all copper losses                                                              14.89     37.56    +22.67  {+19.98 to +24.26}    102%
+  mechanical terms of Eq. (2)                                                     0.10      0.13     +0.03  {+0.03 to +0.04}        0%
+  constant term P0                                                              106.25    106.25     +0.00  {+0.00 to +0.00}        0%
+  model, Eq. (2)                                                                121.24    143.94    +22.70  {+20.01 to +24.29}    102%
+  measured power (BMS)                                                          121.45    143.69    +22.24                        100%
+  measured minus model                                                            0.21     -0.25     -0.46                         -2%
+  with the temperature factor k_j: model 121.26 W (shallow) and 143.97 W (deep), difference +22.71 W
+
+  ratio of the N7520-14.3 to the N7520-22.5 coefficient fixed at 1.55
+  term (W)                                                                     shallow      deep  deep-sh.  {interval}           share
+  ankle mechanisms (ankle pitch and ankle roll, both legs; four N5020-16)         4.45     30.71    +26.26  {+23.77 to +28.07}    118%
+     of which pitch term                                                          2.16     26.71    +24.55  {+22.36 to +26.10}    110%
+     of which roll term                                                           2.30      4.01     +1.71  {+1.09 to +2.41}        8%
+  hip roll and knee (N7520-22.5)                                                  6.38      3.51     -2.87  {-3.25 to -2.53}      -13%
+  hip pitch, hip yaw and waist yaw (N7520-14.3)                                   1.33      1.00     -0.33  {-0.37 to -0.29}       -1%
+  waist mechanism (waist roll and waist pitch; two N5020-16)                      1.16      0.72     -0.43  {-0.63 to -0.33}       -2%
+  arm joints (N5020 arm)                                                          1.73      1.71     -0.02  {-0.02 to -0.02}       -0%
+  wrists (W4010)                                                                  0.10      0.15     +0.05  {+0.04 to +0.06}        0%
+  all copper losses                                                              15.16     37.81    +22.66  {+20.17 to +24.27}    102%
+  mechanical terms of Eq. (2)                                                     0.10      0.13     +0.03  {+0.03 to +0.03}        0%
+  constant term P0                                                              106.00    106.00     +0.00  {+0.00 to +0.00}        0%
+  model, Eq. (2)                                                                121.25    143.94    +22.69  {+20.20 to +24.30}    102%
+  measured power (BMS)                                                          121.45    143.69    +22.24                        100%
+  measured minus model                                                            0.20     -0.25     -0.45                         -2%
+  with the temperature factor k_j: model 121.27 W (shallow) and 143.97 W (deep), difference +22.70 W
+
+  Segments of each stance by session (proposed model, without the temperature factor):
+   stance  session  segments  ankle_pitch_angle_deg  measured_power_W  model_W  ankle_motor_temperature_degC  measured_minus_model_W
+  shallow        3        22                  -8.07            124.24   123.24                         45.08                    1.00
+  shallow        7        11                  -7.39            117.74   118.76                         54.27                   -1.01
+  shallow        8        17                  -7.91            121.52   121.53                         47.77                   -0.00
+  shallow        9         9                  -7.62            119.01   118.94                         50.41                    0.07
+     deep        2        11                 -15.29            144.75   146.14                         66.77                   -1.39
+     deep        4         2                 -14.19            132.34   137.02                         60.85                   -4.68
+     deep        5         7                 -15.94            152.05   148.84                         62.50                    3.21
+     deep        6        20                 -15.01            142.86   143.13                         66.45                   -0.27
+     deep        7         2                 -13.97            136.73   138.82                         65.03                   -2.09
+     deep        8         1                 -11.73            126.81   126.22                         48.33                    0.59
+check against analysis/paper_fig7_stance_summary.csv (three decimals): largest difference of the measured power 4.6e-04 W, of the copper loss per ankle motor 2.5e-04 W
+
+======================================================================================================================================================
+G. Zero-torque state: BMS power, main-board power and the part of the constant term that passes the main-board sensor   -> zero_torque_budget.csv
+======================================================================================================================================================
+  BMS power at zero torque                                                                    105.90 W     (lowest 105.25, highest 106.41, 11 recordings)
+  BMS power at zero torque, normal power-on state                                             105.85 W     (lowest 105.25, highest 106.22, 10 recordings)
+  main-board power at zero torque, normal power-on state                                       85.38 W     (lowest 82.84, highest 87.13, 10 recordings)
+  pack voltage of these recordings                                                             51.70 V     (lowest 49.97, highest 52.68, 10 recordings)
+  main-board power per volt of pack voltage                                                     1.62 W/V   (95% interval 1.24 to 1.99)
+  BMS power minus main-board power at zero torque, normal power-on state                       20.47 W     (lowest 18.76, highest 23.37, 10 recordings)
+  main-board power at zero torque, shifted power-on state                                      96.25 W     (lowest 96.25, highest 96.25, 1 recordings)
+  constant term P0 of the proposed model                                                      105.80 W     (95% interval 103.83 to 107.49)
+  part of the constant term that passes the main-board sensor                                  85.38 W     (lowest 82.84, highest 87.13, 10 recordings)
+  part of the constant term that passes the main-board sensor, share of P0                     80.70 %     (lowest 78.30, highest 82.35, 10 recordings)
+  main-board power at zero torque as a share of the BMS power at zero torque                   80.66 %     (lowest 77.99, highest 82.29, 10 recordings)
+  main-board power at zero torque per actuator                                                  2.94 W     (lowest 2.86, highest 3.00, 10 recordings)
+  part of the constant term that does not pass the main-board sensor                           20.43 W     (lowest 18.67, highest 22.96, 10 recordings)
+  BMS power per watt of computer input power                                                    0.97 W/W   (95% interval 0.66 to 1.28)
+  BMS power extrapolated to zero computer input power                                          93.67 W     (95% interval 88.19 to 99.15)
+  main-board power per watt of computer input power                                             0.01 W/W   (95% interval -0.10 to 0.13)
+  main-board power at zero torque in test (i)                                                  86.05 W     (lowest 85.58, highest 86.43, 4 recordings)
+  BMS power minus main-board power extrapolated to zero computer input power                    7.81 W     (95% interval 3.78 to 11.84)
+  stated computer input power in test (i)                                                      15.82 W     (lowest 8.50, highest 28.50, 4 recordings)
+  robot A, damping state inside a recording session: BMS power                                107.19 W   
+  robot A, damping state inside a recording session: main-board power                          95.42 W   
+  robot A, damping state inside a recording session: main-board power as a share of the BMS power     89.01 %   
+  session 1 (robot A): constant term minus the observed offset between the two sensors         94.85 W   
+  session 2 (robot B): constant term minus the observed offset between the two sensors         96.91 W   
+  session 3 (robot B): constant term minus the observed offset between the two sensors         86.05 W   
+  session 4 (robot B): constant term minus the observed offset between the two sensors         84.77 W   
+  session 5 (robot B): constant term minus the observed offset between the two sensors         81.27 W   
+  session 6 (robot B): constant term minus the observed offset between the two sensors         86.62 W   
+  session 7 (robot B): constant term minus the observed offset between the two sensors         83.91 W   
+  session 8 (robot B): constant term minus the observed offset between the two sensors         86.38 W   
+  session 9 (robot B): constant term minus the observed offset between the two sensors         87.68 W   
+
+written to analysis: actuator_coefficients.csv, parallel_mechanism_coefficients.csv, actuator_heating_coefficients.csv, actuator_heating_ratios.csv, actuator_temperatures.csv,
+   actuator_load.csv, ankle_motor_loss_division.csv, standing_loss_by_group.csv, standing_segments_by_session.csv, zero_torque_budget.csv

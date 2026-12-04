@@ -1,0 +1,145 @@
+part,name,value,unit,definition
+fit,rows_of_the_fit,5840.0,,"rows of the fit (frames with a fresh BMS sample, Section 2.7), damping state left out"
+fit,segments,111.0,,segments with rows of the fit
+fit,sessions,9.0,,power-on sessions with rows of the fit
+fit,in_sample_rmse_proposed_model,6.387512,W,"root-mean-square error over the rows of the fit, fitted on all data"
+fit,in_sample_rmse_shared_coefficients_without_temperature_factor,6.428704,W,"root-mean-square error over the rows of the fit, fitted on all data"
+fit,in_sample_rmse_reference_structure,6.297986,W,"root-mean-square error over the rows of the fit, fitted on all data"
+A,largest_correlation_between_two_fitted_regressors,0.833915,,largest absolute correlation among the nine fitted regressors: squared_torque_N5020_arm and squared_torque_W4010
+A,correlation_N7520_14_and_waist_pitch_regressors,0.774796,,correlation of the two filtered squared-torque regressors over the rows of the fit
+A,correlation_N7520_14_and_N7520_22_regressors,0.484315,,correlation of the two filtered squared-torque regressors over the rows of the fit
+A,correlation_N5020_arm_and_W4010_regressors,0.833915,,correlation of the two filtered squared-torque regressors over the rows of the fit
+A,correlation_N7520_22_and_braking_power_regressors,-0.825661,,correlation of the squared-torque regressor with the braking mechanical power (negative values) over the rows of the fit
+A,correlation_driving_and_braking_power_regressors,-0.82672,,correlation of the driving with the braking mechanical power over the rows of the fit
+A,largest_variance_inflation_factor_nine_fitted_regressors,12.871292,,largest variance inflation factor among the nine fitted regressors (squared_torque_N7520_14)
+A,condition_number_ten_fitted_columns,15.2782,,"largest over smallest singular value of the matrix with the constant and the nine fitted regressors as columns, each scaled to unit norm, rows of the fit"
+A,condition_number_nine_fitted_regressors_centred,8.728287,,"the same without the constant column, the nine regressors centred before scaling (square root of the condition number of their correlation matrix)"
+A,condition_number_with_driving_power,15.994341,,"as the first, with the driving mechanical power (coefficient fixed at one) as an eleventh column"
+A,condition_number_reference_structure,40.325782,,"as the first, for the reference structure: constant, 16 squared-torque regressors of the joint types and braking power (18 columns)"
+A,parameter_correlation_b_N7520_14_and_b_waist_pitch_stored_segment_sets,-0.923803,,"correlation of the two parameters over the coefficient sets: segments resampled, 300 coefficient sets stored in g1_power_model_v2.json"
+A,parameter_correlation_b_N5020_arm_and_b_W4010_stored_segment_sets,-0.899116,,"correlation of the two parameters over the coefficient sets: segments resampled, 300 coefficient sets stored in g1_power_model_v2.json"
+A,parameter_correlation_b_N7520_14_and_b_N7520_22_stored_segment_sets,-0.413433,,"correlation of the two parameters over the coefficient sets: segments resampled, 300 coefficient sets stored in g1_power_model_v2.json"
+A,parameter_correlation_b_N7520_22_and_eta_stored_segment_sets,0.409169,,"correlation of the two parameters over the coefficient sets: segments resampled, 300 coefficient sets stored in g1_power_model_v2.json"
+A,parameter_correlation_P0_and_eta_stored_segment_sets,-0.548898,,"correlation of the two parameters over the coefficient sets: segments resampled, 300 coefficient sets stored in g1_power_model_v2.json"
+A,largest_parameter_correlation_stored_segment_sets,-0.923803,,"largest absolute correlation between two parameters (b_N7520_14 and b_waist_pitch): segments resampled, 300 coefficient sets stored in g1_power_model_v2.json"
+A,parameter_correlation_b_N7520_14_and_b_waist_pitch_session_replicates,-0.9502,,"correlation of the two parameters over the coefficient sets: sessions resampled, 500 replicates"
+A,parameter_correlation_b_N5020_arm_and_b_W4010_session_replicates,-0.943464,,"correlation of the two parameters over the coefficient sets: sessions resampled, 500 replicates"
+A,parameter_correlation_b_N7520_14_and_b_N7520_22_session_replicates,-0.473808,,"correlation of the two parameters over the coefficient sets: sessions resampled, 500 replicates"
+A,parameter_correlation_b_N7520_22_and_eta_session_replicates,0.608377,,"correlation of the two parameters over the coefficient sets: sessions resampled, 500 replicates"
+A,parameter_correlation_P0_and_eta_session_replicates,-0.633298,,"correlation of the two parameters over the coefficient sets: sessions resampled, 500 replicates"
+A,largest_parameter_correlation_session_replicates,-0.9502,,"largest absolute correlation between two parameters (b_N7520_14 and b_waist_pitch): sessions resampled, 500 replicates"
+A,parameter_correlation_b_N7520_14_and_b_waist_pitch_all_session_resamples,-0.942675,,"correlation of the two parameters over the coefficient sets: sessions resampled, all 24310 possible resamples"
+A,parameter_correlation_b_N5020_arm_and_b_W4010_all_session_resamples,-0.933516,,"correlation of the two parameters over the coefficient sets: sessions resampled, all 24310 possible resamples"
+A,parameter_correlation_b_N7520_14_and_b_N7520_22_all_session_resamples,-0.45124,,"correlation of the two parameters over the coefficient sets: sessions resampled, all 24310 possible resamples"
+A,parameter_correlation_b_N7520_22_and_eta_all_session_resamples,0.574455,,"correlation of the two parameters over the coefficient sets: sessions resampled, all 24310 possible resamples"
+A,parameter_correlation_P0_and_eta_all_session_resamples,-0.565053,,"correlation of the two parameters over the coefficient sets: sessions resampled, all 24310 possible resamples"
+A,largest_parameter_correlation_all_session_resamples,-0.942675,,"largest absolute correlation between two parameters (b_N7520_14 and b_waist_pitch): sessions resampled, all 24310 possible resamples"
+B,largest_variance_inflation_factor_reference_structure,112.309953,,largest variance inflation factor among the 17 fitted regressors of the reference structure (wrist_roll)
+B,joint_types_not_overlapping_group_interval_segments,4.0,,"number of the 12 joint types in groups with more than one joint type whose 95% interval (reference structure) does not overlap that of the group coefficient (proposed model), 300 segment replicates: waist_yaw, shoulder_yaw, wrist_roll, wrist_pitch"
+B,joint_types_not_overlapping_group_interval_sessions,2.0,,"number of the 12 joint types in groups with more than one joint type whose 95% interval (reference structure) does not overlap that of the group coefficient (proposed model), 500 session replicates: shoulder_yaw, wrist_roll"
+B,joint_types_not_overlapping_group_interval_sessions_all_resamples,2.0,,"number of the 12 joint types in groups with more than one joint type whose 95% interval (reference structure) does not overlap that of the group coefficient (proposed model), all possible session resamples: shoulder_yaw, wrist_roll"
+B,joint_types_not_overlapping_group_interval_without_temperature_factor_segments,4.0,,"the same against the group coefficient of the model with shared coefficients and no temperature factor, 300 segment replicates: waist_yaw, shoulder_yaw, wrist_roll, wrist_pitch"
+B,joint_types_not_overlapping_group_interval_without_temperature_factor_sessions,3.0,,"the same against the group coefficient of the model with shared coefficients and no temperature factor, 500 session replicates: shoulder_yaw, wrist_roll, wrist_pitch"
+B,pairs_of_joint_types_with_different_coefficients_segments,9.0,,"number of the 15 pairs of joint types of one group whose difference of coefficients (reference structure) has a 95% interval that does not contain zero, segments"
+B,pairs_of_joint_types_with_different_coefficients_sessions,8.0,,"number of the 15 pairs of joint types of one group whose difference of coefficients (reference structure) has a 95% interval that does not contain zero, sessions"
+B,pairs_of_joint_types_with_different_coefficients_sessions_all_resamples,8.0,,"number of the 15 pairs of joint types of one group whose difference of coefficients (reference structure) has a 95% interval that does not contain zero, sessions all resamples"
+C,n7520_14_free_fit,0.021997,W N^-2 m^-2,N7520-14.3 coefficient of the proposed model fitted on all data
+C,n7520_14_grid_lower_limit,0.0,W N^-2 m^-2,smallest fixed value (smallest fixed value of n7520_fixed_coefficient.csv)
+C,n7520_14_grid_upper_limit,0.066,W N^-2 m^-2,largest fixed value (largest fixed value of n7520_fixed_coefficient.csv)
+C,in_sample_rmse_free_fit,6.387512,W,proposed model with the N7520-14.3 coefficient free
+C,in_sample_rmse_minimum_on_grid,6.387512,W,smallest value over the grid of fixed N7520-14.3 coefficients
+C,in_sample_rmse_largest_on_grid,6.523073,W,largest value over the grid
+C,in_sample_rmse_fixed_value_at_minimum,0.022,W N^-2 m^-2,fixed N7520-14.3 coefficient at which the value is smallest
+C,in_sample_rmse_within_0.05_W_range_lo,0.0,W N^-2 m^-2,lower end of the range of the fixed coefficient in which the value stays within 0.05 W of its minimum; it is the lower limit of the grid
+C,in_sample_rmse_within_0.05_W_range_hi,0.048628,W N^-2 m^-2,upper end of that range
+C,in_sample_rmse_within_0.02_W_range_lo,0.005175,W N^-2 m^-2,lower end of the range of the fixed coefficient in which the value stays within 0.02 W of its minimum
+C,in_sample_rmse_within_0.02_W_range_hi,0.038818,W N^-2 m^-2,upper end of that range
+C,in_sample_rmse_within_0.10_W_range_lo,0.0,W N^-2 m^-2,lower end of the range of the fixed coefficient in which the value stays within 0.10 W of its minimum; it is the lower limit of the grid
+C,in_sample_rmse_within_0.10_W_range_hi,0.059736,W N^-2 m^-2,upper end of that range
+C,held_out_session_error_free_fit,1.654331,W,proposed model with the N7520-14.3 coefficient free in every fold
+C,held_out_session_error_minimum_on_grid,1.643741,W,smallest value over the grid of fixed N7520-14.3 coefficients
+C,held_out_session_error_largest_on_grid,1.757448,W,largest value over the grid
+C,held_out_session_error_fixed_value_at_minimum,0.001,W N^-2 m^-2,fixed N7520-14.3 coefficient at which the value is smallest
+C,held_out_session_error_within_0.05_W_range_lo,0.0,W N^-2 m^-2,lower end of the range of the fixed coefficient in which the value stays within 0.05 W of its minimum; it is the lower limit of the grid
+C,held_out_session_error_within_0.05_W_range_hi,0.050999,W N^-2 m^-2,upper end of that range
+C,held_out_session_error_within_0.02_W_range_lo,0.0,W N^-2 m^-2,lower end of the range of the fixed coefficient in which the value stays within 0.02 W of its minimum; it is the lower limit of the grid
+C,held_out_session_error_within_0.02_W_range_hi,0.03688,W N^-2 m^-2,upper end of that range
+C,held_out_session_error_within_0.10_W_range_lo,0.0,W N^-2 m^-2,lower end of the range of the fixed coefficient in which the value stays within 0.10 W of its minimum; it is the lower limit of the grid
+C,held_out_session_error_within_0.10_W_range_hi,0.063233,W N^-2 m^-2,upper end of that range
+C,waist_pitch_change_per_unit_of_n7520_14,-0.82214,,"change of the refitted waist pitch coefficient per unit of the fixed N7520-14.3 coefficient, over the whole grid"
+C,n7520_22_change_per_unit_of_n7520_14,-0.135997,,"change of the refitted N7520-22.5 coefficient per unit of the fixed N7520-14.3 coefficient, over the whole grid"
+C,waist_pitch_at_lower_grid_limit,0.103667,W N^-2 m^-2,refitted waist pitch coefficient with the N7520-14.3 coefficient at the lower limit of the grid
+C,waist_pitch_at_upper_grid_limit,0.049406,W N^-2 m^-2,refitted waist pitch coefficient with the N7520-14.3 coefficient at the upper limit of the grid
+C,copper_loss_intervals_excluding_zero_segments_300,8.0,,"number of the eight copper-loss coefficients whose 95% interval has a lower end above zero, segments 300"
+C,copper_loss_intervals_excluding_zero_segments_5000,8.0,,"number of the eight copper-loss coefficients whose 95% interval has a lower end above zero, segments 5000"
+C,copper_loss_intervals_excluding_zero_sessions_500,8.0,,"number of the eight copper-loss coefficients whose 95% interval has a lower end above zero, sessions 500"
+C,copper_loss_intervals_excluding_zero_sessions_all_resamples,8.0,,"number of the eight copper-loss coefficients whose 95% interval has a lower end above zero, sessions all resamples"
+C,n7520_14_with_ratio_2.48,0.052375,W N^-2 m^-2,N7520-14.3 coefficient of the fit with the ratio of the two N7520 coefficients fixed at 2.4757 (n7520_fixed_coefficient.csv)
+C,n7520_14_with_ratio_2.48_minus_upper_end_segments_300,0.019365,W N^-2 m^-2,"that coefficient minus the upper end of the 95% interval of the free coefficient, segments 300 (positive: outside the interval)"
+C,replicates_at_or_above_n7520_14_with_ratio_2.48_segments_300,0.0,%,"share of the replicates in which the free N7520-14.3 coefficient is at or above that coefficient, segments 300"
+C,n7520_14_with_ratio_2.48_minus_upper_end_segments_5000,0.019279,W N^-2 m^-2,"that coefficient minus the upper end of the 95% interval of the free coefficient, segments 5000 (positive: outside the interval)"
+C,replicates_at_or_above_n7520_14_with_ratio_2.48_segments_5000,0.0,%,"share of the replicates in which the free N7520-14.3 coefficient is at or above that coefficient, segments 5000"
+C,n7520_14_with_ratio_2.48_minus_upper_end_sessions_500,0.016409,W N^-2 m^-2,"that coefficient minus the upper end of the 95% interval of the free coefficient, sessions 500 (positive: outside the interval)"
+C,replicates_at_or_above_n7520_14_with_ratio_2.48_sessions_500,0.0,%,"share of the replicates in which the free N7520-14.3 coefficient is at or above that coefficient, sessions 500"
+C,n7520_14_with_ratio_2.48_minus_upper_end_sessions_all_resamples,0.015162,W N^-2 m^-2,"that coefficient minus the upper end of the 95% interval of the free coefficient, sessions all resamples (positive: outside the interval)"
+C,replicates_at_or_above_n7520_14_with_ratio_2.48_sessions_all_resamples,0.003055,%,"share of the replicates in which the free N7520-14.3 coefficient is at or above that coefficient, sessions all resamples"
+C,in_sample_rmse_at_n7520_14_with_ratio_2.48,6.452492,W,value on the grid (interpolated) with the N7520-14.3 coefficient fixed at that coefficient and the others refitted
+C,n7520_14_with_ratio_2.48_inside_range_in_sample_rmse_within_0.05_W,0.0,,1 if that coefficient lies inside the range in which the value stays within 0.05 W of its minimum
+C,held_out_session_error_at_n7520_14_with_ratio_2.48,1.698634,W,value on the grid (interpolated) with the N7520-14.3 coefficient fixed at that coefficient and the others refitted
+C,n7520_14_with_ratio_2.48_inside_range_held_out_session_error_within_0.05_W,0.0,,1 if that coefficient lies inside the range in which the value stays within 0.05 W of its minimum
+C,n7520_14_with_ratio_1.55,0.037383,W N^-2 m^-2,N7520-14.3 coefficient of the fit with the ratio of the two N7520 coefficients fixed at 1.5500 (n7520_fixed_coefficient.csv)
+C,n7520_14_with_ratio_1.55_minus_upper_end_segments_300,0.004373,W N^-2 m^-2,"that coefficient minus the upper end of the 95% interval of the free coefficient, segments 300 (positive: outside the interval)"
+C,replicates_at_or_above_n7520_14_with_ratio_1.55_segments_300,0.333333,%,"share of the replicates in which the free N7520-14.3 coefficient is at or above that coefficient, segments 300"
+C,n7520_14_with_ratio_1.55_minus_upper_end_segments_5000,0.004287,W N^-2 m^-2,"that coefficient minus the upper end of the 95% interval of the free coefficient, segments 5000 (positive: outside the interval)"
+C,replicates_at_or_above_n7520_14_with_ratio_1.55_segments_5000,0.34,%,"share of the replicates in which the free N7520-14.3 coefficient is at or above that coefficient, segments 5000"
+C,n7520_14_with_ratio_1.55_minus_upper_end_sessions_500,0.001417,W N^-2 m^-2,"that coefficient minus the upper end of the 95% interval of the free coefficient, sessions 500 (positive: outside the interval)"
+C,replicates_at_or_above_n7520_14_with_ratio_1.55_sessions_500,1.6,%,"share of the replicates in which the free N7520-14.3 coefficient is at or above that coefficient, sessions 500"
+C,n7520_14_with_ratio_1.55_minus_upper_end_sessions_all_resamples,0.00017,W N^-2 m^-2,"that coefficient minus the upper end of the 95% interval of the free coefficient, sessions all resamples (positive: outside the interval)"
+C,replicates_at_or_above_n7520_14_with_ratio_1.55_sessions_all_resamples,2.394137,%,"share of the replicates in which the free N7520-14.3 coefficient is at or above that coefficient, sessions all resamples"
+C,in_sample_rmse_at_n7520_14_with_ratio_1.55,6.404257,W,value on the grid (interpolated) with the N7520-14.3 coefficient fixed at that coefficient and the others refitted
+C,n7520_14_with_ratio_1.55_inside_range_in_sample_rmse_within_0.05_W,1.0,,1 if that coefficient lies inside the range in which the value stays within 0.05 W of its minimum
+C,held_out_session_error_at_n7520_14_with_ratio_1.55,1.664451,W,value on the grid (interpolated) with the N7520-14.3 coefficient fixed at that coefficient and the others refitted
+C,n7520_14_with_ratio_1.55_inside_range_held_out_session_error_within_0.05_W,1.0,,1 if that coefficient lies inside the range in which the value stays within 0.05 W of its minimum
+C,compensated_combination_value,0.103667,W N^-2 m^-2,"waist pitch coefficient plus 0.8221 times the N7520-14.3 coefficient (proposed model, all data): the combination of the two that the refits keep constant along the grid"
+C,compensated_combination_lo_segments_300,0.099962,W N^-2 m^-2,"2.5th percentile of that combination, segments 300"
+C,compensated_combination_hi_segments_300,0.108624,W N^-2 m^-2,"97.5th percentile of that combination, segments 300"
+C,compensated_combination_half_width_percent_segments_300,4.17802,%,"half of the width of the 95% interval of that combination over its value, segments 300"
+C,compensated_combination_lo_segments_5000,0.10024,W N^-2 m^-2,"2.5th percentile of that combination, segments 5000"
+C,compensated_combination_hi_segments_5000,0.108696,W N^-2 m^-2,"97.5th percentile of that combination, segments 5000"
+C,compensated_combination_half_width_percent_segments_5000,4.078856,%,"half of the width of the 95% interval of that combination over its value, segments 5000"
+C,compensated_combination_lo_sessions_500,0.100951,W N^-2 m^-2,"2.5th percentile of that combination, sessions 500"
+C,compensated_combination_hi_sessions_500,0.109644,W N^-2 m^-2,"97.5th percentile of that combination, sessions 500"
+C,compensated_combination_half_width_percent_sessions_500,4.192591,%,"half of the width of the 95% interval of that combination over its value, sessions 500"
+C,compensated_combination_lo_sessions_all_resamples,0.100708,W N^-2 m^-2,"2.5th percentile of that combination, sessions all resamples"
+C,compensated_combination_hi_sessions_all_resamples,0.109721,W N^-2 m^-2,"97.5th percentile of that combination, sessions all resamples"
+C,compensated_combination_half_width_percent_sessions_all_resamples,4.347137,%,"half of the width of the 95% interval of that combination over its value, sessions all resamples"
+D,sessions_with_locomotion,2.0,,sessions with locomotion segments: sessions 2 and 9 of the article
+D,session_replicates_without_locomotion,52.0,,number of the 500 session replicates (seed 7) that contain no session with locomotion
+D,session_replicates_without_locomotion_percent,10.4,%,the same as a share of the 500 replicates
+D,probability_of_a_resample_without_locomotion_percent,10.415971,%,"probability that a resample of the 9 sessions contains none of the 2 sessions with locomotion, (1 - 2/9)^9"
+D,eta_lo_all_replicates,0.403269,,"2.5th percentile of the braking coefficient, 500 session replicates, resamples: all"
+D,eta_hi_all_replicates,0.893441,,"97.5th percentile of the braking coefficient, 500 session replicates, resamples: all"
+D,eta_lo_with_locomotion_replicates,0.399772,,"2.5th percentile of the braking coefficient, 500 session replicates, resamples: with at least one session with locomotion"
+D,eta_hi_with_locomotion_replicates,0.781375,,"97.5th percentile of the braking coefficient, 500 session replicates, resamples: with at least one session with locomotion"
+D,eta_lo_without_locomotion_replicates,0.799584,,"2.5th percentile of the braking coefficient, 500 session replicates, resamples: without a session with locomotion"
+D,eta_hi_without_locomotion_replicates,0.934243,,"97.5th percentile of the braking coefficient, 500 session replicates, resamples: without a session with locomotion"
+D,eta_median_without_locomotion_replicates,0.856589,,"median of the braking coefficient over the resamples without a session with locomotion, 500 session replicates"
+D,eta_smallest_without_locomotion_replicates,0.795096,,"smallest braking coefficient over the resamples without a session with locomotion, 500 session replicates"
+D,eta_largest_without_locomotion_replicates,0.97654,,"largest braking coefficient over the resamples without a session with locomotion, 500 session replicates"
+D,eta_at_a_bound_without_locomotion_percent_replicates,0.0,%,"share of the resamples without a session with locomotion in which the braking coefficient is at zero or at one, 500 session replicates"
+D,eta_lo_all_all_resamples,0.39025,,"2.5th percentile of the braking coefficient, all possible session resamples, resamples: all"
+D,eta_hi_all_all_resamples,0.887646,,"97.5th percentile of the braking coefficient, all possible session resamples, resamples: all"
+D,eta_lo_with_locomotion_all_resamples,0.383255,,"2.5th percentile of the braking coefficient, all possible session resamples, resamples: with at least one session with locomotion"
+D,eta_hi_with_locomotion_all_resamples,0.791409,,"97.5th percentile of the braking coefficient, all possible session resamples, resamples: with at least one session with locomotion"
+D,eta_lo_without_locomotion_all_resamples,0.774541,,"2.5th percentile of the braking coefficient, all possible session resamples, resamples: without a session with locomotion"
+D,eta_hi_without_locomotion_all_resamples,0.943288,,"97.5th percentile of the braking coefficient, all possible session resamples, resamples: without a session with locomotion"
+D,eta_median_without_locomotion_all_resamples,0.856737,,"median of the braking coefficient over the resamples without a session with locomotion, all possible session resamples"
+D,eta_smallest_without_locomotion_all_resamples,0.701815,,"smallest braking coefficient over the resamples without a session with locomotion, all possible session resamples"
+D,eta_largest_without_locomotion_all_resamples,1.0,,"largest braking coefficient over the resamples without a session with locomotion, all possible session resamples"
+D,eta_at_a_bound_without_locomotion_percent_all_resamples,0.026072,%,"share of the resamples without a session with locomotion in which the braking coefficient is at zero or at one, all possible session resamples"
+D,session_replicates_without_robot_A_percent,37.4,%,"share of the 500 session replicates that do not contain session 1, the only session of robot A"
+D,probability_of_a_resample_without_robot_A_percent,34.643942,%,probability that a resample of the 9 sessions does not contain session 1
+E,largest_difference_to_stored_interval_ends_proposed_model_segments_resampled,5e-06,W N^-2 m^-2 (P0: W),largest difference between the 2.5th and 97.5th percentile of the replicates regenerated here and the interval ends stored in analysis/v2_coef_table.csv (five decimals)
+E,largest_difference_to_stored_interval_ends_proposed_model_sessions_resampled,5e-06,W N^-2 m^-2 (P0: W),largest difference between the 2.5th and 97.5th percentile of the replicates regenerated here and the interval ends stored in analysis/rev_coef_session_bootstrap.csv (five decimals)
+E,largest_difference_to_stored_interval_ends_reference_structure_segments_resampled,5e-06,W N^-2 m^-2 (P0: W),largest difference between the 2.5th and 97.5th percentile of the replicates regenerated here and the interval ends stored in analysis_supplementary/reference_structure_session_bootstrap.csv (five decimals)
+E,largest_difference_to_stored_interval_ends_reference_structure_sessions_resampled,5e-06,W N^-2 m^-2 (P0: W),largest difference between the 2.5th and 97.5th percentile of the replicates regenerated here and the interval ends stored in analysis_supplementary/reference_structure_session_bootstrap.csv (five decimals)

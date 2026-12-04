@@ -18,8 +18,8 @@ temperature at the start of the segment (mean of the first 15 frames),other leg 
 "drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","other gestures, cooler half",drift without the temperature factor,1.42622,,,31,W per 10 s
 "drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","other gestures, cooler half",drift with the temperature factor,0.194578,,,31,W per 10 s
 "drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","other gestures, warmer half",mean arm temperature at the start of the segment,46.271,,,31,degC
-"drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","other gestures, warmer half",drift without the temperature factor,1.4088,,,31,W per 10 s
-"drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","other gestures, warmer half",drift with the temperature factor,0.379223,,,31,W per 10 s
+"drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","other gestures, warmer half",drift without the temperature factor,1.38526,,,31,W per 10 s
+"drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","other gestures, warmer half",drift with the temperature factor,0.317377,,,31,W per 10 s
 "drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","reject, cooler half",mean arm temperature at the start of the segment,42.7469,,,7,degC
 "drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","reject, cooler half",drift without the temperature factor,5.3006,,,7,W per 10 s
 "drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","reject, cooler half",drift with the temperature factor,1.19953,,,7,W per 10 s
@@ -27,8 +27,8 @@ temperature at the start of the segment (mean of the first 15 frames),other leg 
 "drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","reject, warmer half",drift without the temperature factor,5.78141,,,6,W per 10 s
 "drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","reject, warmer half",drift with the temperature factor,-1.30381,,,6,W per 10 s
 "drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","other gestures, all holds",mean arm temperature at the start of the segment,44.3043,,,62,degC
-"drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","other gestures, all holds",drift without the temperature factor,1.41751,,,62,W per 10 s
-"drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","other gestures, all holds",drift with the temperature factor,0.286901,,,62,W per 10 s
+"drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","other gestures, all holds",drift without the temperature factor,1.40574,,,62,W per 10 s
+"drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","other gestures, all holds",drift with the temperature factor,0.255978,,,62,W per 10 s
 "drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","reject, all holds",mean arm temperature at the start of the segment,44.6077,,,13,degC
 "drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","reject, all holds",drift without the temperature factor,5.52251,,,13,W per 10 s
 "drift of measured minus model inside holds, session withheld, by the arm temperature at the start of the segment","reject, all holds",drift with the temperature factor,0.0441457,,,13,W per 10 s

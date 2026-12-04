@@ -1,0 +1,7 @@
+rank_of_the_segment_by_equal_split_loss,one_of_the_four_points,segment_no,date,segment,robot,session,action,motor,heating_rate_K_per_s,loss_equal_split_W,signed_product_term_W,loss_single_motor_W,mean_temperature_degC,mean_waist_pitch_torque_Nm,mean_waist_roll_torque_Nm,heating_rate_fitted_equal_split_K_per_s,heating_rate_fitted_with_product_term_K_per_s
+1,1,3,2026-08-04,heart,A,1,heart,motor under the pitch index,0.744997,11.095,1.8291,12.9241,58.0039,-14.5552,-0.24484,0.611166,0.724269
+1,1,3,2026-08-04,heart,A,1,heart,motor under the roll index,0.47597,11.095,-1.8291,9.26595,54.252,-14.5552,-0.24484,0.622923,0.491282
+2,1,5,2026-08-04,xray,A,1,xray,motor under the pitch index,1.1306,11.0361,5.08197,16.118,62.1976,-14.4174,-1.6673,0.594366,0.920729
+2,1,5,2026-08-04,xray,A,1,xray,motor under the roll index,0.189126,11.0361,-5.08197,5.9541,52.9842,-14.4174,-1.6673,0.623238,0.26383
+3,0,7,2026-08-04,reject,A,1,reject,motor under the pitch index,0.369964,8.65052,-1.25837,7.39215,54.7194,-13.0989,0.866688,0.469793,0.365243
+3,0,7,2026-08-04,reject,A,1,reject,motor under the roll index,0.631848,8.65052,1.25837,9.90889,55.9328,-13.0989,0.866688,0.46599,0.536337

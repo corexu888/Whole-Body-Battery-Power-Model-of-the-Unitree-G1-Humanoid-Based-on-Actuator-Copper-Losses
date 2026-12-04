@@ -1,0 +1,17 @@
+joint_type,joints,coefficient_group_in_g1power,torque_step_Nm,torque_differences_on_the_step_grid_pct,torque_distinct_values,torque_step_robot_A_Nm,torque_step_robot_B_Nm,largest_torque_Nm,velocity_step_rad_per_s,velocity_differences_on_the_step_grid_pct,position_step_rad_robot_B,position_differences_on_the_step_grid_pct,quantised,torque_step_relative_to_hip_roll,hip_roll_velocity_step_relative_to_this_joint,hip_roll_position_step_relative_to_this_joint,torque_step_times_256,two_pi_over_256_divided_by_velocity_step,two_pi_over_32768_divided_by_position_step
+hip_pitch,"left_hip_pitch, right_hip_pitch",N7520_14,0.0878906,100,412,0.0878906,0.0878906,34.1895,0.00109053,99.917,8.46386e-06,65.8643,yes,1,1.00016,1.00528,22.5,22.5063,22.6549
+hip_roll,"left_hip_roll, right_hip_roll",N7520_22,0.0878906,100,917,0.0878906,0.0878906,49.2188,0.00109071,100,8.50856e-06,88.2403,yes,1,1,1,22.5,22.5026,22.5358
+hip_yaw,"left_hip_yaw, right_hip_yaw",N7520_14,0.0559292,100,736,0.0559301,0.0559292,28.9719,0.00171411,99.9178,1.33812e-05,94.905,yes,0.63635,0.63631,0.635857,14.3179,14.3186,14.3296
+knee,"left_knee, right_knee",N7520_22,0.0878906,100,670,0.0878906,0.0878906,41.748,0.00109053,99.6132,8.46386e-06,62.5404,yes,1,1.00016,1.00528,22.5,22.5063,22.6549
+ankle_pitch,"left_ankle_pitch, right_ankle_pitch",ankle_pitch,5.96046e-08,95.6679,16275,1.90735e-05,5.96046e-08,44.9236,5.82077e-11,96.278,3.72529e-09,99.9222,no,,,,,,
+ankle_roll,"left_ankle_roll, right_ankle_roll",ankle_roll,2.23517e-08,32.6999,16261,1.90735e-06,2.23517e-08,12.6956,7.27596e-12,98.5582,1.86265e-09,95.3535,no,,,,,,
+waist_yaw,waist_yaw,N7520_14,0.0559301,100,205,0.0559303,0.0559301,7.49467,0.00171411,100,1.33887e-05,99.3719,yes,0.636361,0.63631,0.635504,14.3181,14.3186,14.3216
+waist_roll,waist_roll,waist_roll,2.43361e-13,3.47701,9003,7.45058e-09,2.43361e-13,12.992,3.59145e-21,24.6835,1.05349e-16,4.8438,no,,,,,,
+waist_pitch,waist_pitch,waist_pitch,1.56403e-14,3.988,9003,9.16043e-07,7.45058e-09,23.0293,6.15967e-21,20.0613,1.16415e-10,98.1797,no,,,,,,
+shoulder_pitch,"left_shoulder_pitch, right_shoulder_pitch",N5020_arm,0.0625,100,269,0.0625,0.0625,11.6875,0.00153387,100,1.19209e-05,60.7859,yes,0.711111,0.711083,0.71375,16,16.0012,16.085
+shoulder_roll,"left_shoulder_roll, right_shoulder_roll",N5020_arm,0.0625,100,200,0.0625,0.0625,15.625,0.00153393,100,1.19805e-05,97.5171,yes,0.711111,0.711055,0.710199,16,16.0006,16.0049
+shoulder_yaw,"left_shoulder_yaw, right_shoulder_yaw",N5020_arm,0.0625,100,251,0.0625,0.0625,12.5625,0.00153387,99.7189,1.19209e-05,64.7177,yes,0.711111,0.711083,0.71375,16,16.0012,16.085
+elbow,"left_elbow, right_elbow",N5020_arm,0.0625,100,149,0.0625,0.0625,12.75,0.00153375,99.597,1.19209e-05,56.9329,yes,0.711111,0.711138,0.71375,16,16.0024,16.085
+wrist_roll,"left_wrist_roll, right_wrist_roll",N5020_arm,0.0625,100,76,0.0625,0.0625,4.0625,0.00153375,99.7954,1.19209e-05,56.6337,yes,0.711111,0.711138,0.71375,16,16.0024,16.085
+wrist_pitch,"left_wrist_pitch, right_wrist_pitch",W4010,0.0062499,100,467,0.0062499,0.0062499,6.11875,0.00613582,100,1.19805e-05,95.8519,yes,0.07111,0.17776,0.710199,1.59998,4.00007,16.0049
+wrist_yaw,"left_wrist_yaw, right_wrist_yaw",W4010,0.0062499,100,414,0.00624996,0.0062499,4.23125,0.0061357,100,1.19805e-05,97.9195,yes,0.07111,0.177764,0.710199,1.59998,4.00014,16.0049

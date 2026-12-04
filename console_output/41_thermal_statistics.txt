@@ -1,5 +1,3 @@
-$ python analysis/41_thermal_statistics.py .
-
 segments with at least 120 frames: 109
 
 == A. heating rates and temperature levels of single motors (heating_rate_fits.csv); intervals: 200 resamples of segments ==
@@ -82,8 +80,8 @@ power fit (g1_power_model_v2.json): ratio of the two copper-loss coefficients   
      other gestures, cooler half | drift without the temperature factor: 1.4262 W per 10 s, n = 31
      other gestures, cooler half | drift with the temperature factor: 0.19458 W per 10 s, n = 31
      other gestures, warmer half | mean arm temperature at the start of the segment: 46.271 degC, n = 31
-     other gestures, warmer half | drift without the temperature factor: 1.4088 W per 10 s, n = 31
-     other gestures, warmer half | drift with the temperature factor: 0.37922 W per 10 s, n = 31
+     other gestures, warmer half | drift without the temperature factor: 1.3853 W per 10 s, n = 31
+     other gestures, warmer half | drift with the temperature factor: 0.31738 W per 10 s, n = 31
      reject, cooler half | mean arm temperature at the start of the segment: 42.747 degC, n = 7
      reject, cooler half | drift without the temperature factor: 5.3006 W per 10 s, n = 7
      reject, cooler half | drift with the temperature factor: 1.1995 W per 10 s, n = 7
@@ -91,8 +89,8 @@ power fit (g1_power_model_v2.json): ratio of the two copper-loss coefficients   
      reject, warmer half | drift without the temperature factor: 5.7814 W per 10 s, n = 6
      reject, warmer half | drift with the temperature factor: -1.3038 W per 10 s, n = 6
      other gestures, all holds | mean arm temperature at the start of the segment: 44.304 degC, n = 62
-     other gestures, all holds | drift without the temperature factor: 1.4175 W per 10 s, n = 62
-     other gestures, all holds | drift with the temperature factor: 0.2869 W per 10 s, n = 62
+     other gestures, all holds | drift without the temperature factor: 1.4057 W per 10 s, n = 62
+     other gestures, all holds | drift with the temperature factor: 0.25598 W per 10 s, n = 62
      reject, all holds | mean arm temperature at the start of the segment: 44.608 degC, n = 13
      reject, all holds | drift without the temperature factor: 5.5225 W per 10 s, n = 13
      reject, all holds | drift with the temperature factor: 0.044146 W per 10 s, n = 13
@@ -100,10 +98,10 @@ power fit (g1_power_model_v2.json): ratio of the two copper-loss coefficients   
 == D. temperature reference taken in the middle of the hold instead of the start of the segment (mid_hold_reference.csv) ==
 set                                                      other gestures                         reject
 n_holds                                                              62                             13
-prediction_lower_by_W_mean                                        0.725                          3.186
+prediction_lower_by_W_mean                                        0.733                          3.186
 prediction_lower_by_W_largest                                     2.765                          8.029
-hottest_arm_motor_rise_K_mean                                     3.657                         13.672
-measured_power_second_half_W_mean                               181.405                        237.577
+hottest_arm_motor_rise_K_mean                                     3.719                         13.672
+measured_power_second_half_W_mean                               181.408                        237.577
 hold_with_largest_shift                    2026-11-18|Arm\Heart - Run 3  2026-11-18|Arm\Reject - Run 1
 measured_power_second_half_of_that_hold_W                       230.199                        279.052
 

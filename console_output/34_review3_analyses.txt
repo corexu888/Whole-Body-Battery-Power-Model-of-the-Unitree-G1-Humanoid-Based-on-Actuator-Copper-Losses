@@ -1,5 +1,3 @@
-$ python analysis_supplementary/34_review3_analyses.py .
-
 check: held-out session, segment means: MAE 1.65 W, largest 5.79 W, n = 111
 
 == A. moving window of locomotion segments, readings weighted equally (Section 3.2; Table 5 uses time weights, script 35 part D): energy measured by the BMS and predicted with the session held out ==
@@ -16,25 +14,25 @@ session
 whole segments (energy error in % = error of the mean power): all 111 segments mean |error| 1.07%, largest 4.27%; locomotion segments (21) 1.62%; other segments 0.94%
 
 == B. net power of gestures assigned to waist and legs, under refits and alternative structures (Section 3.4, Supplementary Table S6) ==
-net-power set: 74 segments; two-arm gestures ['hands up', 'heart', 'hug', 'reject', 'xray']: 57 segments, measured net power 75.0 W
-refits without one session: share of measured 50.2-50.9% (the nine fits: 50.7, 50.8, 50.9, 50.8, 50.2, 50.7, 50.2, 50.5, 50.9)
-net-power fit with shared coefficients, session held out: MAE 1.85 W, largest 5.22 W (74 segments)
+net-power set: 74 segments; two-arm gestures ['hands up', 'heart', 'hug', 'reject', 'xray']: 57 segments, measured net power 75.6 W
+refits without one session: share of measured 50.1-50.9% (the nine fits: 50.6, 50.8, 50.9, 50.7, 50.2, 50.7, 50.1, 50.5, 50.9)
+net-power fit with shared coefficients, session held out: MAE 1.86 W, largest 5.19 W (74 segments)
                                                                                 variant  arms  waist  legs  model_total  measured  share_of_measured  share_of_model_total    lo    hi
-                                                               proposed model, all data 36.90  17.81 20.18        74.89     75.05              50.62                 50.73   NaN   NaN
-                   each segment decomposed with coefficients fitted without its session 36.96  18.01 19.99        74.96     75.05              50.63                 50.69   NaN   NaN
-                                           range over the nine fits without one session   NaN    NaN   NaN          NaN     75.05                NaN                   NaN 50.17 50.92
-                                             shared coefficients, no temperature factor 36.56  17.86 20.29        74.71     75.05              50.83                 51.06   NaN   NaN
-                                  one coefficient per joint type, no temperature factor 36.41  20.25 18.17        74.83     75.05              51.19                 51.34   NaN   NaN
-                                one coefficient per joint type, with temperature factor 37.38  19.51 18.23        75.12     75.05              50.30                 50.25   NaN   NaN
-                                              braking applied to the summed joint power 37.05  17.08 20.85        74.98     75.05              50.54                 50.59   NaN   NaN
-                                                          with terms linear in |torque| 35.80  19.46 19.90        75.16     75.05              52.45                 52.36   NaN   NaN
-                              main-board power as the target, one intercept per session 36.32  16.30 21.93        74.55     75.05              50.94                 51.28   NaN   NaN
-           fitted to the net power of the 74 gesture segments only, shared coefficients 37.03  14.12 23.67        74.82     75.05              50.35                 50.50   NaN   NaN
-fitted to the net power of the 74 gesture segments only, one coefficient per joint type 39.19  14.81 21.01        75.01     75.05              47.73                 47.75   NaN   NaN
-share of measured over all variants: 47.7-52.4%; share of the model total: 47.7-52.4%
-segment-resampled coefficient sets (300), segments fixed: waist share 24.1% (sd 1.7), leg share 26.6% (sd 1.7), sum sd 0.7, correlation of the two -0.91; 95% of the sum 49.3-52.2%
+                                                               proposed model, all data 37.19  17.91 20.33        75.44     75.61              50.58                 50.70   NaN   NaN
+                   each segment decomposed with coefficients fitted without its session 37.25  18.11 20.14        75.50     75.61              50.59                 50.66   NaN   NaN
+                                           range over the nine fits without one session   NaN    NaN   NaN          NaN     75.61                NaN                   NaN 50.13 50.88
+                                             shared coefficients, no temperature factor 36.85  17.96 20.44        75.25     75.61              50.80                 51.03   NaN   NaN
+                                  one coefficient per joint type, no temperature factor 36.69  20.37 18.31        75.37     75.61              51.15                 51.31   NaN   NaN
+                                one coefficient per joint type, with temperature factor 37.66  19.62 18.38        75.66     75.61              50.26                 50.22   NaN   NaN
+                                              braking applied to the summed joint power 37.34  17.18 21.00        75.53     75.61              50.50                 50.56   NaN   NaN
+                                                          with terms linear in |torque| 36.09  19.57 20.05        75.71     75.61              52.41                 52.34   NaN   NaN
+                              main-board power as the target, one intercept per session 36.61  16.39 22.09        75.09     75.61              50.90                 51.25   NaN   NaN
+           fitted to the net power of the 74 gesture segments only, shared coefficients 37.40  14.11 23.89        75.40     75.61              50.25                 50.39   NaN   NaN
+fitted to the net power of the 74 gesture segments only, one coefficient per joint type 39.59  14.85 21.14        75.58     75.61              47.60                 47.62   NaN   NaN
+share of measured over all variants: 47.6-52.4%; share of the model total: 47.6-52.3%
+segment-resampled coefficient sets (300), segments fixed: waist share 24.0% (sd 1.7), leg share 26.6% (sd 1.7), sum sd 0.7, correlation of the two -0.91; 95% of the sum 49.2-52.1%
 correlation of the N7520-14.3 and waist-pitch coefficients across those sets: -0.92
-session-resampled coefficient sets (300), segments fixed: sum 50.7% (95% 49.1-52.6%); waist 20.3-28.4%, legs 23.4-31.2%
+session-resampled coefficient sets (300), segments fixed: sum 50.6% (95% 49.1-52.6%); waist 20.3-28.4%, legs 23.4-31.2%
    hands up  share of measured: proposed 63%, per-joint-type 64%, net-power fit 62%
    heart     share of measured: proposed 76%, per-joint-type 76%, net-power fit 75%
    hug       share of measured: proposed 53%, per-joint-type 54%, net-power fit 52%

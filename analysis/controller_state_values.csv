@@ -1,0 +1,363 @@
+file,field,day,value,lines_or_files
+telemetry frame,(name of the telemetry file),2026-08-04,telemetry.jsonl,8
+telemetry frame,(name of the telemetry file),2026-11-06,unitree_robot_telemetry.jsonl,12
+telemetry frame,(name of the telemetry file),2026-11-11,unitree_robot_telemetry.jsonl,24
+telemetry frame,(name of the telemetry file),2026-11-13,unitree_robot_telemetry.jsonl,41
+telemetry frame,(name of the telemetry file),2026-11-18,unitree_robot_telemetry.jsonl,27
+telemetry frame,(telemetry files),2026-08-04,8,8
+telemetry frame,(telemetry files),2026-11-06,12,12
+telemetry frame,(telemetry files),2026-11-11,24,24
+telemetry frame,(telemetry files),2026-11-13,41,41
+telemetry frame,(telemetry files),2026-11-18,27,27
+action-result line,(action-result files),2026-08-04,0,0
+action-result line,(action-result files),2026-11-06,12,12
+action-result line,(action-result files),2026-11-11,24,24
+action-result line,(action-result files),2026-11-13,39,39
+action-result line,(action-result files),2026-11-18,27,27
+telemetry frame,arm_action_state/json/id,2026-08-04,0,557
+telemetry frame,arm_action_state/json/id,2026-08-04,15,203
+telemetry frame,arm_action_state/json/id,2026-08-04,18,202
+telemetry frame,arm_action_state/json/id,2026-08-04,19,202
+telemetry frame,arm_action_state/json/id,2026-08-04,20,202
+telemetry frame,arm_action_state/json/id,2026-08-04,22,203
+telemetry frame,arm_action_state/json/id,2026-08-04,24,203
+telemetry frame,arm_action_state/json/id,2026-08-04,27,202
+telemetry frame,arm_action_state/json/id,2026-08-04,99,67
+telemetry frame,arm_action_state/json/id,2026-11-06,(field not in the files of this day),0
+telemetry frame,arm_action_state/json/id,2026-11-11,0,1814
+telemetry frame,arm_action_state/json/id,2026-11-11,15,342
+telemetry frame,arm_action_state/json/id,2026-11-11,18,343
+telemetry frame,arm_action_state/json/id,2026-11-11,19,343
+telemetry frame,arm_action_state/json/id,2026-11-11,20,336
+telemetry frame,arm_action_state/json/id,2026-11-11,22,331
+telemetry frame,arm_action_state/json/id,2026-11-11,24,349
+telemetry frame,arm_action_state/json/id,2026-11-11,27,337
+telemetry frame,arm_action_state/json/id,2026-11-11,99,194
+telemetry frame,arm_action_state/json/id,2026-11-13,0,2585
+telemetry frame,arm_action_state/json/id,2026-11-13,15,798
+telemetry frame,arm_action_state/json/id,2026-11-13,19,931
+telemetry frame,arm_action_state/json/id,2026-11-13,20,684
+telemetry frame,arm_action_state/json/id,2026-11-13,22,679
+telemetry frame,arm_action_state/json/id,2026-11-13,27,688
+telemetry frame,arm_action_state/json/id,2026-11-13,99,289
+telemetry frame,arm_action_state/json/id,2026-11-18,0,1613
+telemetry frame,arm_action_state/json/id,2026-11-18,15,336
+telemetry frame,arm_action_state/json/id,2026-11-18,19,335
+telemetry frame,arm_action_state/json/id,2026-11-18,20,343
+telemetry frame,arm_action_state/json/id,2026-11-18,22,335
+telemetry frame,arm_action_state/json/id,2026-11-18,27,344
+telemetry frame,arm_action_state/json/id,2026-11-18,99,141
+telemetry frame,arm_action_state/json/name,2026-08-04,,557
+telemetry frame,arm_action_state/json/name,2026-08-04,both_hands_up,203
+telemetry frame,arm_action_state/json/name,2026-08-04,high_five,202
+telemetry frame,arm_action_state/json/name,2026-08-04,hug,202
+telemetry frame,arm_action_state/json/name,2026-08-04,make_heart_with_both_hands,202
+telemetry frame,arm_action_state/json/name,2026-08-04,refuse,203
+telemetry frame,arm_action_state/json/name,2026-08-04,release_arm,67
+telemetry frame,arm_action_state/json/name,2026-08-04,shake_hand,202
+telemetry frame,arm_action_state/json/name,2026-08-04,ultraman_ray,203
+telemetry frame,arm_action_state/json/name,2026-11-06,(field not in the files of this day),0
+telemetry frame,arm_action_state/json/name,2026-11-11,,1814
+telemetry frame,arm_action_state/json/name,2026-11-11,both_hands_up,342
+telemetry frame,arm_action_state/json/name,2026-11-11,high_five,343
+telemetry frame,arm_action_state/json/name,2026-11-11,hug,343
+telemetry frame,arm_action_state/json/name,2026-11-11,make_heart_with_both_hands,336
+telemetry frame,arm_action_state/json/name,2026-11-11,refuse,331
+telemetry frame,arm_action_state/json/name,2026-11-11,release_arm,194
+telemetry frame,arm_action_state/json/name,2026-11-11,shake_hand,337
+telemetry frame,arm_action_state/json/name,2026-11-11,ultraman_ray,349
+telemetry frame,arm_action_state/json/name,2026-11-13,,2585
+telemetry frame,arm_action_state/json/name,2026-11-13,both_hands_up,798
+telemetry frame,arm_action_state/json/name,2026-11-13,hug,931
+telemetry frame,arm_action_state/json/name,2026-11-13,make_heart_with_both_hands,684
+telemetry frame,arm_action_state/json/name,2026-11-13,refuse,679
+telemetry frame,arm_action_state/json/name,2026-11-13,release_arm,289
+telemetry frame,arm_action_state/json/name,2026-11-13,shake_hand,688
+telemetry frame,arm_action_state/json/name,2026-11-18,,1613
+telemetry frame,arm_action_state/json/name,2026-11-18,both_hands_up,336
+telemetry frame,arm_action_state/json/name,2026-11-18,hug,335
+telemetry frame,arm_action_state/json/name,2026-11-18,make_heart_with_both_hands,343
+telemetry frame,arm_action_state/json/name,2026-11-18,refuse,335
+telemetry frame,arm_action_state/json/name,2026-11-18,release_arm,141
+telemetry frame,arm_action_state/json/name,2026-11-18,shake_hand,344
+telemetry frame,bms/soh_percent,2026-08-04,99,2044
+telemetry frame,bms/soh_percent,2026-11-06,98,2509
+telemetry frame,bms/soh_percent,2026-11-11,92,6469
+telemetry frame,bms/soh_percent,2026-11-11,98,348
+telemetry frame,bms/soh_percent,2026-11-13,95,1857
+telemetry frame,bms/soh_percent,2026-11-13,98,8934
+telemetry frame,bms/soh_percent,2026-11-18,100,7620
+telemetry frame,fsm/code,2026-08-04,0,2044
+telemetry frame,fsm/code,2026-11-06,0,2509
+telemetry frame,fsm/code,2026-11-11,0,6817
+telemetry frame,fsm/code,2026-11-13,0,10791
+telemetry frame,fsm/code,2026-11-18,0,7620
+telemetry frame,fsm/error,2026-08-04,null,2044
+telemetry frame,fsm/error,2026-11-06,null,2509
+telemetry frame,fsm/error,2026-11-11,null,6817
+telemetry frame,fsm/error,2026-11-13,null,10791
+telemetry frame,fsm/error,2026-11-18,null,7620
+telemetry frame,fsm/id,2026-08-04,1,102
+telemetry frame,fsm/id,2026-08-04,706,127
+telemetry frame,fsm/id,2026-08-04,802,1815
+telemetry frame,fsm/id,2026-11-06,802,1926
+telemetry frame,fsm/id,2026-11-06,812,583
+telemetry frame,fsm/id,2026-11-11,802,6817
+telemetry frame,fsm/id,2026-11-13,1,37
+telemetry frame,fsm/id,2026-11-13,802,10754
+telemetry frame,fsm/id,2026-11-18,802,7036
+telemetry frame,fsm/id,2026-11-18,812,584
+telemetry frame,fsm/ok,2026-08-04,true,2044
+telemetry frame,fsm/ok,2026-11-06,true,2509
+telemetry frame,fsm/ok,2026-11-11,true,6817
+telemetry frame,fsm/ok,2026-11-13,true,10791
+telemetry frame,fsm/ok,2026-11-18,true,7620
+telemetry frame,lowstate/mode_machine,2026-08-04,5,2044
+telemetry frame,lowstate/mode_machine,2026-11-06,5,2509
+telemetry frame,lowstate/mode_machine,2026-11-11,5,6817
+telemetry frame,lowstate/mode_machine,2026-11-13,5,10791
+telemetry frame,lowstate/mode_machine,2026-11-18,5,7620
+telemetry frame,lowstate/mode_pr,2026-08-04,0,2044
+telemetry frame,lowstate/mode_pr,2026-11-06,0,2509
+telemetry frame,lowstate/mode_pr,2026-11-11,0,6817
+telemetry frame,lowstate/mode_pr,2026-11-13,0,10791
+telemetry frame,lowstate/mode_pr,2026-11-18,0,7620
+telemetry frame,lowstate/motors[]/motorstate_raw,2026-08-04,0,2044
+telemetry frame,lowstate/motors[]/motorstate_raw,2026-11-06,0,2509
+telemetry frame,lowstate/motors[]/motorstate_raw,2026-11-11,0,6817
+telemetry frame,lowstate/motors[]/motorstate_raw,2026-11-13,0,10791
+telemetry frame,lowstate/motors[]/motorstate_raw,2026-11-18,0,7620
+telemetry frame,mainboard/fan_state_raw,2026-08-04,"[0, 0, 0, 0, 0, 0]",2044
+telemetry frame,mainboard/fan_state_raw,2026-11-06,"[0, 0, 0, 0, 0, 0]",2509
+telemetry frame,mainboard/fan_state_raw,2026-11-11,"[0, 0, 0, 0, 0, 0]",6817
+telemetry frame,mainboard/fan_state_raw,2026-11-13,"[0, 0, 0, 0, 0, 0]",10791
+telemetry frame,mainboard/fan_state_raw,2026-11-18,"[0, 0, 0, 0, 0, 0]",7619
+telemetry frame,mainboard/state_raw,2026-08-04,"[0, 0, 0, 0, 0, 0]",2044
+telemetry frame,mainboard/state_raw,2026-11-06,"[0, 0, 0, 0, 0, 0]",2509
+telemetry frame,mainboard/state_raw,2026-11-11,"[0, 0, 0, 0, 0, 0]",6817
+telemetry frame,mainboard/state_raw,2026-11-13,"[0, 0, 0, 0, 0, 0]",10791
+telemetry frame,mainboard/state_raw,2026-11-18,"[0, 0, 0, 0, 0, 0]",7619
+telemetry frame,monitor_state,2026-08-04,READY,60
+telemetry frame,monitor_state,2026-08-04,RUNNING,1984
+telemetry frame,monitor_state,2026-11-06,READY,729
+telemetry frame,monitor_state,2026-11-06,RUNNING,1780
+telemetry frame,monitor_state,2026-11-11,READY,1222
+telemetry frame,monitor_state,2026-11-11,RUNNING,5595
+telemetry frame,monitor_state,2026-11-13,ABORTED,37
+telemetry frame,monitor_state,2026-11-13,READY,1994
+telemetry frame,monitor_state,2026-11-13,RUNNING,8760
+telemetry frame,monitor_state,2026-11-18,READY,2063
+telemetry frame,monitor_state,2026-11-18,RUNNING,5557
+telemetry frame,network_interface,2026-08-04,enp10s0,2044
+telemetry frame,network_interface,2026-11-06,enp10s0,2509
+telemetry frame,network_interface,2026-11-11,enp10s0,6817
+telemetry frame,network_interface,2026-11-13,enp10s0,10791
+telemetry frame,network_interface,2026-11-18,enp10s0,7620
+telemetry frame,profile,2026-08-04,arm_action,1751
+telemetry frame,profile,2026-08-04,null,32
+telemetry frame,profile,2026-08-04,squat_hold,261
+telemetry frame,profile,2026-11-06,locomotion,1290
+telemetry frame,profile,2026-11-06,null,367
+telemetry frame,profile,2026-11-06,step_in_place,852
+telemetry frame,profile,2026-11-11,arm_action,6185
+telemetry frame,profile,2026-11-11,null,632
+telemetry frame,profile,2026-11-13,arm_action,9752
+telemetry frame,profile,2026-11-13,null,1039
+telemetry frame,profile,2026-11-18,arm_action,4981
+telemetry frame,profile,2026-11-18,locomotion,1100
+telemetry frame,profile,2026-11-18,null,691
+telemetry frame,profile,2026-11-18,step_in_place,848
+action-result line,action_id,2026-08-04,(field not in the files of this day),0
+action-result line,action_id,2026-11-06,812,3
+action-result line,action_id,2026-11-06,null,54
+action-result line,action_id,2026-11-11,15,3
+action-result line,action_id,2026-11-11,18,3
+action-result line,action_id,2026-11-11,19,3
+action-result line,action_id,2026-11-11,20,3
+action-result line,action_id,2026-11-11,22,3
+action-result line,action_id,2026-11-11,24,3
+action-result line,action_id,2026-11-11,27,3
+action-result line,action_id,2026-11-11,null,3
+action-result line,action_id,2026-11-13,15,7
+action-result line,action_id,2026-11-13,19,6
+action-result line,action_id,2026-11-13,20,6
+action-result line,action_id,2026-11-13,22,6
+action-result line,action_id,2026-11-13,27,6
+action-result line,action_id,2026-11-13,null,7
+action-result line,action_id,2026-11-18,15,3
+action-result line,action_id,2026-11-18,19,3
+action-result line,action_id,2026-11-18,20,3
+action-result line,action_id,2026-11-18,22,3
+action-result line,action_id,2026-11-18,27,3
+action-result line,action_id,2026-11-18,812,3
+action-result line,action_id,2026-11-18,null,48
+action-result line,action_name,2026-08-04,(field not in the files of this day),0
+action-result line,action_name,2026-11-06,move-forward,30
+action-result line,action_name,2026-11-06,move-rotate,24
+action-result line,action_name,2026-11-06,step-in-place,3
+action-result line,action_name,2026-11-11,hands up,3
+action-result line,action_name,2026-11-11,heart,3
+action-result line,action_name,2026-11-11,high five,3
+action-result line,action_name,2026-11-11,hug,3
+action-result line,action_name,2026-11-11,reject,3
+action-result line,action_name,2026-11-11,shake hand,3
+action-result line,action_name,2026-11-11,stand still,3
+action-result line,action_name,2026-11-11,x-ray,3
+action-result line,action_name,2026-11-13,hands up,7
+action-result line,action_name,2026-11-13,heart,6
+action-result line,action_name,2026-11-13,hug,6
+action-result line,action_name,2026-11-13,reject,6
+action-result line,action_name,2026-11-13,shake hand,6
+action-result line,action_name,2026-11-13,stand still,7
+action-result line,action_name,2026-11-18,hands up,3
+action-result line,action_name,2026-11-18,heart,3
+action-result line,action_name,2026-11-18,hug,3
+action-result line,action_name,2026-11-18,move-forward,30
+action-result line,action_name,2026-11-18,move-rotate,15
+action-result line,action_name,2026-11-18,reject,3
+action-result line,action_name,2026-11-18,shake hand,3
+action-result line,action_name,2026-11-18,stand still,3
+action-result line,action_name,2026-11-18,step-in-place,3
+action-result line,action_type,2026-08-04,(field not in the files of this day),0
+action-result line,action_type,2026-11-06,locomotion,54
+action-result line,action_type,2026-11-06,step_in_place,3
+action-result line,action_type,2026-11-11,arm_action,21
+action-result line,action_type,2026-11-11,stand_still,3
+action-result line,action_type,2026-11-13,arm_action,31
+action-result line,action_type,2026-11-13,stand_still,7
+action-result line,action_type,2026-11-18,arm_action,15
+action-result line,action_type,2026-11-18,locomotion,45
+action-result line,action_type,2026-11-18,stand_still,3
+action-result line,action_type,2026-11-18,step_in_place,3
+action-result line,error,2026-08-04,(field not in the files of this day),0
+action-result line,error,2026-11-06,null,66
+action-result line,error,2026-11-11,null,24
+action-result line,error,2026-11-13,null,38
+action-result line,error,2026-11-18,null,72
+action-result line,event,2026-08-04,(field not in the files of this day),0
+action-result line,event,2026-11-06,action_result,57
+action-result line,event,2026-11-06,stop_motion,9
+action-result line,event,2026-11-11,action_result,24
+action-result line,event,2026-11-13,action_result,38
+action-result line,event,2026-11-18,action_result,66
+action-result line,event,2026-11-18,stop_motion,6
+action-result line,native_code,2026-08-04,(field not in the files of this day),0
+action-result line,native_code,2026-11-06,0,66
+action-result line,native_code,2026-11-11,0,21
+action-result line,native_code,2026-11-11,null,3
+action-result line,native_code,2026-11-13,0,31
+action-result line,native_code,2026-11-13,null,7
+action-result line,native_code,2026-11-18,0,69
+action-result line,native_code,2026-11-18,null,3
+action-result line,operation,2026-08-04,(field not in the files of this day),0
+action-result line,operation,2026-11-06,stop_motion,9
+action-result line,operation,2026-11-11,(field not in the files of this day),0
+action-result line,operation,2026-11-13,(field not in the files of this day),0
+action-result line,operation,2026-11-18,stop_motion,6
+action-result line,operation_details/active_fsm_id,2026-08-04,(field not in the files of this day),0
+action-result line,operation_details/active_fsm_id,2026-11-06,812,3
+action-result line,operation_details/active_fsm_id,2026-11-11,(field not in the files of this day),0
+action-result line,operation_details/active_fsm_id,2026-11-13,(field not in the files of this day),0
+action-result line,operation_details/active_fsm_id,2026-11-18,812,3
+action-result line,operation_details/command_duration_seconds,2026-08-04,(field not in the files of this day),0
+action-result line,operation_details/command_duration_seconds,2026-11-06,1,54
+action-result line,operation_details/command_duration_seconds,2026-11-11,(field not in the files of this day),0
+action-result line,operation_details/command_duration_seconds,2026-11-13,(field not in the files of this day),0
+action-result line,operation_details/command_duration_seconds,2026-11-18,1,45
+action-result line,operation_details/completion_condition,2026-08-04,(field not in the files of this day),0
+action-result line,operation_details/completion_condition,2026-11-06,command_interval_elapsed,54
+action-result line,operation_details/completion_condition,2026-11-06,hold_elapsed_and_starting_fsm_restored,3
+action-result line,operation_details/completion_condition,2026-11-11,(field not in the files of this day),0
+action-result line,operation_details/completion_condition,2026-11-13,(field not in the files of this day),0
+action-result line,operation_details/completion_condition,2026-11-18,command_interval_elapsed,45
+action-result line,operation_details/completion_condition,2026-11-18,hold_elapsed_and_starting_fsm_restored,3
+action-result line,operation_details/final_fsm_id,2026-08-04,(field not in the files of this day),0
+action-result line,operation_details/final_fsm_id,2026-11-06,802,3
+action-result line,operation_details/final_fsm_id,2026-11-11,(field not in the files of this day),0
+action-result line,operation_details/final_fsm_id,2026-11-13,(field not in the files of this day),0
+action-result line,operation_details/final_fsm_id,2026-11-18,802,3
+action-result line,operation_details/initial_fsm_id,2026-08-04,(field not in the files of this day),0
+action-result line,operation_details/initial_fsm_id,2026-11-06,802,3
+action-result line,operation_details/initial_fsm_id,2026-11-11,(field not in the files of this day),0
+action-result line,operation_details/initial_fsm_id,2026-11-13,(field not in the files of this day),0
+action-result line,operation_details/initial_fsm_id,2026-11-18,802,3
+action-result line,operation_details/native_action_id,2026-08-04,(field not in the files of this day),0
+action-result line,operation_details/native_action_id,2026-11-06,(field not in the files of this day),0
+action-result line,operation_details/native_action_id,2026-11-11,15,3
+action-result line,operation_details/native_action_id,2026-11-11,18,3
+action-result line,operation_details/native_action_id,2026-11-11,19,3
+action-result line,operation_details/native_action_id,2026-11-11,20,3
+action-result line,operation_details/native_action_id,2026-11-11,22,3
+action-result line,operation_details/native_action_id,2026-11-11,24,3
+action-result line,operation_details/native_action_id,2026-11-11,27,3
+action-result line,operation_details/native_action_id,2026-11-13,15,7
+action-result line,operation_details/native_action_id,2026-11-13,19,6
+action-result line,operation_details/native_action_id,2026-11-13,20,6
+action-result line,operation_details/native_action_id,2026-11-13,22,6
+action-result line,operation_details/native_action_id,2026-11-13,27,6
+action-result line,operation_details/native_action_id,2026-11-18,15,3
+action-result line,operation_details/native_action_id,2026-11-18,19,3
+action-result line,operation_details/native_action_id,2026-11-18,20,3
+action-result line,operation_details/native_action_id,2026-11-18,22,3
+action-result line,operation_details/native_action_id,2026-11-18,27,3
+action-result line,operation_details/requested_hold_seconds,2026-08-04,(field not in the files of this day),0
+action-result line,operation_details/requested_hold_seconds,2026-11-06,20,3
+action-result line,operation_details/requested_hold_seconds,2026-11-11,10,24
+action-result line,operation_details/requested_hold_seconds,2026-11-13,10,38
+action-result line,operation_details/requested_hold_seconds,2026-11-18,10,18
+action-result line,operation_details/requested_hold_seconds,2026-11-18,20,3
+action-result line,operation_details/step_interval_seconds,2026-08-04,(field not in the files of this day),0
+action-result line,operation_details/step_interval_seconds,2026-11-06,1,54
+action-result line,operation_details/step_interval_seconds,2026-11-11,(field not in the files of this day),0
+action-result line,operation_details/step_interval_seconds,2026-11-13,(field not in the files of this day),0
+action-result line,operation_details/step_interval_seconds,2026-11-18,1,45
+action-result line,operation_details/velocity,2026-08-04,(field not in the files of this day),0
+action-result line,operation_details/velocity,2026-11-06,"[0, 0, -1.5]",24
+action-result line,operation_details/velocity,2026-11-06,"[0.5, 0, 0]",30
+action-result line,operation_details/velocity,2026-11-11,(field not in the files of this day),0
+action-result line,operation_details/velocity,2026-11-13,(field not in the files of this day),0
+action-result line,operation_details/velocity,2026-11-18,"[0, 0, -1.5]",15
+action-result line,operation_details/velocity,2026-11-18,"[0.5, 0, 0]",30
+action-result line,raw/reason,2026-08-04,(field not in the files of this day),0
+action-result line,raw/reason,2026-11-06,locomotion sequence completed,9
+action-result line,raw/reason,2026-11-11,(field not in the files of this day),0
+action-result line,raw/reason,2026-11-13,(field not in the files of this day),0
+action-result line,raw/reason,2026-11-18,locomotion sequence completed,6
+action-result line,raw/velocity,2026-08-04,(field not in the files of this day),0
+action-result line,raw/velocity,2026-11-06,"[0, 0, 0]",9
+action-result line,raw/velocity,2026-11-11,(field not in the files of this day),0
+action-result line,raw/velocity,2026-11-13,(field not in the files of this day),0
+action-result line,raw/velocity,2026-11-18,"[0, 0, 0]",6
+action-result line,repeat_index,2026-08-04,(field not in the files of this day),0
+action-result line,repeat_index,2026-11-06,1,12
+action-result line,repeat_index,2026-11-06,2,9
+action-result line,repeat_index,2026-11-06,3,9
+action-result line,repeat_index,2026-11-06,4,6
+action-result line,repeat_index,2026-11-06,5,6
+action-result line,repeat_index,2026-11-06,6,3
+action-result line,repeat_index,2026-11-06,7,3
+action-result line,repeat_index,2026-11-06,8,3
+action-result line,repeat_index,2026-11-06,9,3
+action-result line,repeat_index,2026-11-06,10,3
+action-result line,repeat_index,2026-11-11,1,24
+action-result line,repeat_index,2026-11-13,1,38
+action-result line,repeat_index,2026-11-18,1,27
+action-result line,repeat_index,2026-11-18,2,6
+action-result line,repeat_index,2026-11-18,3,6
+action-result line,repeat_index,2026-11-18,4,6
+action-result line,repeat_index,2026-11-18,5,6
+action-result line,repeat_index,2026-11-18,6,3
+action-result line,repeat_index,2026-11-18,7,3
+action-result line,repeat_index,2026-11-18,8,3
+action-result line,repeat_index,2026-11-18,9,3
+action-result line,repeat_index,2026-11-18,10,3
+action-result line,status,2026-08-04,(field not in the files of this day),0
+action-result line,status,2026-11-06,succeeded,66
+action-result line,status,2026-11-11,succeeded,24
+action-result line,status,2026-11-13,succeeded,38
+action-result line,status,2026-11-18,succeeded,72
+action-result line,target,2026-08-04,(field not in the files of this day),0
+action-result line,target,2026-11-06,null,9
+action-result line,target,2026-11-11,(field not in the files of this day),0
+action-result line,target,2026-11-13,(field not in the files of this day),0
+action-result line,target,2026-11-18,null,6

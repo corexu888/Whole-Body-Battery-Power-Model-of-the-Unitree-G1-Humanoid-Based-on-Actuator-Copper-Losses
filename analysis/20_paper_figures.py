@@ -16,7 +16,7 @@ plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "
                      "xtick.labelsize": 7.5, "ytick.labelsize": 7.5, "legend.fontsize": 7.5, "axes.edgecolor": AXIS, "axes.linewidth": 0.7,
                      "axes.labelcolor": INK2, "xtick.color": INK2, "ytick.color": INK2, "text.color": INK, "axes.spines.top": False, "axes.spines.right": False,
                      "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6, "grid.linestyle": "-", "axes.axisbelow": True, "legend.frameon": False,
-                     "figure.facecolor": "white", "axes.facecolor": "white", "savefig.dpi": 300, "pdf.fonttype": 42, "axes.titlelocation": "left"})
+                     "figure.facecolor": "white", "axes.facecolor": "white", "savefig.dpi": 600, "pdf.fonttype": 42, "axes.titlelocation": "left"})
 def save(fig, name):
     fig.savefig(os.path.join(OUT, name + ".png"), bbox_inches="tight"); fig.savefig(os.path.join(OUT, name + ".pdf"), bbox_inches="tight"); plt.close(fig)
     print("saved", name)
@@ -113,7 +113,7 @@ if os.path.exists(tuned_file):                      # black-box rows: hyper-para
     print("Figure 4: black-box rows taken from the nested-tuned results:", list(Tn.index))
 rows = [(i, lab) for i, lab in [("physics v2 (10 parameters)", "proposed (10 parameters)"), ("physics, tied coefficients only", "shared coefficients, no temperature factor (10)"),
                                 ("physics v1 (18 parameters)", "per-joint-type coefficients (18)"),
-                                ("ridge, 116 per-joint features", "ridge regression"), ("gradient boosting", "gradient boosting"), ("random forest", "random forest"), ("MLP 64-64", "multilayer perceptron")] if i in F1.index]
+                                ("ridge, 116 per-joint features", "ridge regression"), ("gradient boosting", "gradient boosting"), ("random forest", "random forest")] if i in F1.index]
 splits = [("session", "held-out session"), ("action", "held-out action class"), ("nogest", "no gestures in fit,\ntested on gestures"), ("noloco", "no locomotion in fit,\ntested on locomotion")]
 fig, ax = plt.subplots(1, 4, figsize=(7.0, 2.5), sharey=True)
 ypos = np.arange(len(rows))[::-1]
@@ -124,7 +124,7 @@ for a_, (key, ttl) in zip(ax, splits):
         a_.plot([mae, mx], [yy, yy], color=col, lw=0.8, zorder=2)
         a_.scatter([mx], [yy], s=20, facecolor="white", edgecolor=col, linewidth=1.0, zorder=3)
         a_.scatter([mae], [yy], s=24, color=col, edgecolor="white", linewidth=0.6, zorder=4)
-    a_.set_xscale("log"); a_.set_xlim(1, 3000); a_.set_xticks([1, 10, 100, 1000]); a_.set_xticklabels(["1", "10", r"$10^2$", r"$10^3$"])
+    a_.set_xscale("log"); a_.set_xlim(1, 600); a_.set_xticks([1, 10, 100]); a_.set_xticklabels(["1", "10", r"$10^2$"])
     a_.set_title(ttl, fontsize=7.5, color=INK, loc="center", pad=5); a_.grid(axis="y", visible=False); a_.set_ylim(-0.6, len(rows) - 0.4)
 ax[0].set_yticks(ypos); ax[0].set_yticklabels([lab for _, lab in rows])
 for tl, (idx, _) in zip(ax[0].get_yticklabels(), rows): tl.set_color(INK if idx.startswith("physics") else INK2)
@@ -148,7 +148,7 @@ for col, name, c in [("arms", "arms", BLUE), ("waist", "waist", ORANGE), ("legs"
     neg = np.clip(v, None, 0)
     if (neg < 0).any(): a_.barh(yy, neg, left=0, height=0.5, color=c, edgecolor="white", linewidth=1.2)
 a_.scatter(G.meas_BMS, yy, marker="D", s=26, color=INK, edgecolor="white", linewidth=0.7, zorder=5, label="measured")
-a_.scatter(G.paper_coefs_arms_only, yy + 0.38, marker="v", s=24, facecolor="white", edgecolor=INK, linewidth=0.9, zorder=5, label="arm-only coefficients of [19]")
+a_.scatter(G.paper_coefs_arms_only, yy + 0.38, marker="v", s=24, facecolor="white", edgecolor=INK, linewidth=0.9, zorder=5, label="arm-only coefficients (Deniz et al.)")
 a_.set_yticks(yy); a_.set_yticklabels([f"{n.replace('xray', 'x-ray')} ({kd.replace('-arm', ' arm' if kd.startswith('one') else ' arms')}, n = {int(k)})" for n, k, kd in zip(G.index, G.n, G.kind)]); a_.grid(axis="y", visible=False)
 a_.set_xlabel("net power during the hold, relative to standing before the motion (W)"); a_.axvline(0, color=AXIS, lw=0.7)
 a_.legend(loc="lower right", ncol=1, handletextpad=0.4); a_.set_ylim(-0.6, len(G) - 0.2)

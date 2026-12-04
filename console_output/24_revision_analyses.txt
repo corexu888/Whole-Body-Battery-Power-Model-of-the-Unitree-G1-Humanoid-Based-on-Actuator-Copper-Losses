@@ -1,5 +1,3 @@
-$ python analysis/24_revision_analyses.py .
-
 == 1. held-out session: one row per fold (W) ==
      robot        date  segments   mae  bias  largest
 boot                                                 
@@ -43,12 +41,12 @@ shake hand  one-arm  13    8.79  10.11     9.93    10.29   1.15      0.83      1
 high five   one-arm   4   21.61  12.32    11.56    12.83   6.62      5.68      7.80   2.79     1.89     3.54      0.44
 hands up    two-arm  14   42.84  14.41    13.65    14.95  11.11      9.67     12.90  16.03    14.26    17.54      0.63
 xray        two-arm   4   54.46  13.47    12.70    14.00  23.90     21.31     27.16  18.17    15.27    20.41      0.77
-hug         two-arm  13   78.12  36.93    35.04    38.25  15.23     13.28     17.66  26.49    24.10    28.37      0.53
 heart       two-arm  13   80.46  19.40    18.29    20.16  31.70     27.95     36.44  29.26    24.44    32.88      0.76
+hug         two-arm  13   80.58  38.22    36.26    39.59  15.67     13.67     18.17  27.15    24.69    29.09      0.53
 reject      two-arm  13  107.57  85.79    84.37    87.17  11.85     10.38     13.70   9.87     7.42    11.90      0.20
-all gestures                                                   n=74: waist+legs 29.7 W / measured 60.5 W = 49.1% (95% 42.5-56.4%, segments and coefficients resampled); segments above 50%: 40
-two-arm gestures (hands up, xray, hug, heart, reject)          n=57: waist+legs 38.0 W / measured 75.0 W = 50.6% (95% 43.6-58.2%, segments and coefficients resampled); segments above 50%: 39
-two-arm gestures without reject                                n=44: waist+legs 42.8 W / measured 65.4 W = 65.4% (95% 61.0-70.1%, segments and coefficients resampled); segments above 50%: 38
+all gestures                                                   n=74: waist+legs 29.9 W / measured 60.9 W = 49.1% (95% 42.5-56.3%, segments and coefficients resampled); segments above 50%: 40
+two-arm gestures (hands up, xray, heart, hug, reject)          n=57: waist+legs 38.2 W / measured 75.6 W = 50.6% (95% 43.6-58.1%, segments and coefficients resampled); segments above 50%: 39
+two-arm gestures without reject                                n=44: waist+legs 43.1 W / measured 66.2 W = 65.2% (95% 60.7-70.0%, segments and coefficients resampled); segments above 50%: 38
 one-arm gestures                                               n=17: waist+legs 2.1 W / measured 11.8 W = 17.6% (95% -11.1-33.7%, segments and coefficients resampled); segments above 50%: 1
 correlation between copper regressors (fitting rows), pairs with |r| > 0.6:
    cu_N7520_14 ~ cu_waist_pitch: r = 0.77
@@ -61,12 +59,12 @@ if the record were cut at the start of the hold (reference taken there), the pre
 set                             
 other gestures    62  0.18  0.83
 reject            13  0.47  0.82
-largest temperature rise of an arm motor between segment start and hold start: mean 1.2 K (reject 2.1 K)
+largest temperature rise of an arm motor between segment start and hold start: mean 1.3 K (reject 2.1 K)
 drift inside holds (W per 10 s) by arm temperature at segment start:
                              n  T_start  no_factor    v2
 set            start                                    
 other gestures cooler half  31    42.34       1.43  0.19
-               warmer half  31    46.27       1.41  0.38
+               warmer half  31    46.27       1.39  0.32
 reject         cooler half   7    42.75       5.30  1.20
                warmer half   6    46.78       5.78 -1.30
 holds in the drift analysis: 75 | gesture segments with a hold flag: 75 | not used (fewer than 12 BMS samples in the hold): []

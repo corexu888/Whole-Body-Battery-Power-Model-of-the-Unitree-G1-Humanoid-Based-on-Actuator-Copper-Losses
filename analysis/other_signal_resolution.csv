@@ -1,0 +1,6 @@
+signal,telemetry_field,column_in_frames_cache,unit,distinct_values,smallest_difference,differences_on_the_grid_of_the_smallest_difference_pct,smallest_single_step,largest_single_step,steps_from_smallest_to_largest_value,resolution,largest_distance_of_a_value_from_the_grid,note
+motor temperature,lowstate/motors[]/temperature,T0..T28,degC,71,1,100,1,1,70,1,0,one value per motor in every frame; smallest step between distinct values 1
+BMS current,bms/current_raw,cur_raw,mA,1986,1,100,1,1,5448,1,0,current_raw / 1000 differs from current_a by at most 0 A
+BMS voltage,"bms/voltage_raw, element 0",vraw0,mV,1060,2,51.4636,2,3,2125,2.44142,0.512064,"element 0 / 1000 differs from voltage_v by at most 0 V; element 2 is 0 in every frame; the differences are not whole multiples of the smallest difference: the value is written with fewer digits than its grid needs, so that one step shows as 2 or 3 mV"
+main-board current,"mainboard/value_raw, element 2",mb_value2,A,126,0.0499997,100,0.0499997,0.0500002,222,0.05,0,
+main-board voltage,"mainboard/value_raw, element 0",mb_value0,V,116,0.0386772,100,0.0386772,0.038681,138,0.038678,2e-06,

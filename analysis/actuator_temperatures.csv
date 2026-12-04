@@ -1,0 +1,9 @@
+group,motors,highest_reported_temperature_degC,channel_with_the_highest_temperature,segment_with_the_highest_temperature,session_of_that_segment,robot_of_that_segment,temperature_of_that_channel_at_the_start_of_that_segment_degC,segments_in_which_the_highest_temperature_is_reached,sessions_of_these_segments,highest_segment_mean_temperature_degC,lowest_reported_temperature_degC,start_temperature_lowest_degC,start_temperature_highest_degC,start_temperature_mean_degC,segments,start_temperature_lowest_segments_with_rows_in_the_fit_degC,start_temperature_highest_segments_with_rows_in_the_fit_degC,segments_with_rows_in_the_fit
+N7520-14.3,5,44,right_hip_yaw,2026-11-06|Step in place - Run 1,2,B,41,5,2; 4,44,32,32,44,36.3457,112,32,44,111
+N7520-22.5,4,53,right_hip_roll,2026-11-06|Walk forward - Run 2,2,B,52,1,2,52.2298,32,32,52,39.3246,112,32,52,111
+N5020 arm,10,91,left_shoulder_yaw,2026-11-18|Arm\Reject - Run 1,8,B,48.9333,1,8,62.4955,37,37,53,45.2919,112,37,53,111
+W4010,4,64,left_wrist_yaw,2026-11-13|reject - Run 5 - exec157033154,7,B,47.6667,2,7; 8,52.4203,36,36,49,43.1945,112,36,49,111
+"ankle motors (N5020-16, four)",4,102,left_ankle_roll,2026-11-13|hands up - Run 1 - exec157032744,6,B,102,1,6,102,41,41,102,54.9024,112,41,102,111
+"waist motors (N5020-16, two)",2,76,waist_pitch,2026-08-04|xray,1,A,48,1,1,62.1976,37,37,57.9333,44.2583,112,37,57.9333,111
+all arm motors (N5020 arm and W4010),14,91,left_shoulder_yaw,2026-11-18|Arm\Reject - Run 1,8,B,48.9333,1,8,62.4955,36,36,53,44.6926,112,36,53,111
+all 29 motors,29,102,left_ankle_roll,2026-11-13|hands up - Run 1 - exec157032744,6,B,102,1,6,102,32,32,102,43.8914,112,32,102,111

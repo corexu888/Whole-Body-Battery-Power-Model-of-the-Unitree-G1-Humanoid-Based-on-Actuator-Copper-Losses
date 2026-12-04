@@ -1,0 +1,5 @@
+motion,name_in_article,segments,sessions,moving_windows,legs_moving_duration_sum_s,window_duration_sum_s,window_duration_mean_s,window_duration_min_s,window_duration_max_s,bms_readings_in_windows,windows_in_energy_table,their_duration_sum_s,their_duration_mean_s,their_bms_readings,windows_left_out_of_energy_table,their_durations_s
+walk forward,walking forward,6,2,6,63.473,51.057,8.5095,8.25645,8.78532,104,6,51.057,8.5095,104,0,
+step in place,stepping in place,6,2,6,125.297,112.89,18.8151,18.609,19.0213,226,6,112.89,18.8151,226,0,
+turn around,turning,9,2,9,39.0802,20.4672,2.27413,1.22731,3.41366,45,6,16.6542,2.77571,36,3,1.23; 1.24; 1.35
+all locomotion,all locomotion,21,2,21,227.85,184.415,8.78165,1.22731,19.0213,375,18,180.602,10.0334,366,3,1.23; 1.24; 1.35

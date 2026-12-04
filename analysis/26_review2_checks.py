@@ -57,8 +57,10 @@ thr = np.degrees(-0.2); rec = []
 for sid, gg in df[(df.robot == "B") & df.action.isin(GEST)].groupby("segid", sort=False):
     gg = gg.sort_values("t").reset_index(drop=True); idx = np.arange(len(gg))
     if len(gg) < 150 or (gg.fsm == 1).any(): continue
-    am = np.where(gg.armsp.values > 1.0)[0]; hold = gg.arm_holding.fillna(False).astype(bool).values
-    if len(am) < 10 or hold.sum() < 40: continue
+    am = np.where(gg.armsp.values > 1.0)[0]
+    if len(am) < 10: continue
+    hold = gg.arm_holding.fillna(False).astype(bool).values & (idx >= am[0])
+    if hold.sum() < 40: continue
     quiet = (gg.speed.values < 0.5) & (gg.armcu.values < 3.0)
     pre = quiet & (idx >= 8) & (idx < am[0] - 5); post = quiet & (idx >= am[-1] + 20)            # 2 s after the arms stop: BMS response has settled
     hd = hold & (gg.armsp.values < 0.6)
@@ -94,7 +96,11 @@ if os.path.exists(supf):
 
 # ================================================================== B. reference taken in the middle of a hold
 print("\n== B. temperature reference taken at mid-hold instead of segment start ==")
-hold_fr = df.arm_holding.fillna(False).astype(bool).values & (df.fsm != 1).values; rec = []
+after_mv = np.zeros(len(df), bool)
+for _sid, _ii in df.groupby("segid", sort=False).indices.items():
+    _mv = np.where(df.armsp.values[_ii] > 1.0)[0]
+    if len(_mv): after_mv[_ii[_mv[0]:]] = True
+hold_fr = df.arm_holding.fillna(False).astype(bool).values & (df.fsm != 1).values & after_mv; rec = []
 for sid, idx in df[hold_fr].groupby("segid", sort=False).indices.items():
     ii = np.where(hold_fr)[0][idx]; mid = ii[len(ii) // 2]; late = ii[len(ii) // 2:]
     Tm = T[mid - 7:mid + 8].mean(0)
@@ -176,8 +182,10 @@ kfac = 1.0 + ALPHA * (T - T0); rec = []
 for sid, gg in df[df.action.isin(GEST)].groupby("segid", sort=False):
     ix = gg.sort_values("t").index.values; gg = df.loc[ix]; idx = np.arange(len(gg))
     if len(gg) < 150 or (gg.fsm == 1).any(): continue
-    dqa = gg.armsp.values; mv = np.where(dqa > 1.0)[0]; hold = gg.arm_holding.fillna(False).astype(bool).values
-    if len(mv) == 0 or hold.sum() < 40: continue
+    dqa = gg.armsp.values; mv = np.where(dqa > 1.0)[0]
+    if len(mv) == 0: continue
+    hold = gg.arm_holding.fillna(False).astype(bool).values & (idx >= mv[0])
+    if hold.sum() < 40: continue
     h0 = np.where(hold)[0][0]; h1 = np.where(hold)[0][-1]
     pre = (idx >= 8) & (idx < mv[0] - 5); hd = hold & (dqa < 0.6) & (idx >= h0 + 20) & (idx <= h1 - 3)
     if pre.sum() < 15 or hd.sum() < 20: continue

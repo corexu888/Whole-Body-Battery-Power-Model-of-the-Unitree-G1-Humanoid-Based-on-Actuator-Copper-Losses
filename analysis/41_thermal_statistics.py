@@ -292,11 +292,15 @@ for c, (nm, js) in SETS_L.items():
 
 # ================================================================== C2 and D. holds: drift by start temperature (as 24_revision_analyses.py, part 5); reference in the middle of the hold (as 26_review2_checks.py, part B)
 p, _ = g.lobo_cv(meta, Xf, y, boots, **KW); p0, _ = g.lobo_cv(meta, Xf0, y, boots, **KW)           # session withheld: proposed model, and the same without the factor
-hm = meta.arm_holding.fillna(False).astype(bool).values
+arm_sp = np.abs(dq[:, g.ARM]).sum(1); after_mv = np.zeros(len(df), bool)
+for _sid, _ii in df.groupby("segid", sort=False).indices.items():
+    _mv = np.where(arm_sp[_ii] > 1.0)[0]
+    if len(_mv): after_mv[_ii[_mv[0]:]] = True
+hold_fr = df.arm_holding.fillna(False).astype(bool).values & (df.fsm != 1).values & after_mv; where_hold = np.where(hold_fr)[0]; rec = []
+hm = hold_fr[meta.index.values]
 def slopes(pred):
     """Slope of measured minus model against time over the BMS readings of each hold (at least 12 readings), in W per 10 s."""
     return pd.Series({s: np.polyfit(x.t - x.t.iloc[0], x.r, 1)[0] * 10 for s, x in pd.DataFrame({"t": meta.t.values[hm], "r": (y - pred)[hm]}).groupby(segid[hm]) if len(x) >= 12})
-hold_fr = df.arm_holding.fillna(False).astype(bool).values & (df.fsm != 1).values; where_hold = np.where(hold_fr)[0]; rec = []
 for sid, idx in df[hold_fr].groupby("segid", sort=False).indices.items():
     ii = where_hold[idx]; mid = ii[len(ii) // 2]; late = ii[len(ii) // 2:]; Tmid = T[mid - 7:mid + 8].mean(0)       # reference in the middle of the hold: 15 frames around its central frame
     rec.append(dict(segid=sid, action=df.action.values[ii[0]], set="reject" if df.action.values[ii[0]] == "reject" else "other gestures", hold_frames=len(ii),

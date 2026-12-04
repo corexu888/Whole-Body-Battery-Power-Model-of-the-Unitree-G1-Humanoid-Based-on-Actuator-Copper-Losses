@@ -1,0 +1,260 @@
+part,name,value,unit,definition
+1 accuracy by session,held_out_session_error_all_segments,1.654331,W,"proposed model, session withheld: mean absolute error of the segment mean over all 111 segments (each segment with equal weight)"
+1 accuracy by session,held_out_session_error_all_segments_largest,5.793946,W,"largest error of a segment mean, session withheld"
+1 accuracy by session,held_out_session_bias_all_segments,0.134789,W,"mean error over all segments, session withheld"
+1 accuracy by session,sessions,9.0,,number of sessions (folds)
+1 accuracy by session,session_error_mean_equal_weight,2.313448,W,"mean of the 9 session errors (mean absolute error of the segments of a session), each session with equal weight"
+1 accuracy by session,session_error_sd_between_sessions,1.548675,W,standard deviation of the 9 session errors (n - 1)
+1 accuracy by session,student_t_quantile_sessions,2.306004,,"t(0.975; 8), used for the interval of the mean of the session errors"
+1 accuracy by session,session_error_mean_interval_low,1.123031,W,"lower end of the 95% interval of the mean of the session errors, mean - t(0.975; 8) sd / sqrt(9)"
+1 accuracy by session,session_error_mean_interval_high,3.503865,W,upper end of that interval
+1 accuracy by session,session_error_median,2.30129,W,median of the 9 session errors
+1 accuracy by session,session_error_min,0.796645,W,smallest session error
+1 accuracy by session,session_error_max,5.277183,W,largest session error
+1 accuracy by session,session_bias_min,-4.009282,W,"lowest bias of a session (mean error of its segments, predicted minus measured)"
+1 accuracy by session,session_bias_max,5.277183,W,highest bias of a session
+1 accuracy by session,session_bias_sd,2.498627,W,standard deviation of the 9 session biases (n - 1)
+1 accuracy by session,session_bias_mean,0.322972,W,"mean of the 9 session biases, each session with equal weight"
+1 accuracy by session,sessions_with_all_errors_of_one_sign,3.0,,"sessions in which every segment error has the same sign, so that the absolute bias equals the mean absolute error"
+1 accuracy by session,segments_in_the_three_largest_sessions,60.0,,"segments in the three sessions with the most segments (sessions 3, 6, 8)"
+1 accuracy by session,error_of_the_three_largest_sessions_max,1.06046,W,largest of the three session errors of these sessions
+1 accuracy by session,error_all_segments_interval_sessions_resampled_low,1.136169,W,"alternative: lower end of the 95% interval of the error over all segments, whole sessions resampled with the segment errors kept (500 resamples, seed 7)"
+1 accuracy by session,error_all_segments_interval_sessions_resampled_high,2.513557,W,upper end of that interval
+1 accuracy by session,error_all_segments_interval_all_resamples_low,1.143041,W,alternative: the same lower end over all 24310 possible resamples of the 9 sessions with their probabilities (no seed)
+1 accuracy by session,error_all_segments_interval_all_resamples_high,2.529506,W,upper end of that interval
+1 accuracy by session,eq4_segments,111.0,,"segments with an interval of Eq. (4), all parts estimated without the test session (analysis/rev_nested_interval.csv)"
+1 accuracy by session,eq4_mean_sd,3.163459,W,mean standard deviation of Eq. (4) over these segments
+1 accuracy by session,eq4_segments_inside_1p96_sd,108.0,,segments whose measured mean power lies within +- 1.96 standard deviations of Eq. (4)
+1 accuracy by session,eq4_student_t_quantile,2.364624,,t(0.975; 7): the session part of Eq. (4) is estimated from the 8 sessions that remain in the fit
+1 accuracy by session,eq4_segments_inside_student_t,111.0,,segments within +- t(0.975; 7) standard deviations of Eq. (4)
+1 accuracy by session,eq4_sessions_with_a_segment_outside_1p96_sd,2.0,,sessions with at least one segment outside +- 1.96 standard deviations
+1 accuracy by session,eq4_sessions_with_a_segment_outside_student_t,0.0,,sessions with at least one segment outside the interval with the Student t quantile
+2 held-out day,recording_days,5.0,,"recording days, each withheld in turn with all its sessions"
+2 held-out day,days_with_more_than_one_session,3.0,,recording days that hold more than one session; for the other days the fold is the same as the held-out session
+2 held-out day,held_out_day_error_all_segments,1.845366,W,"proposed model, recording day withheld: mean absolute error of the segment mean over all 111 segments"
+2 held-out day,held_out_day_error_all_segments_largest,7.257702,W,"largest error of a segment mean, recording day withheld"
+2 held-out day,held_out_day_bias_all_segments,-0.335482,W,"mean error over all segments, recording day withheld"
+2 held-out day,held_out_day_error_mean_of_days,1.99203,W,"mean of the 5 day errors, each day with equal weight"
+2 held-out day,held_out_day_error_all_segments_shared,1.857475,W,"the same for the structure 'Shared coefficients, no temperature factor'"
+2 held-out day,held_out_day_error_all_segments_largest_shared,7.444499,W,"largest error, recording day withheld, structure 'Shared coefficients, no temperature factor'"
+2 held-out day,held_out_day_error_all_segments_reference,1.670776,W,"the same for the structure 'One coefficient per joint type, no temperature factor'"
+2 held-out day,held_out_day_error_all_segments_largest_reference,6.58085,W,"largest error, recording day withheld, structure 'One coefficient per joint type, no temperature factor'"
+3 simple baselines,single_coefficient_all_data,0.056222,W N^-2 m^-2,"copper-loss coefficient of the model with one coefficient for all joints, fitted on all data"
+3 simple baselines,single_coefficient_P0_all_data,112.947294,W,constant of that fit
+3 simple baselines,single_coefficient_eta_all_data,1.0,,braking coefficient of that fit
+3 simple baselines,measured_segment_mean_power_sd,18.110288,W,standard deviation of the measured mean power of the 111 segments (n - 1)
+3 simple baselines,measured_segment_mean_power_mean,154.149778,W,mean of the measured mean power of the segments
+4 no gestures in the fit,error_on_gestures_min_over_averaging_handlings_proposed,3.302177,W,"structure 'Proposed model, Eq. (2)', no gesture data in the fit: smallest mean absolute error on the gesture segments over the 4 handlings of the sensor response that average over several frames (Identified response, Eq. (1); Response re-identified without the gesture data, nine lags; Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept; Boxcar over lags 1-6)"
+4 no gestures in the fit,error_on_gestures_max_over_averaging_handlings_proposed,5.59252,W,largest mean absolute error over the same handlings
+4 no gestures in the fit,largest_error_on_gestures_min_over_averaging_handlings_proposed,9.60367,W,smallest of the largest errors of a gesture segment over the same handlings
+4 no gestures in the fit,largest_error_on_gestures_max_over_averaging_handlings_proposed,13.862107,W,largest of the largest errors of a gesture segment over the same handlings
+4 no gestures in the fit,error_on_gestures_min_over_all_handlings_proposed,3.302177,W,smallest mean absolute error on the gesture segments over all 7 handlings of Table 7 and Section 3.3
+4 no gestures in the fit,error_on_gestures_max_over_all_handlings_proposed,15.253477,W,largest mean absolute error over all 7 handlings
+4 no gestures in the fit,error_on_gestures_min_over_averaging_handlings_shared,3.423541,W,"structure 'Shared coefficients, no temperature factor', no gesture data in the fit: smallest mean absolute error on the gesture segments over the 4 handlings of the sensor response that average over several frames (Identified response, Eq. (1); Response re-identified without the gesture data, nine lags; Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept; Boxcar over lags 1-6)"
+4 no gestures in the fit,error_on_gestures_max_over_averaging_handlings_shared,5.692868,W,largest mean absolute error over the same handlings
+4 no gestures in the fit,largest_error_on_gestures_min_over_averaging_handlings_shared,9.72889,W,smallest of the largest errors of a gesture segment over the same handlings
+4 no gestures in the fit,largest_error_on_gestures_max_over_averaging_handlings_shared,14.42988,W,largest of the largest errors of a gesture segment over the same handlings
+4 no gestures in the fit,error_on_gestures_min_over_all_handlings_shared,3.423541,W,smallest mean absolute error on the gesture segments over all 7 handlings of Table 7 and Section 3.3
+4 no gestures in the fit,error_on_gestures_max_over_all_handlings_shared,15.488714,W,largest mean absolute error over all 7 handlings
+4 no gestures in the fit,error_on_gestures_min_over_averaging_handlings_reference,11.257316,W,"structure 'One coefficient per joint type, no temperature factor', no gesture data in the fit: smallest mean absolute error on the gesture segments over the 4 handlings of the sensor response that average over several frames (Identified response, Eq. (1); Response re-identified without the gesture data, nine lags; Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept; Boxcar over lags 1-6)"
+4 no gestures in the fit,error_on_gestures_max_over_averaging_handlings_reference,12.014245,W,largest mean absolute error over the same handlings
+4 no gestures in the fit,largest_error_on_gestures_min_over_averaging_handlings_reference,42.142204,W,smallest of the largest errors of a gesture segment over the same handlings
+4 no gestures in the fit,largest_error_on_gestures_max_over_averaging_handlings_reference,42.665398,W,largest of the largest errors of a gesture segment over the same handlings
+4 no gestures in the fit,error_on_gestures_min_over_all_handlings_reference,10.353526,W,smallest mean absolute error on the gesture segments over all 7 handlings of Table 7 and Section 3.3
+4 no gestures in the fit,error_on_gestures_max_over_all_handlings_reference,25.135845,W,largest mean absolute error over all 7 handlings
+4 no gestures in the fit,handlings_in_which_the_proposed_model_has_the_smaller_error,5.0,,"handlings of the sensor response, of 7, in which the error on gestures of the proposed model is below that of the reference structure"
+4 no gestures in the fit,handlings_in_which_shared_coefficients_have_the_smaller_error,5.0,,"handlings, of 7, in which shared coefficients without the temperature factor have the smaller error than the reference structure"
+4 no gestures in the fit,cu_N5020_arm_fit_without_gestures,0.300911,W N^-2 m^-2,"b, N5020 arm: proposed model fitted without the gesture segments, response of Eq. (1)"
+4 no gestures in the fit,cu_N5020_arm_fit_without_gestures_interval_segments_low,0.067393,W N^-2 m^-2,"lower end of its 95% interval, 300 resamples of the segments of that fit"
+4 no gestures in the fit,cu_N5020_arm_fit_without_gestures_interval_segments_high,0.576408,W N^-2 m^-2,upper end of that interval
+4 no gestures in the fit,cu_N5020_arm_fit_without_gestures_interval_sessions_low,0.0,W N^-2 m^-2,"lower end of its 95% interval, 500 resamples of the sessions of that fit"
+4 no gestures in the fit,cu_N5020_arm_fit_without_gestures_interval_sessions_high,0.589772,W N^-2 m^-2,upper end of that interval
+4 no gestures in the fit,cu_N5020_arm_fit_on_all_data,0.324229,W N^-2 m^-2,"b, N5020 arm: proposed model fitted on all data (Table 3)"
+4 no gestures in the fit,cu_W4010_fit_without_gestures,0.0,W N^-2 m^-2,"b, W4010: proposed model fitted without the gesture segments, response of Eq. (1)"
+4 no gestures in the fit,cu_W4010_fit_without_gestures_interval_segments_low,0.0,W N^-2 m^-2,"lower end of its 95% interval, 300 resamples of the segments of that fit"
+4 no gestures in the fit,cu_W4010_fit_without_gestures_interval_segments_high,3.276022,W N^-2 m^-2,upper end of that interval
+4 no gestures in the fit,cu_W4010_fit_without_gestures_interval_sessions_low,0.0,W N^-2 m^-2,"lower end of its 95% interval, 500 resamples of the sessions of that fit"
+4 no gestures in the fit,cu_W4010_fit_without_gestures_interval_sessions_high,1.476563,W N^-2 m^-2,upper end of that interval
+4 no gestures in the fit,cu_W4010_fit_on_all_data,0.772605,W N^-2 m^-2,"b, W4010: proposed model fitted on all data (Table 3)"
+4 no gestures in the fit,const_fit_without_gestures,107.464469,W,"P0 (W): proposed model fitted without the gesture segments, response of Eq. (1)"
+4 no gestures in the fit,const_fit_without_gestures_interval_segments_low,105.51414,W,"lower end of its 95% interval, 300 resamples of the segments of that fit"
+4 no gestures in the fit,const_fit_without_gestures_interval_segments_high,110.122694,W,upper end of that interval
+4 no gestures in the fit,const_fit_without_gestures_interval_sessions_low,100.105098,W,"lower end of its 95% interval, 500 resamples of the sessions of that fit"
+4 no gestures in the fit,const_fit_without_gestures_interval_sessions_high,110.737531,W,upper end of that interval
+4 no gestures in the fit,const_fit_on_all_data,105.804132,W,P0 (W): proposed model fitted on all data (Table 3)
+4 no gestures in the fit,mech_neg_fit_without_gestures,0.430288,,"eta, coefficient of the braking mechanical power: proposed model fitted without the gesture segments, response of Eq. (1)"
+4 no gestures in the fit,mech_neg_fit_without_gestures_interval_segments_low,0.0,,"lower end of its 95% interval, 300 resamples of the segments of that fit"
+4 no gestures in the fit,mech_neg_fit_without_gestures_interval_segments_high,0.658134,,upper end of that interval
+4 no gestures in the fit,mech_neg_fit_without_gestures_interval_sessions_low,0.039643,,"lower end of its 95% interval, 500 resamples of the sessions of that fit"
+4 no gestures in the fit,mech_neg_fit_without_gestures_interval_sessions_high,0.846013,,upper end of that interval
+4 no gestures in the fit,mech_neg_fit_on_all_data,0.648514,,"eta, coefficient of the braking mechanical power: proposed model fitted on all data (Table 3)"
+4 no gestures in the fit,rows_in_fit_without_gestures,1417.0,,rows of the fit without the gesture segments
+4 no gestures in the fit,segments_in_fit_without_gestures,35.0,,"segments of the fit without gestures (standing, locomotion, squat)"
+4 no gestures in the fit,sessions_in_fit_without_gestures,9.0,,sessions with a segment in the fit without gestures
+4 no gestures in the fit,gesture_segments,76.0,,gesture segments (test segments of this split)
+4 no gestures in the fit,sessions_of_the_gesture_segments,6.0,,sessions that hold gesture segments
+4 no gestures in the fit,sessions_with_segments_on_both_sides,6.0,,sessions that hold both gesture segments (test) and other segments (fit): the split is not disjoint by session
+4 no gestures in the fit,error_on_gestures_proposed_interval_test_segments_resampled_coefficients_fixed_low,3.848744,W,"response of Eq. (1), coefficients kept as fitted without gestures: lower end of the 95% interval of the mean absolute error on gestures (proposed), 300 resamples of the test segments"
+4 no gestures in the fit,error_on_gestures_proposed_interval_test_segments_resampled_coefficients_fixed_high,5.34304,W,upper end of that interval
+4 no gestures in the fit,error_on_gestures_reference_interval_test_segments_resampled_coefficients_fixed_low,9.585452,W,"response of Eq. (1), coefficients kept as fitted without gestures: lower end of the 95% interval of the mean absolute error on gestures (reference), 300 resamples of the test segments"
+4 no gestures in the fit,error_on_gestures_reference_interval_test_segments_resampled_coefficients_fixed_high,14.305313,W,upper end of that interval
+4 no gestures in the fit,error_on_gestures_reference_minus_proposed_interval_test_segments_resampled_coefficients_fixed_low,5.514332,W,"response of Eq. (1), coefficients kept as fitted without gestures: lower end of the 95% interval of the mean absolute error on gestures (reference minus proposed), 300 resamples of the test segments"
+4 no gestures in the fit,error_on_gestures_reference_minus_proposed_interval_test_segments_resampled_coefficients_fixed_high,9.147136,W,upper end of that interval
+4 no gestures in the fit,error_on_gestures_proposed_interval_test_sessions_resampled_coefficients_fixed_low,3.756757,W,"response of Eq. (1), coefficients kept as fitted without gestures: lower end of the 95% interval of the mean absolute error on gestures (proposed), 500 resamples of the test sessions"
+4 no gestures in the fit,error_on_gestures_proposed_interval_test_sessions_resampled_coefficients_fixed_high,5.847845,W,upper end of that interval
+4 no gestures in the fit,error_on_gestures_reference_interval_test_sessions_resampled_coefficients_fixed_low,10.351095,W,"response of Eq. (1), coefficients kept as fitted without gestures: lower end of the 95% interval of the mean absolute error on gestures (reference), 500 resamples of the test sessions"
+4 no gestures in the fit,error_on_gestures_reference_interval_test_sessions_resampled_coefficients_fixed_high,13.561832,W,upper end of that interval
+4 no gestures in the fit,error_on_gestures_reference_minus_proposed_interval_test_sessions_resampled_coefficients_fixed_low,6.190686,W,"response of Eq. (1), coefficients kept as fitted without gestures: lower end of the 95% interval of the mean absolute error on gestures (reference minus proposed), 500 resamples of the test sessions"
+4 no gestures in the fit,error_on_gestures_reference_minus_proposed_interval_test_sessions_resampled_coefficients_fixed_high,7.895042,W,upper end of that interval
+4 no gestures in the fit,error_on_gestures_reference_minus_proposed,7.071343,W,response of Eq. (1): mean absolute error on gestures of the reference structure minus that of the proposed model
+4 no gestures in the fit,gesture_segments_with_smaller_error_of_the_proposed_model,76.0,,"gesture segments, of 76, whose absolute error is smaller with the proposed model than with the reference structure"
+4 no gestures in the fit,error_on_gestures_reference_minus_proposed_fit_segments_resampled_both_refitted_percentile_2p5,-3.131974,W,"response of Eq. (1), the 35 segments of the fit without gestures resampled with replacement (500 resamples, seed 1) and both structures refitted on every resample: percentile 2.5 of the mean absolute error on the 76 gesture segments of the reference structure minus that of the proposed model"
+4 no gestures in the fit,error_on_gestures_reference_minus_proposed_fit_segments_resampled_both_refitted_percentile_50,5.963413,W,percentile 50 (median) of that difference
+4 no gestures in the fit,error_on_gestures_reference_minus_proposed_fit_segments_resampled_both_refitted_percentile_97p5,13.339338,W,percentile 97.5 of that difference
+4 no gestures in the fit,resamples_with_larger_error_of_the_reference_structure_percent_fit_segments_resampled_both_refitted,94.0,%,"fitted resamples of the segments of the fit, in per cent, in which the reference structure has the larger mean absolute error on gestures than the proposed model"
+4 no gestures in the fit,resamples_fitted_fit_segments_resampled_both_refitted,500.0,,resamples of the segments of the fit in which both structures were fitted; the three percentiles and the percentage refer to them
+4 no gestures in the fit,resamples_not_fitted_fit_segments_resampled_both_refitted,0.0,,resamples of the segments of the fit left out because the regressors of one of the two structures are linearly dependent on the rows of the resample
+4 no gestures in the fit,error_on_gestures_reference_minus_proposed_fit_sessions_resampled_both_refitted_percentile_2p5,-3.758561,W,"response of Eq. (1), the 9 sessions of the fit without gestures resampled with replacement (500 resamples, seed 7) and both structures refitted on every resample: percentile 2.5 of the mean absolute error on the 76 gesture segments of the reference structure minus that of the proposed model"
+4 no gestures in the fit,error_on_gestures_reference_minus_proposed_fit_sessions_resampled_both_refitted_percentile_50,4.757619,W,percentile 50 (median) of that difference
+4 no gestures in the fit,error_on_gestures_reference_minus_proposed_fit_sessions_resampled_both_refitted_percentile_97p5,15.273868,W,percentile 97.5 of that difference
+4 no gestures in the fit,resamples_with_larger_error_of_the_reference_structure_percent_fit_sessions_resampled_both_refitted,90.0,%,"fitted resamples of the sessions of the fit, in per cent, in which the reference structure has the larger mean absolute error on gestures than the proposed model"
+4 no gestures in the fit,resamples_fitted_fit_sessions_resampled_both_refitted,500.0,,resamples of the sessions of the fit in which both structures were fitted; the three percentiles and the percentage refer to them
+4 no gestures in the fit,resamples_not_fitted_fit_sessions_resampled_both_refitted,0.0,,resamples of the sessions of the fit left out because the regressors of one of the two structures are linearly dependent on the rows of the resample
+5 mechanical terms,sessions_with_locomotion,2.0,,"sessions that hold locomotion segments: sessions 2, 9"
+5 mechanical terms,segments_other_than_locomotion_in_these_sessions,0.0,,segments of these sessions that are not locomotion
+5 mechanical terms,locomotion_segments,21.0,,"locomotion segments (walking forward, stepping in place, turning)"
+5 mechanical terms,locomotion_rows,909.0,,rows of the fit in locomotion segments
+5 mechanical terms,eta_all_data,0.648514,,"braking coefficient eta, fit on all data (Table 3)"
+5 mechanical terms,eta_all_data_interval_segments_low,0.430411,,"lower end of its 95% interval, 300 resamples of the segments of that fit"
+5 mechanical terms,eta_all_data_interval_segments_high,0.786948,,upper end of that interval
+5 mechanical terms,eta_all_data_interval_sessions_low,0.403269,,"lower end of its 95% interval, 500 resamples of the sessions of that fit"
+5 mechanical terms,eta_all_data_interval_sessions_high,0.893441,,upper end of that interval
+5 mechanical terms,eta_all_data_on_a_bound,0.0,,"1 if this value lies on the bound zero or one, 0 otherwise"
+5 mechanical terms,eta_without_locomotion,0.856907,,"braking coefficient eta, fit without the locomotion segments"
+5 mechanical terms,eta_without_locomotion_interval_segments_low,0.779995,,"lower end of its 95% interval, 300 resamples of the segments of that fit"
+5 mechanical terms,eta_without_locomotion_interval_segments_high,0.97859,,upper end of that interval
+5 mechanical terms,eta_without_locomotion_interval_sessions_low,0.770914,,"lower end of its 95% interval, 500 resamples of the sessions of that fit"
+5 mechanical terms,eta_without_locomotion_interval_sessions_high,0.962629,,upper end of that interval
+5 mechanical terms,eta_without_locomotion_on_a_bound,0.0,,"1 if this value lies on the bound zero or one, 0 otherwise"
+5 mechanical terms,largest_change_of_a_copper_coefficient_without_locomotion,23.440978,%,"fit without the locomotion segments: largest change of one of the eight copper-loss coefficients against the fit on all data (b, waist roll)"
+5 mechanical terms,copper_coefficients_inside_the_segment_interval_without_locomotion,7.0,,"fit without the locomotion segments: copper-loss coefficients, of eight, inside the interval of the fit on all data with segments resampled"
+5 mechanical terms,copper_coefficients_inside_the_session_interval_without_locomotion,8.0,,"fit without the locomotion segments: copper-loss coefficients, of eight, inside the interval of the fit on all data with sessions resampled"
+5 mechanical terms,eta_without_session_2,0.734452,,"braking coefficient eta, fit without session 2"
+5 mechanical terms,eta_without_session_2_interval_segments_low,0.557398,,"lower end of its 95% interval, 300 resamples of the segments of that fit"
+5 mechanical terms,eta_without_session_2_interval_segments_high,0.884764,,upper end of that interval
+5 mechanical terms,eta_without_session_2_interval_sessions_low,0.495975,,"lower end of its 95% interval, 500 resamples of the sessions of that fit"
+5 mechanical terms,eta_without_session_2_interval_sessions_high,0.932959,,upper end of that interval
+5 mechanical terms,eta_without_session_2_on_a_bound,0.0,,"1 if this value lies on the bound zero or one, 0 otherwise"
+5 mechanical terms,largest_change_of_a_copper_coefficient_without_session_2,17.751968,%,"fit without session 2: largest change of one of the eight copper-loss coefficients against the fit on all data (b, ankle roll)"
+5 mechanical terms,copper_coefficients_inside_the_segment_interval_without_session_2,7.0,,"fit without session 2: copper-loss coefficients, of eight, inside the interval of the fit on all data with segments resampled"
+5 mechanical terms,copper_coefficients_inside_the_session_interval_without_session_2,8.0,,"fit without session 2: copper-loss coefficients, of eight, inside the interval of the fit on all data with sessions resampled"
+5 mechanical terms,eta_without_session_9,0.722385,,"braking coefficient eta, fit without session 9"
+5 mechanical terms,eta_without_session_9_interval_segments_low,0.560767,,"lower end of its 95% interval, 300 resamples of the segments of that fit"
+5 mechanical terms,eta_without_session_9_interval_segments_high,0.868922,,upper end of that interval
+5 mechanical terms,eta_without_session_9_interval_sessions_low,0.475677,,"lower end of its 95% interval, 500 resamples of the sessions of that fit"
+5 mechanical terms,eta_without_session_9_interval_sessions_high,0.916119,,upper end of that interval
+5 mechanical terms,eta_without_session_9_on_a_bound,0.0,,"1 if this value lies on the bound zero or one, 0 otherwise"
+5 mechanical terms,largest_change_of_a_copper_coefficient_without_session_9,-11.701128,%,"fit without session 9: largest change of one of the eight copper-loss coefficients against the fit on all data (b, ankle roll)"
+5 mechanical terms,copper_coefficients_inside_the_segment_interval_without_session_9,8.0,,"fit without session 9: copper-loss coefficients, of eight, inside the interval of the fit on all data with segments resampled"
+5 mechanical terms,copper_coefficients_inside_the_session_interval_without_session_9,8.0,,"fit without session 9: copper-loss coefficients, of eight, inside the interval of the fit on all data with sessions resampled"
+5 mechanical terms,eta_min_over_session_folds,0.596644,,smallest braking coefficient over the 9 fits that withhold one session (session 3 withheld)
+5 mechanical terms,eta_max_over_session_folds,0.734452,,largest braking coefficient over these fits (session 2 withheld)
+5 mechanical terms,session_folds_with_eta_on_a_bound,0.0,,fits that withhold one session in which the braking coefficient lies on the bound zero or one
+5 mechanical terms,rows_all_rows,5840.0,,number of rows: all rows of the fit
+5 mechanical terms,correlation_driving_braking_all_rows,0.82672,,"Pearson correlation between the regressor of the driving mechanical power and the magnitude of the regressor of the braking mechanical power, after the sensor response, all rows of the fit (opposite sign between the regressors as defined, because the braking regressor is negative)"
+5 mechanical terms,mean_driving_power_all_rows,3.523231,W,"mean of the driving mechanical power, sum over the joints of max(tau dq, 0), all rows of the fit"
+5 mechanical terms,mean_braking_power_all_rows,2.196749,W,"mean magnitude of the braking mechanical power, sum over the joints of -min(tau dq, 0), all rows of the fit"
+5 mechanical terms,correlation_driving_braking_frames_all_rows,0.724829,,"alternative: the same correlation frame by frame, before the sensor response, frames outside the damping state (all frames, 29642 frames)"
+5 mechanical terms,rows_locomotion,909.0,,number of rows: rows of the locomotion segments
+5 mechanical terms,correlation_driving_braking_locomotion,0.937678,,"Pearson correlation between the regressor of the driving mechanical power and the magnitude of the regressor of the braking mechanical power, after the sensor response, rows of the locomotion segments (opposite sign between the regressors as defined, because the braking regressor is negative)"
+5 mechanical terms,mean_driving_power_locomotion,16.016549,W,"mean of the driving mechanical power, sum over the joints of max(tau dq, 0), rows of the locomotion segments"
+5 mechanical terms,mean_braking_power_locomotion,9.711711,W,"mean magnitude of the braking mechanical power, sum over the joints of -min(tau dq, 0), rows of the locomotion segments"
+5 mechanical terms,correlation_driving_braking_frames_locomotion,0.760108,,"alternative: the same correlation frame by frame, before the sensor response, frames outside the damping state (frames of the locomotion segments, 4674 frames)"
+5 mechanical terms,rows_other,4931.0,,number of rows: rows of the other segments
+5 mechanical terms,correlation_driving_braking_other,0.293596,,"Pearson correlation between the regressor of the driving mechanical power and the magnitude of the regressor of the braking mechanical power, after the sensor response, rows of the other segments (opposite sign between the regressors as defined, because the braking regressor is negative)"
+5 mechanical terms,mean_driving_power_other,1.220163,W,"mean of the driving mechanical power, sum over the joints of max(tau dq, 0), rows of the other segments"
+5 mechanical terms,mean_braking_power_other,0.811411,W,"mean magnitude of the braking mechanical power, sum over the joints of -min(tau dq, 0), rows of the other segments"
+5 mechanical terms,correlation_driving_braking_frames_other,0.271,,"alternative: the same correlation frame by frame, before the sensor response, frames outside the damping state (frames of the other segments, 24968 frames)"
+6 one constant per session,fitted_parameters_one_constant,10.0,,fitted parameters of the proposed model with one constant
+6 one constant per session,fitted_parameters_one_constant_per_session,18.0,,fitted parameters with one constant per session
+6 one constant per session,rmse_rows_one_constant,6.387512,W,"root-mean-square residual over the rows of the fit, one constant, all data"
+6 one constant per session,rmse_rows_one_constant_per_session,6.276752,W,the same with one constant per session
+6 one constant per session,session_constant_min,101.208853,W,smallest of the nine session constants (session 4)
+6 one constant per session,session_constant_max,110.153616,W,largest of the nine session constants (session 5)
+6 one constant per session,session_constant_mean,106.202567,W,"mean of the nine session constants, each session with equal weight"
+6 one constant per session,session_constant_sd,2.367514,W,standard deviation of the nine session constants (n - 1)
+6 one constant per session,constant_all_data_one_constant,105.804132,W,P0 of the fit with one constant (Table 3)
+6 one constant per session,cu_N7520_14_one_constant_per_session,0.031288,W N^-2 m^-2,"b, N7520-14.3 with one constant per session"
+6 one constant per session,cu_N7520_14_one_constant,0.021997,W N^-2 m^-2,"b, N7520-14.3 with one constant (Table 3)"
+6 one constant per session,cu_N7520_14_change,42.240929,%,"change of b, N7520-14.3 with one constant per session against one constant"
+6 one constant per session,cu_N7520_22_one_constant_per_session,0.025436,W N^-2 m^-2,"b, N7520-22.5 with one constant per session"
+6 one constant per session,cu_N7520_22_one_constant,0.026708,W N^-2 m^-2,"b, N7520-22.5 with one constant (Table 3)"
+6 one constant per session,cu_N7520_22_change,-4.760858,%,"change of b, N7520-22.5 with one constant per session against one constant"
+6 one constant per session,cu_ankle_pitch_one_constant_per_session,0.076709,W N^-2 m^-2,"b, ankle pitch with one constant per session"
+6 one constant per session,cu_ankle_pitch_one_constant,0.078599,W N^-2 m^-2,"b, ankle pitch with one constant (Table 3)"
+6 one constant per session,cu_ankle_pitch_change,-2.404708,%,"change of b, ankle pitch with one constant per session against one constant"
+6 one constant per session,cu_ankle_roll_one_constant_per_session,0.243281,W N^-2 m^-2,"b, ankle roll with one constant per session"
+6 one constant per session,cu_ankle_roll_one_constant,0.271231,W N^-2 m^-2,"b, ankle roll with one constant (Table 3)"
+6 one constant per session,cu_ankle_roll_change,-10.30481,%,"change of b, ankle roll with one constant per session against one constant"
+6 one constant per session,cu_waist_roll_one_constant_per_session,0.232974,W N^-2 m^-2,"b, waist roll with one constant per session"
+6 one constant per session,cu_waist_roll_one_constant,0.232107,W N^-2 m^-2,"b, waist roll with one constant (Table 3)"
+6 one constant per session,cu_waist_roll_change,0.373764,%,"change of b, waist roll with one constant per session against one constant"
+6 one constant per session,cu_waist_pitch_one_constant_per_session,0.077866,W N^-2 m^-2,"b, waist pitch with one constant per session"
+6 one constant per session,cu_waist_pitch_one_constant,0.085583,W N^-2 m^-2,"b, waist pitch with one constant (Table 3)"
+6 one constant per session,cu_waist_pitch_change,-9.01707,%,"change of b, waist pitch with one constant per session against one constant"
+6 one constant per session,cu_N5020_arm_one_constant_per_session,0.324776,W N^-2 m^-2,"b, N5020 arm with one constant per session"
+6 one constant per session,cu_N5020_arm_one_constant,0.324229,W N^-2 m^-2,"b, N5020 arm with one constant (Table 3)"
+6 one constant per session,cu_N5020_arm_change,0.168699,%,"change of b, N5020 arm with one constant per session against one constant"
+6 one constant per session,cu_W4010_one_constant_per_session,0.746049,W N^-2 m^-2,"b, W4010 with one constant per session"
+6 one constant per session,cu_W4010_one_constant,0.772605,W N^-2 m^-2,"b, W4010 with one constant (Table 3)"
+6 one constant per session,cu_W4010_change,-3.437176,%,"change of b, W4010 with one constant per session against one constant"
+6 one constant per session,mech_neg_one_constant_per_session,0.648087,,"eta, coefficient of the braking mechanical power with one constant per session"
+6 one constant per session,mech_neg_one_constant,0.648514,,"eta, coefficient of the braking mechanical power with one constant (Table 3)"
+6 one constant per session,mech_neg_change,-0.065895,%,"change of eta, coefficient of the braking mechanical power with one constant per session against one constant"
+6 one constant per session,largest_change_of_a_copper_coefficient,42.240929,%,"largest change of one of the eight copper-loss coefficients (b, N7520-14.3)"
+6 one constant per session,copper_coefficients_changed_by_less_than_10_percent,6.0,,"copper-loss coefficients, of eight, that change by less than 10%"
+6 one constant per session,copper_coefficients_inside_the_segment_interval_of_table_3,8.0,,"copper-loss coefficients, of eight, whose value with one constant per session lies inside the interval of Table 3 with segments resampled"
+6 one constant per session,copper_coefficients_inside_the_session_interval_of_table_3,8.0,,the same for the interval of Table 3 with sessions resampled
+6 one constant per session,copper_coefficients_identified_segments_resampled,8.0,,"copper-loss coefficients, of eight, identified with one constant per session by the rule of Section 2.8 (lower end of the interval above 2% of the value), segments resampled"
+6 one constant per session,copper_coefficients_identified_sessions_resampled,8.0,,the same with sessions resampled
+7 locomotion energy,windows,18.0,,"moving windows behind the error over all windows of Table 5 (analysis/table5_energy_segments.csv, in_energy_table = 1)"
+7 locomotion energy,sessions,2.0,,"sessions of these windows: sessions 2, 9"
+7 locomotion energy,commanded_motions,3.0,,"commanded motions of these windows: walk forward, step in place, turn around"
+7 locomotion energy,windows_per_motion_min,6.0,,smallest number of windows of one motion
+7 locomotion energy,windows_per_motion_max,6.0,,largest number of windows of one motion
+7 locomotion energy,windows_per_motion_and_session_min,3.0,,smallest number of windows of one motion in one session
+7 locomotion energy,windows_left_out,3.0,,"locomotion segments whose window is left out: 3 x turn around, session 2 (fewer than four BMS samples in the window)"
+7 locomotion energy,bms_readings_per_window_min,4.0,,smallest number of BMS readings in a window
+7 locomotion energy,mean_absolute_error_percent_table_s1_limits,2.437,%,"stored mean absolute error of the window energy over all windows, mean of the percentages of the windows; window limits rounded to 0.1 s (rows 'Table S1' of analysis/table5_energy_summary.csv)"
+7 locomotion energy,mean_absolute_error_percent_of_energy_above_constant_term_table_s1_limits,5.07,%,"stored mean absolute error relative to the measured energy above the constant term, E - P0 x duration, mean of the percentages of the windows; window limits rounded to 0.1 s (rows 'Table S1' of analysis/table5_energy_summary.csv)"
+7 locomotion energy,mean_absolute_error_J_table_s1_limits,41.959,J,stored mean absolute error of the window energy; window limits rounded to 0.1 s (rows 'Table S1' of analysis/table5_energy_summary.csv)
+7 locomotion energy,bias_J_table_s1_limits,-12.103,J,stored mean error of the window energy; window limits rounded to 0.1 s (rows 'Table S1' of analysis/table5_energy_summary.csv)
+7 locomotion energy,bias_percent_table_s1_limits,0.224,%,"stored mean of the errors in per cent of the window energy (a mean of percentages, so its sign can differ from that of the bias in J); window limits rounded to 0.1 s (rows 'Table S1' of analysis/table5_energy_summary.csv)"
+7 locomotion energy,largest_error_percent_table_s1_limits,5.79,%,stored largest error of a window in per cent; window limits rounded to 0.1 s (rows 'Table S1' of analysis/table5_energy_summary.csv)
+7 locomotion energy,mean_absolute_error_percent_telemetry_limits,2.437,%,"stored mean absolute error of the window energy over all windows, mean of the percentages of the windows; window limits not rounded (rows 'telemetry' of analysis/table5_energy_summary.csv)"
+7 locomotion energy,mean_absolute_error_percent_of_energy_above_constant_term_telemetry_limits,5.052,%,"stored mean absolute error relative to the measured energy above the constant term, E - P0 x duration, mean of the percentages of the windows; window limits not rounded (rows 'telemetry' of analysis/table5_energy_summary.csv)"
+7 locomotion energy,mean_absolute_error_J_telemetry_limits,41.96,J,stored mean absolute error of the window energy; window limits not rounded (rows 'telemetry' of analysis/table5_energy_summary.csv)
+7 locomotion energy,bias_J_telemetry_limits,-12.103,J,stored mean error of the window energy; window limits not rounded (rows 'telemetry' of analysis/table5_energy_summary.csv)
+7 locomotion energy,bias_percent_telemetry_limits,0.223,%,"stored mean of the errors in per cent of the window energy (a mean of percentages, so its sign can differ from that of the bias in J); window limits not rounded (rows 'telemetry' of analysis/table5_energy_summary.csv)"
+7 locomotion energy,largest_error_percent_telemetry_limits,5.791,%,stored largest error of a window in per cent; window limits not rounded (rows 'telemetry' of analysis/table5_energy_summary.csv)
+7 locomotion energy,measured_mean_power_sd_limits_rounded_walk_forward,2.184132,W,"standard deviation (n - 1) of the measured mean power between the 6 windows of 'walk forward' (mean 212.4 W; window limits rounded to 0.1 s, as in Table 5)"
+7 locomotion energy,measured_mean_power_mean_limits_rounded_walk_forward,212.385167,W,"mean of the measured mean power of the 6 windows of 'walk forward', window limits rounded to 0.1 s, as in Table 5 (column window_mean_power_measured_limits_rounded_W of analysis/table5_energy_segments.csv)"
+7 locomotion energy,measured_mean_power_sd_limits_not_rounded_walk_forward,2.293839,W,standard deviation (n - 1) of the measured mean power between the 6 windows of 'walk forward' with the window limits not rounded (column window_mean_power_measured_W of analysis/table5_energy_segments.csv; mean 213.0 W)
+7 locomotion energy,measured_mean_power_mean_limits_not_rounded_walk_forward,212.986167,W,mean of the measured mean power of the 6 windows of 'walk forward' with the window limits not rounded
+7 locomotion energy,measured_mean_power_sd_limits_rounded_step_in_place,2.581122,W,"standard deviation (n - 1) of the measured mean power between the 6 windows of 'step in place' (mean 195.5 W; window limits rounded to 0.1 s, as in Table 5)"
+7 locomotion energy,measured_mean_power_mean_limits_rounded_step_in_place,195.51,W,"mean of the measured mean power of the 6 windows of 'step in place', window limits rounded to 0.1 s, as in Table 5 (column window_mean_power_measured_limits_rounded_W of analysis/table5_energy_segments.csv)"
+7 locomotion energy,measured_mean_power_sd_limits_not_rounded_step_in_place,2.570643,W,standard deviation (n - 1) of the measured mean power between the 6 windows of 'step in place' with the window limits not rounded (column window_mean_power_measured_W of analysis/table5_energy_segments.csv; mean 195.4 W)
+7 locomotion energy,measured_mean_power_mean_limits_not_rounded_step_in_place,195.353667,W,mean of the measured mean power of the 6 windows of 'step in place' with the window limits not rounded
+7 locomotion energy,measured_mean_power_sd_limits_rounded_turn_around,3.799317,W,"standard deviation (n - 1) of the measured mean power between the 6 windows of 'turn around' (mean 203.2 W; window limits rounded to 0.1 s, as in Table 5)"
+7 locomotion energy,measured_mean_power_mean_limits_rounded_turn_around,203.2255,W,"mean of the measured mean power of the 6 windows of 'turn around', window limits rounded to 0.1 s, as in Table 5 (column window_mean_power_measured_limits_rounded_W of analysis/table5_energy_segments.csv)"
+7 locomotion energy,measured_mean_power_sd_limits_not_rounded_turn_around,4.880583,W,standard deviation (n - 1) of the measured mean power between the 6 windows of 'turn around' with the window limits not rounded (column window_mean_power_measured_W of analysis/table5_energy_segments.csv; mean 204.5 W)
+7 locomotion energy,measured_mean_power_mean_limits_not_rounded_turn_around,204.531,W,mean of the measured mean power of the 6 windows of 'turn around' with the window limits not rounded
+7 locomotion energy,baseline_mean_absolute_error_percent,1.431839,%,baseline: mean power of a window predicted by the mean of the measured mean powers of the windows of the same motion in the other session; mean absolute error in per cent of the window energy over the 18 windows (window limits not rounded)
+7 locomotion energy,baseline_mean_absolute_error_percent_of_energy_above_constant_term,3.000356,%,the same error relative to the stored energy above the constant term
+7 locomotion energy,baseline_bias_percent,0.025711,%,mean of the errors of this baseline in per cent of the window energy
+7 locomotion energy,baseline_largest_error_percent,3.373357,%,largest error of a window with this baseline
+7 locomotion energy,baseline_mean_absolute_error_percent_rounded_limits,1.346132,%,"alternative: mean absolute error of this baseline with the mean power of the windows taken with the window limits rounded to 0.1 s, as in Table 5"
+7 locomotion energy,baseline_mean_absolute_error_percent_walk_forward,0.90371,%,mean absolute error of this baseline over the 6 windows of 'walk forward' (model: 2.617%)
+7 locomotion energy,baseline_mean_absolute_error_percent_step_in_place,1.425723,%,mean absolute error of this baseline over the 6 windows of 'step in place' (model: 1.680%)
+7 locomotion energy,baseline_mean_absolute_error_percent_turn_around,1.966083,%,mean absolute error of this baseline over the 6 windows of 'turn around' (model: 3.014%)
+7 locomotion energy,windows_with_smaller_error_of_the_model_than_of_the_baseline,5.0,,"windows, of 18, in which the model has the smaller absolute error than this baseline"

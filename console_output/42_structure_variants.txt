@@ -1,5 +1,3 @@
-$ python analysis/42_structure_variants.py .
-
 == check: proposed model on all data (Table S4, first row; W) ==
    held-out session 1.65 / 5.8, held-out action class 2.13 / 6.5, no gestures 4.6 / 11.5, no locomotion 2.5 / 5.5; b N7520-14.3 0.0220, N7520-22.5 0.0267, waist pitch 0.0856; eta 0.65
 
@@ -22,16 +20,16 @@ $ python analysis/42_structure_variants.py .
 
 == B. friction and interaction terms in the net-power framing (74 gesture segments, 4363 rows, 6 sessions; hold phase, session withheld; W) ==
    net power, whole-body copper terms (one coefficient per joint type), no added terms
-      hold: bias -0.31, mean absolute error 1.609, largest 5.96
+      hold: bias -0.33, mean absolute error 1.630, largest 5.96
    net power, whole-body copper terms (one coefficient per joint type), with Coulomb and viscous terms per arm joint
-      hold: bias -0.30, mean absolute error 1.612, largest 5.99; added terms: 14, of which non-zero on all gesture data: 1 (viscous_wrist_yaw = 0.3747); their contribution: mean 0.014 W, largest 1.04 W; folds with a non-zero added term: 5 of 6
+      hold: bias -0.32, mean absolute error 1.633, largest 5.99; added terms: 14, of which non-zero on all gesture data: 1 (viscous_wrist_yaw = 0.3747); their contribution: mean 0.014 W, largest 1.04 W; folds with a non-zero added term: 5 of 6
    net power, whole-body copper terms (one coefficient per joint type), with Coulomb, viscous and pairwise velocity-product terms
-      hold: bias -0.30, mean absolute error 1.612, largest 5.99; added terms: 35, of which non-zero on all gesture data: 1 (viscous_wrist_yaw = 0.3747); their contribution: mean 0.014 W, largest 1.04 W; folds with a non-zero added term: 5 of 6
+      hold: bias -0.32, mean absolute error 1.633, largest 5.99; added terms: 35, of which non-zero on all gesture data: 1 (viscous_wrist_yaw = 0.3747); their contribution: mean 0.014 W, largest 1.04 W; folds with a non-zero added term: 5 of 6
    net power, whole-body copper terms (coefficients shared by actuator, with temperature factor), no added terms
-      hold: bias -0.07, mean absolute error 1.675, largest 5.10
+      hold: bias -0.08, mean absolute error 1.691, largest 5.10
    net power, whole-body copper terms (coefficients shared by actuator, with temperature factor), with Coulomb and viscous terms per arm joint
-      hold: bias -0.06, mean absolute error 1.675, largest 5.10; added terms: 14, of which non-zero on all gesture data: 1 (viscous_wrist_yaw = 0.1155); their contribution: mean 0.004 W, largest 0.32 W; folds with a non-zero added term: 4 of 6
+      hold: bias -0.08, mean absolute error 1.691, largest 5.10; added terms: 14, of which non-zero on all gesture data: 1 (viscous_wrist_yaw = 0.1155); their contribution: mean 0.004 W, largest 0.32 W; folds with a non-zero added term: 4 of 6
    net power, whole-body copper terms (coefficients shared by actuator, with temperature factor), with Coulomb, viscous and pairwise velocity-product terms
-      hold: bias -0.06, mean absolute error 1.675, largest 5.10; added terms: 35, of which non-zero on all gesture data: 1 (viscous_wrist_yaw = 0.1155); their contribution: mean 0.004 W, largest 0.32 W; folds with a non-zero added term: 4 of 6
+      hold: bias -0.08, mean absolute error 1.691, largest 5.10; added terms: 35, of which non-zero on all gesture data: 1 (viscous_wrist_yaw = 0.1155); their contribution: mean 0.004 W, largest 0.32 W; folds with a non-zero added term: 4 of 6
 
 wrote structure_variants.csv (10 variants, 76 columns) and structure_variants_coefficients.csv (230 rows)

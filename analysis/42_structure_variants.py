@@ -209,9 +209,11 @@ parts = []
 for sid, gg in df[df.action.isin(GEST)].groupby("segid", sort=False):
     gg = gg.sort_values("t").reset_index(drop=True)
     if len(gg) < 150 or (gg.fsm == 1).any(): continue
-    dqa = gg[[f"dq{j}" for j in g.ARM]].abs().sum(axis=1).values; mv = np.where(dqa > 1.0)[0]; hold = gg.arm_holding.fillna(False).astype(bool).values
-    if len(mv) == 0 or hold.sum() < 40: continue
-    h0 = np.where(hold)[0][0]; h1 = np.where(hold)[0][-1]; idx = np.arange(len(gg))
+    dqa = gg[[f"dq{j}" for j in g.ARM]].abs().sum(axis=1).values; mv = np.where(dqa > 1.0)[0]; idx = np.arange(len(gg))
+    if len(mv) == 0: continue
+    hold = gg.arm_holding.fillna(False).astype(bool).values & (idx >= mv[0])
+    if hold.sum() < 40: continue
+    h0 = np.where(hold)[0][0]; h1 = np.where(hold)[0][-1]
     gg["is_pre"] = (idx >= 8) & (idx < mv[0] - 5); gg["is_hold"] = hold & (dqa < 0.6) & (idx >= h0 + 20) & (idx <= h1 - 3)
     if gg.is_pre.sum() < 15 or gg.is_hold.sum() < 20: continue
     parts.append(gg)

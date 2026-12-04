@@ -1,0 +1,22 @@
+sensor_handling,averages_over_several_frames,structure,fitted_parameters,rows_all_data,rows_in_fit_without_gestures,segments_in_fit_without_gestures,test_segments,mean_absolute_error_W,largest_error_W,bias_W,b_N5020_arm_fit_without_gestures,b_N5020_arm_fit_on_all_data,b_W4010_fit_without_gestures,b_W4010_fit_on_all_data,arm_joint_type_coefficients,arm_joint_type_coefficients_estimated_as_zero_without_gestures,arm_joint_type_coefficients_estimated_as_zero_all_data
+"Identified response, Eq. (1)",1,"Proposed model, Eq. (2)",10,5840,1417,35,76,4.601366,11.489572,-4.524636,0.300911,0.324229,0.0,0.772605,,,
+"Identified response, Eq. (1)",1,"Shared coefficients, no temperature factor",10,5840,1417,35,76,4.728271,12.161101,-4.644575,0.308923,0.325908,0.0,0.872839,,,
+"Identified response, Eq. (1)",1,"One coefficient per joint type, no temperature factor",18,5840,1417,35,76,11.672709,42.445584,-11.641863,,,,,7,6,2
+"Response re-identified without the gesture data, nine lags",1,"Proposed model, Eq. (2)",10,5840,1417,35,76,4.73955,11.450877,-4.700006,0.304368,0.335656,0.0,0.68049,,,
+"Response re-identified without the gesture data, nine lags",1,"Shared coefficients, no temperature factor",10,5840,1417,35,76,4.855609,12.104658,-4.809535,0.31283,0.338103,0.0,0.776639,,,
+"Response re-identified without the gesture data, nine lags",1,"One coefficient per joint type, no temperature factor",18,5840,1417,35,76,11.257316,42.142204,-11.22789,,,,,7,6,2
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept",1,"Proposed model, Eq. (2)",10,5840,1417,35,76,5.59252,13.862107,-5.56405,0.280805,0.326127,0.0,0.759891,,,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept",1,"Shared coefficients, no temperature factor",10,5840,1417,35,76,5.692868,14.42988,-5.657753,0.289061,0.327719,0.0,0.860862,,,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept",1,"One coefficient per joint type, no temperature factor",18,5840,1417,35,76,11.851053,42.665398,-11.820206,,,,,7,6,2
+Boxcar over lags 1-6,1,"Proposed model, Eq. (2)",10,5888,1435,35,76,3.302177,9.60367,-3.115928,0.359137,0.311919,0.0,0.883032,,,
+Boxcar over lags 1-6,1,"Shared coefficients, no temperature factor",10,5888,1435,35,76,3.423541,9.72889,-3.227016,0.368008,0.312218,0.0,0.991753,,,
+Boxcar over lags 1-6,1,"One coefficient per joint type, no temperature factor",18,5888,1435,35,76,12.014245,42.218697,-11.99964,,,,,7,6,2
+Pure delay of 4 frames,0,"Proposed model, Eq. (2)",10,5933,1451,35,76,10.74275,38.440087,-8.198351,0.025363,0.305223,0.0,0.75604,,,
+Pure delay of 4 frames,0,"Shared coefficients, no temperature factor",10,5933,1451,35,76,10.873537,38.60582,-8.374135,0.026446,0.302307,0.0,0.881368,,,
+Pure delay of 4 frames,0,"One coefficient per joint type, no temperature factor",18,5933,1451,35,76,10.559119,32.75647,1.089608,,,,,7,7,2
+No alignment,0,"Proposed model, Eq. (2)",10,6009,1471,35,76,15.253477,39.026169,-12.886672,0.097944,0.189089,0.0,1.760117,,,
+No alignment,0,"Shared coefficients, no temperature factor",10,6009,1471,35,76,15.166335,38.949868,-12.782177,0.103149,0.179505,0.0,1.921558,,,
+No alignment,0,"One coefficient per joint type, no temperature factor",18,6009,1471,35,76,25.135845,133.778693,13.163946,,,,,7,6,3
+Fit on segment means,0,"Proposed model, Eq. (2)",10,111,35,35,76,15.127969,73.057378,6.286181,0.312579,0.341397,9.425413,0.72629,,,
+Fit on segment means,0,"Shared coefficients, no temperature factor",10,111,35,35,76,15.488714,75.445167,6.761407,0.317702,0.3485,9.940995,0.796037,,,
+Fit on segment means,0,"One coefficient per joint type, no temperature factor",18,111,35,35,76,10.353526,35.286266,0.539237,,,,,7,7,1

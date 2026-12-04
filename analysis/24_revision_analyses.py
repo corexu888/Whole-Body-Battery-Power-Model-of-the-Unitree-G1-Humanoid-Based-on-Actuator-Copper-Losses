@@ -82,10 +82,11 @@ def phases(gg):
     """pre-motion standing and static hold of a gesture segment (same rules as 14_paper_model_comparison.py); returns (pre, hold, reason)"""
     if len(gg) < 150: return None, None, "fewer than 150 frames"
     if (gg.fsm == 1).any(): return None, None, "contains damping frames"
-    dqa = gg[[f"dq{j}" for j in g.ARM]].abs().sum(1).values; mv = np.where(dqa > 1.0)[0]
-    hold = gg.arm_holding.fillna(False).astype(bool).values
-    if len(mv) == 0 or hold.sum() < 40: return None, None, "no arm motion or hold flag shorter than 40 frames"
-    ms = mv[0]; h0 = np.where(hold)[0][0]; h1 = np.where(hold)[0][-1]; idx = np.arange(len(gg))
+    dqa = gg[[f"dq{j}" for j in g.ARM]].abs().sum(1).values; mv = np.where(dqa > 1.0)[0]; idx = np.arange(len(gg))
+    if len(mv) == 0: return None, None, "no arm motion or hold flag shorter than 40 frames"
+    ms = mv[0]; hold = gg.arm_holding.fillna(False).astype(bool).values & (idx >= ms)
+    if hold.sum() < 40: return None, None, "no arm motion or hold flag shorter than 40 frames"
+    h0 = np.where(hold)[0][0]; h1 = np.where(hold)[0][-1]
     pre = (idx >= 8) & (idx < ms - 5); hd = hold & (dqa < 0.6) & (idx >= h0 + 20) & (idx <= h1 - 3)
     if pre.sum() < 15: return None, None, "pre-motion standing shorter than 15 frames"
     if hd.sum() < 20: return None, None, "static hold shorter than 20 frames"
@@ -134,7 +135,12 @@ print("r(N7520_14, N7520_22) = %.2f; variance inflation factors:" % R.loc["cu_N7
 
 # ================================================================== 5. temperature factor
 print("\n== 5. temperature factor ==")
-hold_fr = df.arm_holding.fillna(False).astype(bool).values & (df.fsm != 1).values
+arm_sp = np.abs(dq[:, g.ARM]).sum(1)
+after_mv = np.zeros(len(df), bool)
+for _sid, _ii in df.groupby("segid", sort=False).indices.items():
+    _mv = np.where(arm_sp[_ii] > 1.0)[0]
+    if len(_mv): after_mv[_ii[_mv[0]:]] = True
+hold_fr = df.arm_holding.fillna(False).astype(bool).values & (df.fsm != 1).values & after_mv
 T0 = pd.DataFrame(np.where((segi < 15)[:, None], T, np.nan)).groupby(df.segid.values).transform("mean").values
 rec = []
 for sid, idx in df[hold_fr].groupby("segid", sort=False).indices.items():
@@ -143,7 +149,7 @@ for sid, idx in df[hold_fr].groupby("segid", sort=False).indices.items():
     shift = (bj * tau[ii] ** 2 * g.ALPHA_CU * (Th0 - T0[h0])).sum(1).mean()          # W by which the prediction drops if the reference is taken at hold start
     rec.append(dict(segid=sid, action=df.action.values[h0], cut_shift_W=shift, Tstart_arm=T0[h0][g.ARM].mean(), rise_before_hold=(Th0 - T0[h0])[g.ARM].max(), hold_s=df.t.values[ii[-1]] - df.t.values[ii[0]]))
 H = pd.DataFrame(rec).set_index("segid")
-hm = meta.arm_holding.fillna(False).astype(bool).values
+hm = hold_fr[meta.index.values]
 def slopes(pred):
     return pd.Series({s: np.polyfit(x.t - x.t.iloc[0], x.r, 1)[0] * 10 for s, x in pd.DataFrame({"t": meta.t.values[hm], "r": (y - pred)[hm]}).groupby(segid[hm]) if len(x) >= 12})
 H["drift_no_factor"] = slopes(p0); H["drift_v2"] = slopes(p); H["hold_bms_samples"] = pd.Series(segid[hm]).value_counts()

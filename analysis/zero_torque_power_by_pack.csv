@@ -1,0 +1,21 @@
+row,test,recording,condition,pack_state_of_health_pct,pack_voltage_V,bms_power_W,mainboard_power_W,in_mean_of_pack,recordings,bms_power_min_W,bms_power_max_W,bms_power_sd_W,difference_to_pack_with_most_recordings_W,difference_within_test_iii_W
+recording,(i) computer load,phase 1,"P1 idle, low-power mode; computer input power 8.5 W as stated by the operator",100,52.4127,101.97,86.2337,no,,,,,,
+recording,(i) computer load,phase 2,P2 CPU stress; computer input power 17.5 W as stated by the operator,100,52.3787,109.336,85.5807,no,,,,,,
+recording,(i) computer load,phase 3,P3 CPU + GPU stress; computer input power 28.5 W as stated by the operator,100,52.3359,121.993,86.4334,no,,,,,,
+recording,(i) computer load,phase 4,P4 back to idle; computer input power 8.8 W as stated by the operator,100,52.329,102.955,85.968,no,,,,,,
+recording,(ii) cold restarts,power-on 1,computer at its default load,98,52.0127,106.192,85.3134,yes,,,,,,
+recording,(ii) cold restarts,power-on 2,computer at its default load,98,51.9545,105.748,85.7636,yes,,,,,,
+recording,(ii) cold restarts,power-on 3,computer at its default load,98,51.9024,106.407,96.25,yes,,,,,,
+recording,(ii) cold restarts,power-on 4,computer at its default load,98,51.844,105.246,85.6878,yes,,,,,,
+recording,(ii) cold restarts,power-on 5,computer at its default load,98,51.7934,105.866,85.7381,yes,,,,,,
+recording,(iii) battery packs,pack 1,computer at its default load,100,52.4545,104.569,86.1995,yes,,,,,,
+recording,(iii) battery packs,pack 2,computer at its default load,98,52.2131,106.14,86.4674,yes,,,,,,
+recording,(iii) battery packs,pack 3,computer at its default load,95,52.0321,110.302,85.5236,yes,,,,,,
+recording,(iv) pack voltage,point 1,computer at its default load,98,52.6845,105.885,87.1297,yes,,,,,,
+recording,(iv) pack voltage,point 2,computer at its default load,98,52.1833,105.771,86.1936,yes,,,,,,
+recording,(iv) pack voltage,point 3,computer at its default load,98,51.5821,105.997,85.0382,yes,,,,,,
+recording,(iv) pack voltage,point 4,computer at its default load,98,50.7802,105.426,83.6143,yes,,,,,,
+recording,(iv) pack voltage,point 5,computer at its default load,98,49.9673,106.219,82.8439,yes,,,,,,
+mean of the pack,"tests (ii), (iii), (iv)",11 recordings,computer at its default load,98,51.7198,105.9,86.3673,,11,105.246,106.407,0.347,0,0
+mean of the pack,tests (iii),1 recording,computer at its default load,100,52.4545,104.569,86.1995,,1,104.569,104.569,,-1.3307,-1.5709
+mean of the pack,tests (iii),1 recording,computer at its default load,95,52.0321,110.302,85.5236,,1,110.302,110.302,,4.4022,4.162

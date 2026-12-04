@@ -1,0 +1,152 @@
+fit,constant_term,rows_in_fit,segments_in_fit,sessions_in_fit,locomotion_segments_in_fit,coefficient,label,value,interval_segments_resampled_low,interval_segments_resampled_high,interval_sessions_resampled_low,interval_sessions_resampled_high,bound,value_fit_on_all_data_one_constant,change_percent,inside_interval_of_all_data_fit_segments_resampled,inside_interval_of_all_data_fit_sessions_resampled
+all data,one constant,5840,111,9,21,const,P0 (W),105.804132,105.098901,106.629718,103.825326,107.485644,,105.804132,0.0,1,1
+all data,one constant,5840,111,9,21,cu_N7520_14,"b, N7520-14.3",0.021997,0.008948,0.03301,0.005554,0.035966,,0.021997,0.0,1,1
+all data,one constant,5840,111,9,21,cu_N7520_22,"b, N7520-22.5",0.026708,0.024737,0.029409,0.023445,0.030885,,0.026708,0.0,1,1
+all data,one constant,5840,111,9,21,cu_ankle_pitch,"b, ankle pitch",0.078599,0.075982,0.080939,0.071716,0.083737,,0.078599,0.0,1,1
+all data,one constant,5840,111,9,21,cu_ankle_roll,"b, ankle roll",0.271231,0.219268,0.316565,0.175506,0.377483,,0.271231,0.0,1,1
+all data,one constant,5840,111,9,21,cu_waist_roll,"b, waist roll",0.232107,0.159417,0.305483,0.174258,0.304116,,0.232107,0.0,1,1
+all data,one constant,5840,111,9,21,cu_waist_pitch,"b, waist pitch",0.085583,0.076084,0.097503,0.074238,0.103513,,0.085583,0.0,1,1
+all data,one constant,5840,111,9,21,cu_N5020_arm,"b, N5020 arm",0.324229,0.305463,0.337126,0.30512,0.344828,,0.324229,0.0,1,1
+all data,one constant,5840,111,9,21,cu_W4010,"b, W4010",0.772605,0.644898,0.946046,0.553486,0.964121,,0.772605,0.0,1,1
+all data,one constant,5840,111,9,21,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+all data,one constant,5840,111,9,21,mech_neg,"eta, coefficient of the braking mechanical power",0.648514,0.430411,0.786948,0.403269,0.893441,,0.648514,0.0,1,1
+without arm gestures,one constant,1417,35,9,21,const,P0 (W),107.464469,105.51414,110.122694,100.105098,110.737531,,105.804132,1.569256,0,1
+without arm gestures,one constant,1417,35,9,21,cu_N7520_14,"b, N7520-14.3",0.019018,0.0,0.030594,0.0,0.047577,,0.021997,-13.54051,1,1
+without arm gestures,one constant,1417,35,9,21,cu_N7520_22,"b, N7520-22.5",0.025293,0.017526,0.029416,0.016058,0.041726,,0.026708,-5.297102,1,1
+without arm gestures,one constant,1417,35,9,21,cu_ankle_pitch,"b, ankle pitch",0.073808,0.066665,0.078798,0.06535,0.088119,,0.078599,-6.095287,0,1
+without arm gestures,one constant,1417,35,9,21,cu_ankle_roll,"b, ankle roll",0.224456,0.140703,0.316808,0.104654,0.378204,,0.271231,-17.24545,1,1
+without arm gestures,one constant,1417,35,9,21,cu_waist_roll,"b, waist roll",0.25733,0.096338,0.406736,0.127187,0.881354,,0.232107,10.866898,1,1
+without arm gestures,one constant,1417,35,9,21,cu_waist_pitch,"b, waist pitch",0.059721,0.0,0.082687,0.0,0.068648,,0.085583,-30.218277,0,0
+without arm gestures,one constant,1417,35,9,21,cu_N5020_arm,"b, N5020 arm",0.300911,0.067393,0.576408,0.0,0.589772,,0.324229,-7.19202,0,0
+without arm gestures,one constant,1417,35,9,21,cu_W4010,"b, W4010",0.0,0.0,3.276022,0.0,1.476563,zero (lower bound),0.772605,-100.0,0,0
+without arm gestures,one constant,1417,35,9,21,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+without arm gestures,one constant,1417,35,9,21,mech_neg,"eta, coefficient of the braking mechanical power",0.430288,0.0,0.658134,0.039643,0.846013,,0.648514,-33.650215,0,1
+without locomotion,one constant,4931,90,7,0,const,P0 (W),105.239055,103.444824,106.4939,102.352522,108.02374,,105.804132,-0.534078,1,1
+without locomotion,one constant,4931,90,7,0,cu_N7520_14,"b, N7520-14.3",0.025592,0.003865,0.042363,0.0,0.045671,,0.021997,16.342388,1,1
+without locomotion,one constant,4931,90,7,0,cu_N7520_22,"b, N7520-22.5",0.027764,0.025006,0.033207,0.023529,0.035331,,0.026708,3.955514,1,1
+without locomotion,one constant,4931,90,7,0,cu_ankle_pitch,"b, ankle pitch",0.081506,0.078059,0.084511,0.074353,0.08657,,0.078599,3.69935,0,1
+without locomotion,one constant,4931,90,7,0,cu_ankle_roll,"b, ankle roll",0.253644,0.165294,0.362493,0.081869,0.412539,,0.271231,-6.48412,1,1
+without locomotion,one constant,4931,90,7,0,cu_waist_roll,"b, waist roll",0.286515,0.188855,0.366426,0.167034,0.376986,,0.232107,23.440978,1,1
+without locomotion,one constant,4931,90,7,0,cu_waist_pitch,"b, waist pitch",0.082906,0.067349,0.101621,0.065277,0.10665,,0.085583,-3.126902,1,1
+without locomotion,one constant,4931,90,7,0,cu_N5020_arm,"b, N5020 arm",0.317421,0.299331,0.330517,0.296981,0.329319,,0.324229,-2.099861,1,1
+without locomotion,one constant,4931,90,7,0,cu_W4010,"b, W4010",0.84529,0.713561,1.014277,0.730249,1.072758,,0.772605,9.407785,1,1
+without locomotion,one constant,4931,90,7,0,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+without locomotion,one constant,4931,90,7,0,mech_neg,"eta, coefficient of the braking mechanical power",0.856907,0.779995,0.97859,0.770914,0.962629,,0.648514,32.13376,0,1
+without session 1,one constant,5459,103,8,21,const,P0 (W),105.463421,104.602454,106.395195,102.756689,107.369961,,105.804132,-0.32202,1,1
+without session 1,one constant,5459,103,8,21,cu_N7520_14,"b, N7520-14.3",0.018559,0.004764,0.029678,0.0,0.036424,,0.021997,-15.629719,1,1
+without session 1,one constant,5459,103,8,21,cu_N7520_22,"b, N7520-22.5",0.027079,0.02389,0.029766,0.022779,0.033039,,0.026708,1.388671,1,1
+without session 1,one constant,5459,103,8,21,cu_ankle_pitch,"b, ankle pitch",0.078944,0.075778,0.081748,0.071089,0.084504,,0.078599,0.438898,1,1
+without session 1,one constant,5459,103,8,21,cu_ankle_roll,"b, ankle roll",0.289069,0.231242,0.348697,0.202301,0.40753,,0.271231,6.576757,1,1
+without session 1,one constant,5459,103,8,21,cu_waist_roll,"b, waist roll",0.235247,0.145696,0.308947,0.163939,0.339795,,0.232107,1.353051,1,1
+without session 1,one constant,5459,103,8,21,cu_waist_pitch,"b, waist pitch",0.088548,0.078288,0.101661,0.072374,0.106712,,0.085583,3.464968,1,1
+without session 1,one constant,5459,103,8,21,cu_N5020_arm,"b, N5020 arm",0.319486,0.302068,0.33165,0.29835,0.344214,,0.324229,-1.463004,1,1
+without session 1,one constant,5459,103,8,21,cu_W4010,"b, W4010",0.82918,0.698844,1.013291,0.554706,1.04418,,0.772605,7.322552,1,1
+without session 1,one constant,5459,103,8,21,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+without session 1,one constant,5459,103,8,21,mech_neg,"eta, coefficient of the braking mechanical power",0.627282,0.415052,0.825855,0.32823,0.932959,,0.648514,-3.274025,1,1
+without session 2 (a session with locomotion),one constant,5357,99,8,9,const,P0 (W),105.213749,104.493824,105.975442,102.756689,107.304768,,105.804132,-0.557996,1,1
+without session 2 (a session with locomotion),one constant,5357,99,8,9,cu_N7520_14,"b, N7520-14.3",0.024278,0.011022,0.036859,0.000149,0.040877,,0.021997,10.368731,1,1
+without session 2 (a session with locomotion),one constant,5357,99,8,9,cu_N7520_22,"b, N7520-22.5",0.02686,0.024543,0.029343,0.023554,0.033039,,0.026708,0.571204,1,1
+without session 2 (a session with locomotion),one constant,5357,99,8,9,cu_ankle_pitch,"b, ankle pitch",0.078495,0.075196,0.08166,0.069674,0.085755,,0.078599,-0.132275,1,1
+without session 2 (a session with locomotion),one constant,5357,99,8,9,cu_ankle_roll,"b, ankle roll",0.31938,0.248701,0.371615,0.139613,0.416646,,0.271231,17.751968,0,1
+without session 2 (a session with locomotion),one constant,5357,99,8,9,cu_waist_roll,"b, waist roll",0.23876,0.151031,0.322233,0.15939,0.358085,,0.232107,2.866504,1,1
+without session 2 (a session with locomotion),one constant,5357,99,8,9,cu_waist_pitch,"b, waist pitch",0.083771,0.072609,0.095861,0.069153,0.103558,,0.085583,-2.116605,1,1
+without session 2 (a session with locomotion),one constant,5357,99,8,9,cu_N5020_arm,"b, N5020 arm",0.32329,0.308289,0.336207,0.299243,0.343343,,0.324229,-0.289762,1,1
+without session 2 (a session with locomotion),one constant,5357,99,8,9,cu_W4010,"b, W4010",0.780337,0.655784,0.939426,0.589039,1.023009,,0.772605,1.000746,1,1
+without session 2 (a session with locomotion),one constant,5357,99,8,9,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+without session 2 (a session with locomotion),one constant,5357,99,8,9,mech_neg,"eta, coefficient of the braking mechanical power",0.734452,0.557398,0.884764,0.495975,0.932959,,0.648514,13.251417,1,1
+without session 3,one constant,4565,89,8,21,const,P0 (W),105.723833,104.8312,106.585901,103.256911,107.593333,,105.804132,-0.075894,1,1
+without session 3,one constant,4565,89,8,21,cu_N7520_14,"b, N7520-14.3",0.021594,0.009557,0.032534,0.0,0.03545,,0.021997,-1.832837,1,1
+without session 3,one constant,4565,89,8,21,cu_N7520_22,"b, N7520-22.5",0.026154,0.023682,0.028565,0.022193,0.030945,,0.026708,-2.073243,1,1
+without session 3,one constant,4565,89,8,21,cu_ankle_pitch,"b, ankle pitch",0.078914,0.075631,0.081545,0.070989,0.084527,,0.078599,0.400739,1,1
+without session 3,one constant,4565,89,8,21,cu_ankle_roll,"b, ankle roll",0.267257,0.21157,0.326955,0.170565,0.40061,,0.271231,-1.464995,1,1
+without session 3,one constant,4565,89,8,21,cu_waist_roll,"b, waist roll",0.228518,0.134617,0.306962,0.14869,0.358085,,0.232107,-1.546249,1,1
+without session 3,one constant,4565,89,8,21,cu_waist_pitch,"b, waist pitch",0.086655,0.07592,0.099673,0.074318,0.106749,,0.085583,1.253405,1,1
+without session 3,one constant,4565,89,8,21,cu_N5020_arm,"b, N5020 arm",0.32752,0.306035,0.343655,0.303253,0.358561,,0.324229,1.014939,1,1
+without session 3,one constant,4565,89,8,21,cu_W4010,"b, W4010",0.736196,0.577979,0.941296,0.378628,0.993094,,0.772605,-4.712447,1,1
+without session 3,one constant,4565,89,8,21,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+without session 3,one constant,4565,89,8,21,mech_neg,"eta, coefficient of the braking mechanical power",0.596644,0.37944,0.767172,0.320361,0.874082,,0.648514,-7.998406,1,1
+without session 4,one constant,5771,109,8,21,const,P0 (W),106.021114,105.343652,106.807433,104.099218,107.683485,,105.804132,0.205079,1,1
+without session 4,one constant,5771,109,8,21,cu_N7520_14,"b, N7520-14.3",0.026613,0.01673,0.035181,0.015545,0.043058,,0.021997,20.985935,1,1
+without session 4,one constant,5771,109,8,21,cu_N7520_22,"b, N7520-22.5",0.025991,0.023985,0.027916,0.022728,0.028872,,0.026708,-2.684534,1,1
+without session 4,one constant,5771,109,8,21,cu_ankle_pitch,"b, ankle pitch",0.078872,0.076034,0.081138,0.072741,0.084429,,0.078599,0.34807,1,1
+without session 4,one constant,5771,109,8,21,cu_ankle_roll,"b, ankle roll",0.262495,0.215689,0.325218,0.174049,0.353069,,0.271231,-3.220789,1,1
+without session 4,one constant,5771,109,8,21,cu_waist_roll,"b, waist roll",0.220242,0.142155,0.290914,0.158236,0.277694,,0.232107,-5.111768,1,1
+without session 4,one constant,5771,109,8,21,cu_waist_pitch,"b, waist pitch",0.081376,0.073562,0.092123,0.066954,0.091793,,0.085583,-4.915004,1,1
+without session 4,one constant,5771,109,8,21,cu_N5020_arm,"b, N5020 arm",0.323118,0.306787,0.335762,0.300905,0.344387,,0.324229,-0.342779,1,1
+without session 4,one constant,5771,109,8,21,cu_W4010,"b, W4010",0.764744,0.636727,0.932029,0.552466,0.965096,,0.772605,-1.017515,1,1
+without session 4,one constant,5771,109,8,21,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+without session 4,one constant,5771,109,8,21,mech_neg,"eta, coefficient of the braking mechanical power",0.648251,0.431121,0.792011,0.394818,0.932881,,0.648514,-0.040693,1,1
+without session 5,one constant,5480,104,8,21,const,P0 (W),105.997871,105.268974,106.802952,103.438304,107.604065,,105.804132,0.183111,1,1
+without session 5,one constant,5480,104,8,21,cu_N7520_14,"b, N7520-14.3",0.023505,0.011336,0.03304,0.010884,0.04033,,0.021997,6.856876,1,1
+without session 5,one constant,5480,104,8,21,cu_N7520_22,"b, N7520-22.5",0.026384,0.024075,0.028822,0.022887,0.030462,,0.026708,-1.211123,1,1
+without session 5,one constant,5480,104,8,21,cu_ankle_pitch,"b, ankle pitch",0.076227,0.073584,0.078486,0.069975,0.079749,,0.078599,-3.017907,1,1
+without session 5,one constant,5480,104,8,21,cu_ankle_roll,"b, ankle roll",0.262074,0.213977,0.32285,0.168457,0.364239,,0.271231,-3.375939,1,1
+without session 5,one constant,5480,104,8,21,cu_waist_roll,"b, waist roll",0.227841,0.146378,0.297041,0.169597,0.29508,,0.232107,-1.837938,1,1
+without session 5,one constant,5480,104,8,21,cu_waist_pitch,"b, waist pitch",0.084902,0.075475,0.09625,0.071327,0.097919,,0.085583,-0.795065,1,1
+without session 5,one constant,5480,104,8,21,cu_N5020_arm,"b, N5020 arm",0.327641,0.312635,0.340285,0.30824,0.351066,,0.324229,1.052168,1,1
+without session 5,one constant,5480,104,8,21,cu_W4010,"b, W4010",0.747561,0.6219,0.904276,0.551237,0.916156,,0.772605,-3.24149,1,1
+without session 5,one constant,5480,104,8,21,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+without session 5,one constant,5480,104,8,21,mech_neg,"eta, coefficient of the braking mechanical power",0.629241,0.431552,0.776527,0.371825,0.899998,,0.648514,-2.971887,1,1
+without session 6,one constant,4792,91,8,21,const,P0 (W),105.973458,105.162633,106.970687,103.577012,107.597517,,105.804132,0.160037,1,1
+without session 6,one constant,4792,91,8,21,cu_N7520_14,"b, N7520-14.3",0.019825,0.005299,0.032609,0.000886,0.035451,,0.021997,-9.872309,1,1
+without session 6,one constant,4792,91,8,21,cu_N7520_22,"b, N7520-22.5",0.026662,0.024553,0.029263,0.022827,0.031474,,0.026708,-0.172575,1,1
+without session 6,one constant,4792,91,8,21,cu_ankle_pitch,"b, ankle pitch",0.078732,0.074188,0.081603,0.069975,0.084725,,0.078599,0.169887,1,1
+without session 6,one constant,4792,91,8,21,cu_ankle_roll,"b, ankle roll",0.281106,0.223458,0.343595,0.169561,0.397937,,0.271231,3.640811,1,1
+without session 6,one constant,4792,91,8,21,cu_waist_roll,"b, waist roll",0.218457,0.131546,0.299294,0.162091,0.300631,,0.232107,-5.880918,1,1
+without session 6,one constant,4792,91,8,21,cu_waist_pitch,"b, waist pitch",0.087487,0.076094,0.10116,0.076,0.105147,,0.085583,2.225208,1,1
+without session 6,one constant,4792,91,8,21,cu_N5020_arm,"b, N5020 arm",0.319696,0.298724,0.334935,0.299483,0.351302,,0.324229,-1.398046,1,1
+without session 6,one constant,4792,91,8,21,cu_W4010,"b, W4010",0.794772,0.653635,0.997287,0.417431,1.021807,,0.772605,2.869078,1,1
+without session 6,one constant,4792,91,8,21,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+without session 6,one constant,4792,91,8,21,mech_neg,"eta, coefficient of the braking mechanical power",0.628291,0.417878,0.776458,0.363504,0.902855,,0.648514,-3.118368,1,1
+without session 7,one constant,5119,98,8,21,const,P0 (W),106.208698,105.303628,107.068343,103.39142,107.974923,,105.804132,0.382373,1,1
+without session 7,one constant,5119,98,8,21,cu_N7520_14,"b, N7520-14.3",0.021561,0.008855,0.033456,0.001403,0.036004,,0.021997,-1.978988,1,1
+without session 7,one constant,5119,98,8,21,cu_N7520_22,"b, N7520-22.5",0.026337,0.023916,0.028814,0.022651,0.031717,,0.026708,-1.389921,1,1
+without session 7,one constant,5119,98,8,21,cu_ankle_pitch,"b, ankle pitch",0.078027,0.074784,0.080683,0.070671,0.083426,,0.078599,-0.727355,1,1
+without session 7,one constant,5119,98,8,21,cu_ankle_roll,"b, ankle roll",0.268526,0.221167,0.331045,0.174284,0.382378,,0.271231,-0.997329,1,1
+without session 7,one constant,5119,98,8,21,cu_waist_roll,"b, waist roll",0.229654,0.157443,0.300167,0.172365,0.312381,,0.232107,-1.056794,1,1
+without session 7,one constant,5119,98,8,21,cu_waist_pitch,"b, waist pitch",0.084935,0.073235,0.096593,0.072629,0.102449,,0.085583,-0.756253,1,1
+without session 7,one constant,5119,98,8,21,cu_N5020_arm,"b, N5020 arm",0.32747,0.31304,0.339144,0.307638,0.354635,,0.324229,0.999391,1,1
+without session 7,one constant,5119,98,8,21,cu_W4010,"b, W4010",0.738392,0.594821,0.903551,0.448657,0.929205,,0.772605,-4.428292,1,1
+without session 7,one constant,5119,98,8,21,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+without session 7,one constant,5119,98,8,21,mech_neg,"eta, coefficient of the braking mechanical power",0.631027,0.438497,0.815884,0.370086,0.91143,,0.648514,-2.696578,1,1
+without session 8,one constant,4763,93,8,21,const,P0 (W),106.078439,105.270591,107.10043,103.440094,107.974923,,105.804132,0.259259,1,1
+without session 8,one constant,4763,93,8,21,cu_N7520_14,"b, N7520-14.3",0.021661,0.005437,0.032973,0.00052,0.035578,,0.021997,-1.524581,1,1
+without session 8,one constant,4763,93,8,21,cu_N7520_22,"b, N7520-22.5",0.026393,0.023658,0.028899,0.022585,0.032429,,0.026708,-1.178494,1,1
+without session 8,one constant,4763,93,8,21,cu_ankle_pitch,"b, ankle pitch",0.078461,0.075635,0.081072,0.071568,0.08441,,0.078599,-0.175671,1,1
+without session 8,one constant,4763,93,8,21,cu_ankle_roll,"b, ankle roll",0.256382,0.205397,0.313904,0.148779,0.365204,,0.271231,-5.474417,1,1
+without session 8,one constant,4763,93,8,21,cu_waist_roll,"b, waist roll",0.234652,0.141507,0.312813,0.162054,0.315559,,0.232107,1.09648,1,1
+without session 8,one constant,4763,93,8,21,cu_waist_pitch,"b, waist pitch",0.08595,0.075869,0.100811,0.073991,0.108089,,0.085583,0.429421,1,1
+without session 8,one constant,4763,93,8,21,cu_N5020_arm,"b, N5020 arm",0.329877,0.312741,0.346009,0.303473,0.355116,,0.324229,1.741939,1,1
+without session 8,one constant,4763,93,8,21,cu_W4010,"b, W4010",0.732316,0.58288,0.913902,0.435432,0.986629,,0.772605,-5.214698,1,1
+without session 8,one constant,4763,93,8,21,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+without session 8,one constant,4763,93,8,21,mech_neg,"eta, coefficient of the braking mechanical power",0.616574,0.419474,0.78275,0.344133,0.874451,,0.648514,-4.925231,1,1
+without session 9 (a session with locomotion),one constant,5414,102,8,12,const,P0 (W),105.570659,104.6501,106.419185,102.913479,107.462405,,105.804132,-0.220665,1,1
+without session 9 (a session with locomotion),one constant,5414,102,8,12,cu_N7520_14,"b, N7520-14.3",0.020792,0.00077,0.037224,0.0,0.041983,,0.021997,-5.477271,1,1
+without session 9 (a session with locomotion),one constant,5414,102,8,12,cu_N7520_22,"b, N7520-22.5",0.028353,0.026155,0.031736,0.025077,0.033404,,0.026708,6.158779,1,1
+without session 9 (a session with locomotion),one constant,5414,102,8,12,cu_ankle_pitch,"b, ankle pitch",0.080519,0.078007,0.082762,0.075136,0.08473,,0.078599,2.443018,1,1
+without session 9 (a session with locomotion),one constant,5414,102,8,12,cu_ankle_roll,"b, ankle roll",0.239494,0.195783,0.294814,0.138682,0.358023,,0.271231,-11.701128,1,1
+without session 9 (a session with locomotion),one constant,5414,102,8,12,cu_waist_roll,"b, waist roll",0.247068,0.166081,0.316276,0.175761,0.342321,,0.232107,6.445871,1,1
+without session 9 (a session with locomotion),one constant,5414,102,8,12,cu_waist_pitch,"b, waist pitch",0.086704,0.072349,0.103814,0.068973,0.106851,,0.085583,1.310446,1,1
+without session 9 (a session with locomotion),one constant,5414,102,8,12,cu_N5020_arm,"b, N5020 arm",0.319494,0.302951,0.332575,0.29948,0.333026,,0.324229,-1.460366,1,1
+without session 9 (a session with locomotion),one constant,5414,102,8,12,cu_W4010,"b, W4010",0.829919,0.688974,0.986139,0.686741,1.011809,,0.772605,7.41828,1,1
+without session 9 (a session with locomotion),one constant,5414,102,8,12,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+without session 9 (a session with locomotion),one constant,5414,102,8,12,mech_neg,"eta, coefficient of the braking mechanical power",0.722385,0.560767,0.868922,0.475677,0.916119,,0.648514,11.390775,1,1
+"all data, one constant per session",one constant per session,5840,111,9,21,session_1,P0 of session 1 (W),107.814364,106.732569,109.067401,107.348169,108.885573,,,,,
+"all data, one constant per session",one constant per session,5840,111,9,21,session_2,P0 of session 2 (W),106.135507,103.893513,108.121739,104.803821,108.275673,,,,,
+"all data, one constant per session",one constant per session,5840,111,9,21,session_3,P0 of session 3 (W),106.557885,105.71873,107.400702,105.561065,107.602325,,,,,
+"all data, one constant per session",one constant per session,5840,111,9,21,session_4,P0 of session 4 (W),101.208853,100.214187,102.556356,99.05496,103.555525,,,,,
+"all data, one constant per session",one constant per session,5840,111,9,21,session_5,P0 of session 5 (W),110.153616,108.610193,112.287403,108.517713,112.417614,,,,,
+"all data, one constant per session",one constant per session,5840,111,9,21,session_6,P0 of session 6 (W),106.724194,105.754602,107.976539,105.111588,108.585594,,,,,
+"all data, one constant per session",one constant per session,5840,111,9,21,session_7,P0 of session 7 (W),105.272375,104.576954,105.938966,104.39485,106.269574,,,,,
+"all data, one constant per session",one constant per session,5840,111,9,21,session_8,P0 of session 8 (W),105.574249,104.862794,106.390018,104.750169,106.651192,,,,,
+"all data, one constant per session",one constant per session,5840,111,9,21,session_9,P0 of session 9 (W),106.382061,104.124201,108.449746,105.724284,107.917865,,,,,
+"all data, one constant per session",one constant per session,5840,111,9,21,cu_N7520_14,"b, N7520-14.3",0.031288,0.018456,0.041553,0.021304,0.05023,,0.021997,42.240929,1,1
+"all data, one constant per session",one constant per session,5840,111,9,21,cu_N7520_22,"b, N7520-22.5",0.025436,0.02304,0.028388,0.022363,0.028135,,0.026708,-4.760858,1,1
+"all data, one constant per session",one constant per session,5840,111,9,21,cu_ankle_pitch,"b, ankle pitch",0.076709,0.073502,0.079878,0.071166,0.081103,,0.078599,-2.404708,1,1
+"all data, one constant per session",one constant per session,5840,111,9,21,cu_ankle_roll,"b, ankle roll",0.243281,0.185964,0.295545,0.169184,0.335976,,0.271231,-10.30481,1,1
+"all data, one constant per session",one constant per session,5840,111,9,21,cu_waist_roll,"b, waist roll",0.232974,0.15383,0.31111,0.158085,0.28563,,0.232107,0.373764,1,1
+"all data, one constant per session",one constant per session,5840,111,9,21,cu_waist_pitch,"b, waist pitch",0.077866,0.069734,0.090026,0.061245,0.089975,,0.085583,-9.01707,1,1
+"all data, one constant per session",one constant per session,5840,111,9,21,cu_N5020_arm,"b, N5020 arm",0.324776,0.310442,0.337135,0.306777,0.344517,,0.324229,0.168699,1,1
+"all data, one constant per session",one constant per session,5840,111,9,21,cu_W4010,"b, W4010",0.746049,0.628487,0.907234,0.522633,0.874641,,0.772605,-3.437176,1,1
+"all data, one constant per session",one constant per session,5840,111,9,21,mech_pos,coefficient of the driving mechanical power,1.0,1.0,1.0,1.0,1.0,fixed,1.0,0.0,1,1
+"all data, one constant per session",one constant per session,5840,111,9,21,mech_neg,"eta, coefficient of the braking mechanical power",0.648087,0.41382,0.808014,0.377118,0.929523,,0.648514,-0.065895,1,1

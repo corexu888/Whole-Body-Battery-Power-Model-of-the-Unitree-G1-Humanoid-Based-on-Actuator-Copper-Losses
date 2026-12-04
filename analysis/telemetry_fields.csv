@@ -1,0 +1,106 @@
+file,field,value_type,column_in_frames_cache,used_as,name_contains,distinct_values,values,note,lines_null_all_days,lines_with_value_2026-08-04,lines_with_value_2026-11-06,lines_with_value_2026-11-11,lines_with_value_2026-11-13,lines_with_value_2026-11-18
+telemetry frame,(number of lines),,,,,,,,,2044,2509,6817,10791,7620
+telemetry frame,arm_action_state,group of fields,,,,,,"name of a group of fields, not a field: listed because some lines hold null in place of the group (lines_null_all_days)",13250,0,0,0,0,0
+telemetry frame,arm_action_state/json/holding,true/false,arm_holding,hold flag of the gesture controller; delimits the static hold,,2,false; true,,0,2041,0,4389,6654,3447
+telemetry frame,arm_action_state/json/id,integer,arm_id,number of the gesture preset,,9,0; 15; 18; 19; 20; 22; 24; 27; 99,,0,2041,0,4389,6654,3447
+telemetry frame,arm_action_state/json/name,text,arm_name,name of the gesture preset,,9,; both_hands_up; high_five; hug; make_heart_with_both_hands; refuse; release_arm; shake_hand; ultraman_ray,,0,2041,0,4389,6654,3447
+telemetry frame,arm_action_state/raw,text,,,,16,,,0,2041,0,4389,6654,3447
+telemetry frame,arm_action_state/timestamp,number,,,,more than 60,,,0,2041,0,4389,6654,3447
+telemetry frame,arm_action_state_age_seconds,null or number,,,,more than 60,,,13250,2041,0,4389,6654,3447
+telemetry frame,bms/current_a,number,cur_a,BMS current (A); BMS power = voltage_v x |current_a| (g1power.load),,more than 60,,,0,2044,2509,6817,10791,7620
+telemetry frame,bms/current_raw,integer,cur_raw,raw BMS current (mA); a change marks a fresh BMS reading (g1power.bms_align),,more than 60,,current_raw / 1000 differs from current_a by at most 0 A,0,2044,2509,6817,10791,7620
+telemetry frame,bms/pack_power_w,number,pack_w,pack power as written in the file; not used as the target,,more than 60,,sign by day: 2026-08-04 negative; 2026-11-06 positive; 2026-11-11 positive; 2026-11-13 positive; 2026-11-18 positive; its magnitude differs from voltage_v x |current_a| by at most 0 W,0,2044,2509,6817,10791,7620
+telemetry frame,bms/soc_percent,number,soc,state of charge (%),,38,,,0,2044,2509,6817,10791,7620
+telemetry frame,bms/soh_percent,number,soh,state of health of the battery pack (%),,5,92; 95; 98; 99; 100,,0,2044,2509,6817,10791,7620
+telemetry frame,bms/temperature_raw,list of 12,bmsT0..bmsT11,temperatures of the battery pack,,55,,,0,2044,2509,6817,10791,7620
+telemetry frame,bms/voltage_raw,list of 3,vraw0..vraw2,raw BMS voltages (mV); element 0 is voltage_v,,more than 60,,element 0 / 1000 differs from voltage_v by at most 0 V; element 2 is 0 in every frame,0,2044,2509,6817,10791,7620
+telemetry frame,bms/voltage_v,number,volt_v,pack voltage (V); BMS power = voltage_v x |current_a|,,more than 60,,,0,2044,2509,6817,10791,7620
+telemetry frame,bms_age_seconds,number,bms_age,age of the BMS message (s),,more than 60,,,0,2044,2509,6817,10791,7620
+telemetry frame,fsm/code,integer,,,,1,0,,0,2044,2509,6817,10791,7620
+telemetry frame,fsm/error,null,,,,1,null,,29781,0,0,0,0,0
+telemetry frame,fsm/id,integer,fsm,state of the motion controller; 1 is the zero-torque damping state,,4,1; 706; 802; 812,,0,2044,2509,6817,10791,7620
+telemetry frame,fsm/ok,true/false,fsm_ok,ok flag of the fsm entry; not used,,1,true,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/max_motor_temperature,integer or number,maxT,highest motor temperature of the frame,,60,,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/max_motor_temperature_joint,text,maxT_joint,joint of the highest motor temperature,,12,left_ankle_pitch; left_ankle_roll; left_shoulder_pitch; left_shoulder_yaw; right_ankle_pitch; right_ankle_roll; right_elbow; right_shoulder_pitch; right_shoulder_roll; right_shoulder_yaw; waist_pitch; waist_roll,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/mechanical_power_abs_sum_w,number,mech_abs,"sum of |torque times velocity|, as written in the file; not used",,more than 60,,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/mechanical_power_sum_w,number,mech_sum,"sum of torque times velocity over the joints, as written in the file; not used",,more than 60,,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/mode_machine,integer,mode_machine,machine mode reported with the low-level state; not used by the scripts,mode,1,5,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/mode_pr,integer,mode_pr,mode flag of the parallel joints; not used by the scripts,mode,1,0,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/motors[]/ddq,number,ddq0..ddq28,joint acceleration; not used,,1,0,,0,0,2509,6817,10791,7620
+telemetry frame,lowstate/motors[]/dq,number,dq0..dq28,joint velocity (rad/s),,more than 60,,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/motors[]/motorstate_raw,integer,ms0..ms28,state word of the motor,,1,0,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/motors[]/name,text,joint_names.json,joint names; their order is the order of the columns,,29,,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/motors[]/q,number,q0..q28,joint position (rad),,more than 60,,,0,0,2509,6817,10791,7620
+telemetry frame,lowstate/motors[]/sensor_raw,list of 2,,,,10,"[0, 0]; [181, 0]; [182, 0]; [183, 0]; [184, 0]; [185, 0]; [186, 0]; [187, 0]; [188, 0]; [189, 0]",,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/motors[]/tau_est,number,tau0..tau28,joint torque of Eq. (2) (N m),,more than 60,,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/motors[]/temperature,integer or number,T0..T28,motor temperature (degC),,more than 60,,one value per motor in every frame; smallest step between distinct values 1,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/motors[]/vol,number,vol0..vol28,supply voltage reported by the motor (V); used in the offset checks only,,14,,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate/tick,integer,tick,uptime counter of the robot (ms); the sessions are identified from it (03_sessions_offsets.py),,more than 60,,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate_age_seconds,number,ls_age,age of the low-level state message at the time stamp of the frame (s),,more than 60,,,0,2044,2509,6817,10791,7620
+telemetry frame,lowstate_timestamp,number,ls_t,time at which the low-level state message of the frame was received (s),,more than 60,,,0,2044,2509,6817,10791,7620
+telemetry frame,mainboard,group of fields,,,,,,"name of a group of fields, not a field: listed because some lines hold null in place of the group (lines_null_all_days)",1,0,0,0,0,0
+telemetry frame,mainboard/fan_state_raw,list of 6,mb_fan_state0..mb_fan_state5,fan state,,1,"[0, 0, 0, 0, 0, 0]",,0,2044,2509,6817,10791,7619
+telemetry frame,mainboard/state_raw,list of 6,mb_state0..mb_state5,state word,,1,"[0, 0, 0, 0, 0, 0]",,0,2044,2509,6817,10791,7619
+telemetry frame,mainboard/temperature_raw,list of 6,mb_temperature0..mb_temperature5,main-board temperature (element 0),,14,,,0,2044,2509,6817,10791,7619
+telemetry frame,mainboard/value_raw,list of 6,mb_value0..mb_value5,"main-board voltage (element 0, V) and current (element 2, A); main-board power = element 0 x element 2 (g1power.load)",,more than 60,,,0,2044,2509,6817,10791,7619
+telemetry frame,mainboard_age_seconds,number or null,mb_age,age of the main-board message (s),,more than 60,,,1,2044,2509,6817,10791,7619
+telemetry frame,monitor_state,text,monitor,monitor state written by the logger; not used,,3,ABORTED; READY; RUNNING,,0,2044,2509,6817,10791,7620
+telemetry frame,network_interface,text,,,,1,enp10s0,,0,2044,2509,6817,10791,7620
+telemetry frame,profile,null or text,profile,profile label written by the logger; not used,,5,arm_action; locomotion; null; squat_hold; step_in_place,,2761,2012,2142,6185,9752,6929
+telemetry frame,secondary_imu,group of fields,,,,,,"name of a group of fields, not a field: listed because some lines hold null in place of the group (lines_null_all_days)",1,0,0,0,0,0
+telemetry frame,secondary_imu/accelerometer,list of 3,imu_acc0..imu_acc2,acceleration,,more than 60,,,0,2044,2508,6817,10791,7620
+telemetry frame,secondary_imu/gyroscope,list of 3,imu_gyr0..imu_gyr2,angular rate,,more than 60,,,0,2044,2508,6817,10791,7620
+telemetry frame,secondary_imu/rpy,list of 3,imu_rpy0..imu_rpy2,"roll, pitch, yaw of the trunk",,more than 60,,,0,2044,2508,6817,10791,7620
+telemetry frame,secondary_imu/temperature,integer,,,,5,77; 78; 79; 80; 81,,0,2044,2508,6817,10791,7620
+telemetry frame,secondary_imu_age_seconds,number or null,,,,more than 60,,,1,2044,2508,6817,10791,7620
+telemetry frame,time_unix,number,t,"time stamp of the frame, written by the logger (Unix time, s)",,more than 60,,,0,2044,2509,6817,10791,7620
+action-result line,(number of lines),,,,,,,,,0,66,24,38,72
+action-result line,action_id,integer or null,,,,9,15; 18; 19; 20; 22; 24; 27; 812; null,,112,0,3,21,31,18
+action-result line,action_name,text,,,,11,hands up; heart; high five; hug; move-forward; move-rotate; reject; shake hand; stand still; step-in-place; x-ray,,0,0,57,24,38,66
+action-result line,action_type,text,,,,4,arm_action; locomotion; stand_still; step_in_place,,0,0,57,24,38,66
+action-result line,completed_at,number,,,,more than 60,,,0,0,66,24,38,72
+action-result line,duration_seconds,number,,,,more than 60,,,0,0,57,24,38,66
+action-result line,effective_at,number or null,,,,more than 60,,,127,0,3,21,31,18
+action-result line,error,null,,,,1,null,,200,0,0,0,0,0
+action-result line,event,text,,,,2,action_result; stop_motion,,0,0,66,24,38,72
+action-result line,native_code,integer or null,,,,2,0; null,,13,0,66,21,31,69
+action-result line,operation,text,,,,1,stop_motion,,0,0,9,0,0,6
+action-result line,operation_details/active_fsm_id,integer,,,,1,812,,0,0,3,0,0,3
+action-result line,operation_details/command_accepted_at,number,,,,more than 60,,,0,0,54,0,0,45
+action-result line,operation_details/command_duration_seconds,number,,,,1,1,,0,0,54,0,0,45
+action-result line,operation_details/completion_condition,text,,,,2,command_interval_elapsed; hold_elapsed_and_starting_fsm_restored,,0,0,57,0,0,48
+action-result line,operation_details/final_fsm_id,integer,,,,1,802,,0,0,3,0,0,3
+action-result line,operation_details/initial_fsm_id,integer,,,,1,802,,0,0,3,0,0,3
+action-result line,operation_details/native_action_id,integer,,,,7,15; 18; 19; 20; 22; 24; 27,,0,0,0,21,31,15
+action-result line,operation_details/release_requested_at,number,,,,more than 60,,,0,0,3,21,31,18
+action-result line,operation_details/requested_hold_seconds,number,,,,2,10; 20,,0,0,3,24,38,21
+action-result line,operation_details/step_interval_seconds,number,,,,1,1,,0,0,54,0,0,45
+action-result line,operation_details/velocity,list of 3,,,,2,"[0, 0, -1.5]; [0.5, 0, 0]",,0,0,54,0,0,45
+action-result line,raw/reason,text,,,,1,locomotion sequence completed,,0,0,9,0,0,6
+action-result line,raw/velocity,list of 3,,,,1,"[0, 0, 0]",,0,0,9,0,0,6
+action-result line,repeat_index,integer,,,,10,1; 2; 3; 4; 5; 6; 7; 8; 9; 10,,0,0,57,24,38,66
+action-result line,started_at,number,,,,more than 60,,,0,0,66,24,38,72
+action-result line,status,text,,,,1,succeeded,,0,0,66,24,38,72
+action-result line,target,null,,,,1,null,,15,0,0,0,0,0
+action-result line,time_unix,number,,,,more than 60,,,0,0,66,24,38,72
+manifest.csv,(number of lines),,,,,,,,,0,0,72,86,0
+manifest.csv,action,text,,,,6,hands up; heart; hug; reject; shake hand; stand still,,0,0,0,0,86,0
+manifest.csv,bytes,text,,,,more than 60,,,0,0,0,72,86,0
+manifest.csv,execution_id,text,,,,more than 60,,,0,0,0,72,86,0
+manifest.csv,file_id,text,,,,more than 60,,,0,0,0,72,0,0
+manifest.csv,gtl_end_soc,text,,,,26,,,0,0,0,0,86,0
+manifest.csv,gtl_max_motor_temperature,text,,,,25,,,0,0,0,0,86,0
+manifest.csv,gtl_max_temperature_joint,text,,,,3,left_ankle_pitch; left_ankle_roll; left_shoulder_yaw,,0,0,0,0,86,0
+manifest.csv,gtl_mean_pack_power_w,text,,,,41,,,0,0,0,0,86,0
+manifest.csv,gtl_start_soc,text,,,,24,,,0,0,0,0,86,0
+manifest.csv,is_current_execution,text,,,,2,False; True,,0,0,0,0,86,0
+manifest.csv,job_id,text,,,,1,31714044,,0,0,0,0,86,0
+manifest.csv,label,text,,,,3,Unitree Action Results; Unitree Robot Telemetry; Webcam Video,,0,0,0,72,0,0
+manifest.csv,last_status,text,,,,2,500; 700,,0,0,0,0,86,0
+manifest.csv,path,text,,,,more than 60,,,0,0,0,72,86,0
+manifest.csv,return_code,text,,,,3,0; 140; 145,,0,0,0,0,86,0
+manifest.csv,run,text,,,,5,1; 2; 3; 4; 5,,0,0,0,0,86,0
+manifest.csv,start_utc,text,,,,31,,,0,0,0,0,86,0
+manifest.csv,status,text,,,,1,verified,,0,0,0,72,0,0
+manifest.csv,task_id,text,,,,54,,,0,0,0,72,86,0
+manifest.csv,task_name,text,,,,24,,,0,0,0,72,0,0

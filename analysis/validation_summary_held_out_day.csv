@@ -1,0 +1,43 @@
+model,day,robot,sessions_of_the_day,test_segments,mean_absolute_error_W,largest_error_W,bias_W,mean_of_the_day_errors_W
+"Proposed model, Eq. (2)",2026-08-04,A,1,8,2.326838,3.912013,-1.784723,
+"Proposed model, Eq. (2)",2026-11-06,B,2,12,2.937029,5.793946,1.035831,
+"Proposed model, Eq. (2)",2026-11-11,B,"3, 4",24,1.165747,5.58788,0.076823,
+"Proposed model, Eq. (2)",2026-11-13,B,"5, 6, 7",40,2.128783,7.257702,-1.40384,
+"Proposed model, Eq. (2)",2026-11-18,B,"8, 9",27,1.401755,4.339997,0.70071,
+"Proposed model, Eq. (2)",all 5 days,A and B,1 to 9,111,1.845366,7.257702,-0.335482,1.99203
+"Shared coefficients, no temperature factor",2026-08-04,A,1,8,2.277057,4.243928,-1.870429,
+"Shared coefficients, no temperature factor",2026-11-06,B,2,12,2.896424,5.900641,1.180874,
+"Shared coefficients, no temperature factor",2026-11-11,B,"3, 4",24,1.14889,5.527907,0.145097,
+"Shared coefficients, no temperature factor",2026-11-13,B,"5, 6, 7",40,2.190279,7.444499,-1.470869,
+"Shared coefficients, no temperature factor",2026-11-18,B,"8, 9",27,1.40821,4.610241,0.597574,
+"Shared coefficients, no temperature factor",all 5 days,A and B,1 to 9,111,1.857475,7.444499,-0.360458,1.984172
+"One coefficient per joint type, no temperature factor",2026-08-04,A,1,8,2.579818,4.909471,-2.156626,
+"One coefficient per joint type, no temperature factor",2026-11-06,B,2,12,2.766671,6.58085,0.905827,
+"One coefficient per joint type, no temperature factor",2026-11-11,B,"3, 4",24,1.248761,5.116681,-0.154462,
+"One coefficient per joint type, no temperature factor",2026-11-13,B,"5, 6, 7",40,1.821963,6.227133,-0.944102,
+"One coefficient per joint type, no temperature factor",2026-11-18,B,"8, 9",27,1.065509,3.73861,0.4895,
+"One coefficient per joint type, no temperature factor",all 5 days,A and B,1 to 9,111,1.670776,6.58085,-0.312052,1.896544
+One copper-loss coefficient for all joints,2026-08-04,A,1,8,12.826514,30.493897,-5.20304,
+One copper-loss coefficient for all joints,2026-11-06,B,2,12,25.848094,34.101015,25.848094,
+One copper-loss coefficient for all joints,2026-11-11,B,"3, 4",24,6.727535,16.835649,2.560191,
+One copper-loss coefficient for all joints,2026-11-13,B,"5, 6, 7",40,13.58024,38.737328,-12.437537,
+One copper-loss coefficient for all joints,2026-11-18,B,"8, 9",27,14.444954,29.978231,11.114569,
+One copper-loss coefficient for all joints,all 5 days,A and B,1 to 9,111,13.580842,38.737328,1.194498,14.685467
+Mean power of the training segments,2026-08-04,A,1,8,16.472009,31.926684,-10.755473,
+Mean power of the training segments,2026-11-06,B,2,12,17.275037,33.340383,-17.275037,
+Mean power of the training segments,2026-11-11,B,"3, 4",24,15.014099,30.309246,9.606861,
+Mean power of the training segments,2026-11-13,B,"5, 6, 7",40,15.186094,36.219441,-2.034706,
+Mean power of the training segments,2026-11-18,B,"8, 9",27,16.507747,37.639354,6.659918,
+Mean power of the training segments,all 5 days,A and B,1 to 9,111,15.788899,37.639354,0.321171,16.090997
+Mean power of the training segments of the same action class,2026-08-04,A,1,8,14.444366,28.504195,-13.263465,
+Mean power of the training segments of the same action class,2026-11-06,B,2,12,14.703572,21.348515,-14.703572,
+Mean power of the training segments of the same action class,2026-11-11,B,"3, 4",24,9.633817,29.376864,8.859089,
+Mean power of the training segments of the same action class,2026-11-13,B,"5, 6, 7",40,13.127951,35.860009,-7.732008,
+Mean power of the training segments of the same action class,2026-11-18,B,"8, 9",27,11.89075,20.293191,11.318216,
+Mean power of the training segments of the same action class,all 5 days,A and B,1 to 9,111,12.336736,35.860009,-0.663252,12.760091
+Mean power of the training rows (alternative to the mean of the training segments),2026-08-04,A,1,8,16.010554,31.311411,-10.140199,
+Mean power of the training rows (alternative to the mean of the training segments),2026-11-06,B,2,12,16.482049,32.547395,-16.482049,
+Mean power of the training rows (alternative to the mean of the training segments),2026-11-11,B,"3, 4",24,15.270324,30.942564,10.240179,
+Mean power of the training rows (alternative to the mean of the training segments),2026-11-13,B,"5, 6, 7",40,15.180725,36.165756,-1.981021,
+Mean power of the training rows (alternative to the mean of the training segments),2026-11-18,B,"8, 9",27,16.551502,38.033148,7.053713,
+Mean power of the training rows (alternative to the mean of the training segments),all 5 days,A and B,1 to 9,111,15.734021,38.033148,0.703311,15.899031

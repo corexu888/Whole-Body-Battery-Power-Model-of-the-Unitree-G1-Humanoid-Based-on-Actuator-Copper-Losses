@@ -1,0 +1,31 @@
+resampling,parameter,r_P0,r_b_N7520_14,r_b_N7520_22,r_b_ankle_pitch,r_b_ankle_roll,r_b_waist_roll,r_b_waist_pitch,r_b_N5020_arm,r_b_W4010,r_eta
+"segments resampled, 300 coefficient sets stored in g1_power_model_v2.json",P0,1.0,-0.033,-0.476,-0.3623,-0.3852,-0.4457,-0.0107,0.2356,-0.3362,-0.5489
+"segments resampled, 300 coefficient sets stored in g1_power_model_v2.json",b_N7520_14,-0.033,1.0,-0.4134,-0.0117,-0.0751,-0.0332,-0.9238,-0.064,-0.1726,0.5135
+"segments resampled, 300 coefficient sets stored in g1_power_model_v2.json",b_N7520_22,-0.476,-0.4134,1.0,0.5106,-0.2482,-0.0625,0.4287,-0.3932,0.5342,0.4092
+"segments resampled, 300 coefficient sets stored in g1_power_model_v2.json",b_ankle_pitch,-0.3623,-0.0117,0.5106,1.0,-0.4246,0.1209,-0.0225,-0.333,0.3385,0.2974
+"segments resampled, 300 coefficient sets stored in g1_power_model_v2.json",b_ankle_roll,-0.3852,-0.0751,-0.2482,-0.4246,1.0,0.0579,0.076,0.0254,-0.0162,-0.0655
+"segments resampled, 300 coefficient sets stored in g1_power_model_v2.json",b_waist_roll,-0.4457,-0.0332,-0.0625,0.1209,0.0579,1.0,0.0323,0.2381,-0.1212,0.0827
+"segments resampled, 300 coefficient sets stored in g1_power_model_v2.json",b_waist_pitch,-0.0107,-0.9238,0.4287,-0.0225,0.076,0.0323,1.0,-0.1743,0.3509,-0.4259
+"segments resampled, 300 coefficient sets stored in g1_power_model_v2.json",b_N5020_arm,0.2356,-0.064,-0.3932,-0.333,0.0254,0.2381,-0.1743,1.0,-0.8991,-0.2792
+"segments resampled, 300 coefficient sets stored in g1_power_model_v2.json",b_W4010,-0.3362,-0.1726,0.5342,0.3385,-0.0162,-0.1212,0.3509,-0.8991,1.0,0.2136
+"segments resampled, 300 coefficient sets stored in g1_power_model_v2.json",eta,-0.5489,0.5135,0.4092,0.2974,-0.0655,0.0827,-0.4259,-0.2792,0.2136,1.0
+"sessions resampled, 500 replicates",P0,1.0,0.2155,-0.7246,-0.4752,-0.6208,-0.4621,-0.2604,0.6044,-0.702,-0.6333
+"sessions resampled, 500 replicates",b_N7520_14,0.2155,1.0,-0.4738,-0.169,-0.1894,-0.1363,-0.9502,0.1029,-0.2185,0.2698
+"sessions resampled, 500 replicates",b_N7520_22,-0.7246,-0.4738,1.0,0.5444,0.1523,0.554,0.4919,-0.6343,0.7613,0.6084
+"sessions resampled, 500 replicates",b_ankle_pitch,-0.4752,-0.169,0.5444,1.0,0.0408,0.2165,0.1189,-0.5882,0.5596,0.5635
+"sessions resampled, 500 replicates",b_ankle_roll,-0.6208,-0.1894,0.1523,0.0408,1.0,-0.0678,0.1263,-0.2059,0.2282,0.2259
+"sessions resampled, 500 replicates",b_waist_roll,-0.4621,-0.1363,0.554,0.2165,-0.0678,1.0,0.1707,-0.2525,0.3563,0.445
+"sessions resampled, 500 replicates",b_waist_pitch,-0.2604,-0.9502,0.4919,0.1189,0.1263,0.1707,1.0,-0.1802,0.2845,-0.2653
+"sessions resampled, 500 replicates",b_N5020_arm,0.6044,0.1029,-0.6343,-0.5882,-0.2059,-0.2525,-0.1802,1.0,-0.9435,-0.6162
+"sessions resampled, 500 replicates",b_W4010,-0.702,-0.2185,0.7613,0.5596,0.2282,0.3563,0.2845,-0.9435,1.0,0.6436
+"sessions resampled, 500 replicates",eta,-0.6333,0.2698,0.6084,0.5635,0.2259,0.445,-0.2653,-0.6162,0.6436,1.0
+"sessions resampled, all 24310 possible resamples",P0,1.0,0.206,-0.6867,-0.4171,-0.5936,-0.423,-0.2565,0.5578,-0.6644,-0.5651
+"sessions resampled, all 24310 possible resamples",b_N7520_14,0.206,1.0,-0.4512,-0.1466,-0.2067,-0.1099,-0.9427,0.1043,-0.2086,0.331
+"sessions resampled, all 24310 possible resamples",b_N7520_22,-0.6867,-0.4512,1.0,0.5167,0.0995,0.5313,0.4681,-0.6395,0.759,0.5745
+"sessions resampled, all 24310 possible resamples",b_ankle_pitch,-0.4171,-0.1466,0.5167,1.0,-0.0362,0.2191,0.1082,-0.5793,0.5609,0.5177
+"sessions resampled, all 24310 possible resamples",b_ankle_roll,-0.5936,-0.2067,0.0995,-0.0362,1.0,-0.1358,0.1299,-0.1147,0.1326,0.1351
+"sessions resampled, all 24310 possible resamples",b_waist_roll,-0.423,-0.1099,0.5313,0.2191,-0.1358,1.0,0.145,-0.2609,0.3763,0.4377
+"sessions resampled, all 24310 possible resamples",b_waist_pitch,-0.2565,-0.9427,0.4681,0.1082,0.1299,0.145,1.0,-0.1865,0.286,-0.3162
+"sessions resampled, all 24310 possible resamples",b_N5020_arm,0.5578,0.1043,-0.6395,-0.5793,-0.1147,-0.2609,-0.1865,1.0,-0.9335,-0.5751
+"sessions resampled, all 24310 possible resamples",b_W4010,-0.6644,-0.2086,0.759,0.5609,0.1326,0.3763,0.286,-0.9335,1.0,0.5991
+"sessions resampled, all 24310 possible resamples",eta,-0.5651,0.331,0.5745,0.5177,0.1351,0.4377,-0.3162,-0.5751,0.5991,1.0

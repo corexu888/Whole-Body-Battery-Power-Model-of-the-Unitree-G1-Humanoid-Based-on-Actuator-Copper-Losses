@@ -1,0 +1,286 @@
+$ python analysis/47_parallel_pair_checks.py .
+
+
+======================================================================================================================================================
+Segments
+======================================================================================================================================================
+segments: 112; with at least 120 frames: 109; of these robot B without locomotion (Figure 6c): 81, from 6 sessions
+segments of Figure 6c per session: session 3: 22, session 4: 2, session 5: 7, session 6: 19, session 7: 13, session 8: 18
+stance by the rule of Section 3.6, all segments of robot B with a standing phase: 43 deep, 59 shallow
+   paper_fig7_stance_summary.csv (20_paper_figures.py): 43 deep, 59 shallow
+
+======================================================================================================================================================
+A. Ankle motors (data of Figure 6c): difference of the mean temperatures of the two motors against the predicted difference of their losses
+======================================================================================================================================================
+check against figure6_ankle_temperature.csv: 162 rows here, 162 there, 162 in both; largest difference of the predicted loss difference 4.9e-09 W, of the temperature difference 4.3e-09 K
+number of segments in the deep stance: 31 by the rule of Section 3.6, 27 by the angle over all frames, 27 with a left-ankle motor above 80 degC (in all three: 25)
+deep-stance segments (rule of Section 3.6) per session: session 3: 0 of 22, session 4: 2 of 2, session 5: 7 of 7, session 6: 19 of 19, session 7: 2 of 13, session 8: 1 of 18
+
+correlation r, slope and intercept, with 95% intervals from 500 resamples of whole sessions (seed 7):
+      ankle                                                                     subset  segments  sessions     r  slope K/W  intercept K  r low  r high  slope low  slope high  pred. diff. lowest W  highest W
+ left ankle                                                               all segments        81         6 0.968      2.122        3.830  0.870   0.976      1.444       2.279               -18.744      2.989
+ left ankle                                                                deep stance        31         5 0.779      2.037        1.351  0.252   0.956      0.735       2.785               -18.744     -7.465
+ left ankle                                                             other segments        50         3 0.881      1.056        1.739    NaN     NaN        NaN         NaN               -11.770      2.989
+ left ankle                                        all segments, session means removed        81         6 0.851      1.426          NaN  0.406   0.930      0.867       1.678               -18.744      2.989
+ left ankle                                       session means, one point per session        81         6 0.997      2.328        5.089    NaN     NaN        NaN         NaN               -18.744      2.989
+ left ankle                                                                  session 3        22         1 0.945      1.188        2.930    NaN     NaN        NaN         NaN               -11.770      0.310
+ left ankle                                                                  session 4         2         1   NaN        NaN          NaN    NaN     NaN        NaN         NaN               -10.463    -10.417
+ left ankle                                                                  session 5         7         1 0.455      1.681       -7.164    NaN     NaN        NaN         NaN               -18.584    -14.958
+ left ankle                                                                  session 6        19         1 0.311      0.852      -18.363    NaN     NaN        NaN         NaN               -18.493    -14.727
+ left ankle                                                                  session 7        13         1 0.943      1.696        2.054    NaN     NaN        NaN         NaN               -18.744      2.989
+ left ankle                                                                  session 8        18         1 0.815      0.836        0.672    NaN     NaN        NaN         NaN                -7.465     -0.009
+ left ankle                          other division: deep by the angle over all frames        27         4 0.644      1.657       -4.893 -0.359   0.995     -1.589       2.379               -18.744    -10.417
+ left ankle             other division: the remaining segments (angle over all frames)        54         5 0.902      1.749        3.092  0.859   0.964      1.252       2.157               -15.258      2.989
+ left ankle                             other division: left-ankle motor above 80 degC        27         3 0.218      0.627      -22.706    NaN     NaN        NaN         NaN               -18.744    -13.395
+ left ankle other division: the remaining segments (no left-ankle motor above 80 degC)        54         5 0.900      1.508        2.541  0.860   0.966      1.047       1.952               -14.958      2.989
+right ankle                                                               all segments        81         6 0.907      1.851        0.240  0.834   0.971      1.362       2.263                -6.379      5.216
+right ankle                                                                deep stance        31         5 0.940      2.080        0.073  0.739   0.994      1.160       2.361                -6.379      4.936
+right ankle                                                             other segments        50         3 0.863      1.095       -0.032    NaN     NaN        NaN         NaN                -3.654      5.216
+right ankle                                        all segments, session means removed        81         6 0.867      1.280          NaN  0.730   0.946      0.896       1.797                -6.379      5.216
+right ankle                                       session means, one point per session        81         6 0.997      2.428        1.039    NaN     NaN        NaN         NaN                -6.379      5.216
+right ankle                                                                  session 3        22         1 0.978      1.251        0.722    NaN     NaN        NaN         NaN                -3.654      5.216
+right ankle                                                                  session 4         2         1   NaN        NaN          NaN    NaN     NaN        NaN         NaN                 4.878      4.936
+right ankle                                                                  session 5         7         1 0.808      1.249       -3.727    NaN     NaN        NaN         NaN                -6.379     -1.733
+right ankle                                                                  session 6        19         1 0.771      1.069       -2.552    NaN     NaN        NaN         NaN                -4.220      0.228
+right ankle                                                                  session 7        13         1 0.976      2.216        0.513    NaN     NaN        NaN         NaN                -5.320      0.363
+right ankle                                                                  session 8        18         1 0.687      0.660       -1.075    NaN     NaN        NaN         NaN                -3.172      0.625
+right ankle                          other division: deep by the angle over all frames        27         4 0.950      2.097        0.157  0.821   1.000      1.341       2.405                -6.379      4.936
+right ankle             other division: the remaining segments (angle over all frames)        54         5 0.818      1.205       -0.101  0.645   0.942      0.801       2.587                -3.654      5.216
+right ankle                             other division: left-ankle motor above 80 degC        27         3 0.869      1.483       -1.876    NaN     NaN        NaN         NaN                -6.379      0.228
+right ankle other division: the remaining segments (no left-ankle motor above 80 degC)        54         5 0.888      1.650        0.604  0.676   0.987      0.954       2.508                -3.654      5.216
+
+the same intervals over all possible resamples of the sessions (no seed):
+      ankle                                                                     subset  r low  r high  slope low  slope high
+ left ankle                                                               all segments  0.892   0.976      1.436       2.283
+ left ankle                                                                deep stance  0.241   0.956      0.649       2.761
+ left ankle                                        all segments, session means removed  0.428   0.929      0.876       1.670
+ left ankle                          other division: deep by the angle over all frames -0.359   0.995     -1.589       2.379
+ left ankle             other division: the remaining segments (angle over all frames)  0.859   0.969      1.252       2.204
+ left ankle other division: the remaining segments (no left-ankle motor above 80 degC)  0.863   0.971      1.047       1.956
+right ankle                                                               all segments  0.829   0.967      1.362       2.232
+right ankle                                                                deep stance  0.749   0.994      1.160       2.366
+right ankle                                        all segments, session means removed  0.732   0.944      0.910       1.732
+right ankle                          other division: deep by the angle over all frames  0.817   1.000      1.266       2.405
+right ankle             other division: the remaining segments (angle over all frames)  0.648   0.944      0.801       2.705
+right ankle other division: the remaining segments (no left-ankle motor above 80 degC)  0.684   0.990      0.954       2.559
+
+sign of the predicted loss difference (motor 1 minus motor 2) and of the temperature difference, number of segments:
+      ankle         subset  predicted > 0  of these temperature diff. > 0  predicted < 0  of these temperature diff. < 0
+ left ankle   all segments              3                               2             78                              57
+ left ankle    deep stance              0                               0             31                              31
+ left ankle other segments              3                               2             47                              26
+right ankle   all segments             13                               8             68                              66
+right ankle    deep stance              3                               2             28                              28
+right ankle other segments             10                               6             40                              38
+
+temperature difference on the predicted loss difference and the total loss of the ankle (two regressors):
+      ankle                              subset  slope alone K/W  slope with total loss K/W  coefficient of total loss K/W  r(predicted difference, total loss)
+ left ankle                        all segments            2.122                      2.009                         -0.104                               -0.982
+ left ankle all segments, session means removed            1.426                      1.707                          0.264                               -0.930
+right ankle                        all segments            1.851                      1.721                         -0.091                               -0.676
+right ankle all segments, session means removed            1.280                      1.284                          0.003                               -0.746
+
+======================================================================================================================================================
+B. Sign of the product term for the motor reported under the pitch index, one sign for each mechanism
+======================================================================================================================================================
+  left ankle
+     sign of the product term for the motor under the pitch index, from all segments of the comparison: 1  (n = 81)
+     quantity compared: difference between the two motors (pitch index minus roll index) of the mean temperatures of the segment  (n = 81)
+     slope of that difference against the unsigned product term (its sign is the sign chosen): 4.245 K/W  (n = 81)  [sessions resampled: 2.89 to 4.56; all possible resamples: 2.87 to 4.57]
+     correlation of that difference with the unsigned product term: 0.9684  (n = 81)
+     sign stored with the data of Figure 6 (constant PITCH_SIGN of 36_figure6_temperature.py): 1
+     sessions with at least 3 segments: 5
+     of these, sessions whose own slope has the same sign: 5
+     sign from the heating rates alone (slope of the difference of the heating rates against the unsigned product term): -1  (n = 81)
+     correlation of the difference of the heating rates with the predicted loss difference: -0.4007  (n = 81)
+     sign from the heating rates with the temperature difference of the two motors as second regressor (cooling term of Eq. (5)): 1  (n = 81)
+     difference of the heating rates on the predicted loss difference and the temperature difference: coefficient of the predicted loss difference: 0.03865 K/J  (n = 81)  [sessions resampled: 0.0217 to 0.051; all possible resamples: 0.0211 to 0.0503]
+     difference of the heating rates on the predicted loss difference and the temperature difference: cooling coefficient (minus the coefficient of the temperature difference): 0.02227 1/s  (n = 81)  [sessions resampled: 0.0124 to 0.0294; all possible resamples: 0.0124 to 0.0278]
+     difference of the heating rates on the predicted loss difference and the temperature difference: ratio of the two coefficients (temperature difference per watt at equilibrium): 1.735 K/W  (n = 81)  [sessions resampled: 1.51 to 1.86; all possible resamples: 1.52 to 1.84]
+     difference of the heating rates on the predicted loss difference and the temperature difference: R2: 0.4811  (n = 81)
+     change of the reported temperature between the first and the last 20 frames of a segment, motor under the pitch index: mean of the absolute values: 0.9049 K  (n = 81)
+     change of the reported temperature between the first and the last 20 frames of a segment, motor under the pitch index: largest absolute value: 4.05 K  (n = 81)
+     change of the reported temperature between the first and the last 20 frames of a segment, motor under the roll index: mean of the absolute values: 4.445 K  (n = 81)
+     change of the reported temperature between the first and the last 20 frames of a segment, motor under the roll index: largest absolute value: 11.95 K  (n = 81)
+     mean pitch torque, all 81 segments: 6.976 N m  (n = 81)
+     mean roll torque, all 81 segments: -3.275 N m  (n = 81)
+     segments with a negative mean roll torque, all 81 segments: 81  (n = 81)
+     mean roll angle, all 81 segments: 3.522 deg  (n = 81)
+     segments in which the relations of Section 2.4 give the larger loss to the motor under the roll index, all 81 segments: 78  (n = 81)
+     segments in which the motor under the roll index is the hotter one, all 81 segments: 58  (n = 81)
+     mean pitch torque, deep stance: 13.88 N m  (n = 31)
+     mean roll torque, deep stance: -3.919 N m  (n = 31)
+     segments with a negative mean roll torque, deep stance: 31  (n = 31)
+     mean roll angle, deep stance: 4.331 deg  (n = 31)
+     segments in which the relations of Section 2.4 give the larger loss to the motor under the roll index, deep stance: 31  (n = 31)
+     segments in which the motor under the roll index is the hotter one, deep stance: 31  (n = 31)
+  right ankle
+     sign of the product term for the motor under the pitch index, from all segments of the comparison: -1  (n = 81)
+     quantity compared: difference between the two motors (pitch index minus roll index) of the mean temperatures of the segment  (n = 81)
+     slope of that difference against the unsigned product term (its sign is the sign chosen): -3.702 K/W  (n = 81)  [sessions resampled: -4.53 to -2.72; all possible resamples: -4.46 to -2.72]
+     correlation of that difference with the unsigned product term: -0.9072  (n = 81)
+     sign stored with the data of Figure 6 (constant PITCH_SIGN of 36_figure6_temperature.py): -1
+     sessions with at least 3 segments: 5
+     of these, sessions whose own slope has the same sign: 5
+     sign from the heating rates alone (slope of the difference of the heating rates against the unsigned product term): -1  (n = 81)
+     correlation of the difference of the heating rates with the predicted loss difference: 0.183  (n = 81)
+     sign from the heating rates with the temperature difference of the two motors as second regressor (cooling term of Eq. (5)): -1  (n = 81)
+     difference of the heating rates on the predicted loss difference and the temperature difference: coefficient of the predicted loss difference: 0.06618 K/J  (n = 81)  [sessions resampled: 0.0216 to 0.0904; all possible resamples: 0.0217 to 0.0908]
+     difference of the heating rates on the predicted loss difference and the temperature difference: cooling coefficient (minus the coefficient of the temperature difference): 0.03093 1/s  (n = 81)  [sessions resampled: 0.00735 to 0.0486; all possible resamples: 0.00758 to 0.0488]
+     difference of the heating rates on the predicted loss difference and the temperature difference: ratio of the two coefficients (temperature difference per watt at equilibrium): 2.14 K/W  (n = 81)  [sessions resampled: 1.53 to 3.75; all possible resamples: 1.53 to 3.52]
+     difference of the heating rates on the predicted loss difference and the temperature difference: R2: 0.3296  (n = 81)
+     change of the reported temperature between the first and the last 20 frames of a segment, motor under the pitch index: mean of the absolute values: 1.062 K  (n = 81)
+     change of the reported temperature between the first and the last 20 frames of a segment, motor under the pitch index: largest absolute value: 4.8 K  (n = 81)
+     change of the reported temperature between the first and the last 20 frames of a segment, motor under the roll index: mean of the absolute values: 3.214 K  (n = 81)
+     change of the reported temperature between the first and the last 20 frames of a segment, motor under the roll index: largest absolute value: 12.45 K  (n = 81)
+     mean pitch torque, all 81 segments: 5.084 N m  (n = 81)
+     mean roll torque, all 81 segments: 0.9425 N m  (n = 81)
+     segments with a negative mean roll torque, all 81 segments: 4  (n = 81)
+     mean roll angle, all 81 segments: -2.487 deg  (n = 81)
+     segments in which the relations of Section 2.4 give the larger loss to the motor under the roll index, all 81 segments: 68  (n = 81)
+     segments in which the motor under the roll index is the hotter one, all 81 segments: 70  (n = 81)
+     mean pitch torque, deep stance: 11.34 N m  (n = 31)
+     mean roll torque, deep stance: 0.6067 N m  (n = 31)
+     segments with a negative mean roll torque, deep stance: 3  (n = 31)
+     mean roll angle, deep stance: -1.253 deg  (n = 31)
+     segments in which the relations of Section 2.4 give the larger loss to the motor under the roll index, deep stance: 28  (n = 31)
+     segments in which the motor under the roll index is the hotter one, deep stance: 29  (n = 31)
+  waist
+     sign of the product term for the motor under the pitch index, from all segments of the comparison: 1  (n = 109)
+     quantity compared: difference between the two motors (pitch index minus roll index) of the heating rates  (n = 109)
+     slope of that difference against the unsigned product term (its sign is the sign chosen): 0.1355 K/J  (n = 109)  [sessions resampled: 0.0754 to 0.165; all possible resamples: 0.0746 to 0.166]
+     correlation of that difference with the unsigned product term: 0.8884  (n = 109)
+     sign stored with the data of Figure 6 (constant PITCH_SIGN of 36_figure6_temperature.py): 1
+     sessions with at least 3 segments: 8
+     of these, sessions whose own slope has the same sign: 8
+     sign from the mean temperatures of the segment (slope of the temperature difference against the unsigned product term): 1  (n = 109)
+     correlation of the temperature difference with the unsigned product term: 0.7445  (n = 109)
+  left and right ankle
+     correlation between the pitch angles of the left and the right ankle inside the segments (segment means removed), robot B, segments without locomotion: 0.9302  (n = 23026)
+     correlation between the roll angles of the left and the right ankle inside the segments (segment means removed), robot B, segments without locomotion: 0.4983  (n = 23026)
+     correlation between the pitch angles of the left and the right ankle inside the segments (segment means removed), robot B, locomotion segments: 0.08066  (n = 4674)
+     correlation between the roll angles of the left and the right ankle inside the segments (segment means removed), robot B, locomotion segments: 0.5925  (n = 4674)
+     roll axes of the two ankles point the same way (1 = yes: the roll angles move together inside the segments): 1
+     mean roll angles of the two ankles have opposite signs (1 = yes): 1
+     mean roll torques of the two ankles have opposite signs (1 = yes): 1
+     product of the signs chosen for the left and the right ankle (-1 = opposite signs): -1
+     the two signs are mirror images of each other (1 = yes; with roll axes pointing the same way a mirror-image load has the opposite roll torque, so the signs must be opposite): 1
+  slope of each session on its own (sign times slope; positive = same sign as chosen):
+     left ankle   session 3: +2.38, session 5: +3.36, session 6: +1.7, session 7: +3.39, session 8: +1.67  K/W
+     right ankle  session 3: +2.5, session 5: +2.5, session 6: +2.14, session 7: +4.43, session 8: +1.32  K/W
+     waist        session 1: +0.169, session 2: +0.0877, session 3: +0.11, session 5: +0.115, session 6: +0.0249, session 7: +0.129, session 8: +0.0696, session 9: +0.125  K/J
+
+======================================================================================================================================================
+C. Ankle torques and modelled losses by stance (W; losses with k_j = 1)
+======================================================================================================================================================
+motor 1 = reported under the pitch index, motor 2 = under the roll index; means over the segments of the per-segment means
+                                                                segment set                    frames       ankle  n  pitch N m  roll N m  total W  motor 1 W  motor 2 W  equal split W  difference W  T motor 1 degC  T motor 2 degC
+                   segments of Figure 6c, deep stance (rule of Section 3.6) all frames of the segment  left ankle 31      13.88     -3.92    20.58       2.26      18.32          10.29        -16.05           55.20           86.55
+                   segments of Figure 6c, deep stance (rule of Section 3.6) all frames of the segment right ankle 31      11.34      0.61    11.58       4.59       6.99           5.79         -2.40           55.65           60.56
+                segments of Figure 6c, other segments (rule of Section 3.6) all frames of the segment  left ankle 50       2.70     -2.88     5.59       1.49       4.10           2.79         -2.61           48.21           49.23
+                segments of Figure 6c, other segments (rule of Section 3.6) all frames of the segment right ankle 50       1.21      1.15     4.62       1.84       2.78           2.31         -0.95           47.84           48.90
+                   segments of Figure 6c, deep stance (rule of Section 3.6)      standing frames only  left ankle 31      13.65     -3.89    19.90       2.08      17.82           9.95        -15.74           55.12           86.25
+                   segments of Figure 6c, deep stance (rule of Section 3.6)      standing frames only right ankle 31      10.64      0.54    10.28       4.18       6.10           5.14         -1.92           55.61           60.39
+                segments of Figure 6c, other segments (rule of Section 3.6)      standing frames only  left ankle 50      -0.79     -2.75     2.64       1.58       1.05           1.32          0.53           48.23           48.16
+                segments of Figure 6c, other segments (rule of Section 3.6)      standing frames only right ankle 50      -3.42      1.00     1.75       1.38       0.37           0.87          1.01           47.73           47.94
+   segments of Figure 6c, other division: deep by the angle over all frames all frames of the segment  left ankle 27      14.24     -3.95    21.23       2.34      18.89          10.61        -16.54           55.63           87.94
+   segments of Figure 6c, other division: deep by the angle over all frames all frames of the segment right ankle 27      11.69      0.55    11.90       4.75       7.15           5.95         -2.40           56.15           61.03
+      segments of Figure 6c, other division: left-ankle motor above 80 degC all frames of the segment  left ankle 27      14.05     -4.07    21.17       2.17      19.00          10.58        -16.83           55.65           88.91
+      segments of Figure 6c, other division: left-ankle motor above 80 degC all frames of the segment right ankle 27      11.78      0.72    12.07       4.59       7.48           6.04         -2.90           55.57           61.74
+                                                 segments of Figure 6c, all all frames of the segment  left ankle 81       6.98     -3.28    11.33       1.79       9.54           5.66         -7.75           50.89           63.51
+                                                 segments of Figure 6c, all all frames of the segment right ankle 81       5.08      0.94     7.28       2.89       4.39           3.64         -1.50           50.83           53.37
+   all segments of robot B with a standing phase, deep stance (Section 3.6)      standing frames only  left ankle 43      13.83     -3.74    19.87       2.37      17.51           9.94        -15.14           55.95           85.27
+   all segments of robot B with a standing phase, deep stance (Section 3.6)      standing frames only right ankle 43      11.18      0.69    11.11       4.29       6.82           5.55         -2.53           56.89           62.47
+all segments of robot B with a standing phase, shallow stance (Section 3.6)      standing frames only  left ankle 59       0.06     -2.69     2.89       1.37       1.52           1.44         -0.16           48.60           49.67
+all segments of robot B with a standing phase, shallow stance (Section 3.6)      standing frames only right ankle 59      -2.63      0.80     1.69       1.24       0.44           0.84          0.80           47.55           47.69
+deep stance (rule of Section 3.6), all frames, left | right ankle:
+   pitch angle -16.0 | -10.8 deg; roll angle 4.3 | -1.3 deg; pitch torque 13.9 | 11.3 N m; roll torque -3.92 | 0.61 N m; total loss 20.6 | 11.6 W
+   loss difference between the two motors -16.1 | -2.4 W; temperature difference -31.4 | -4.9 K
+   temperature difference per watt of predicted loss difference 1.95 | 2.05 K/W; per watt of total loss of the ankle -1.52 | -0.42 K/W
+
+======================================================================================================================================================
+D. Waist motors: heating rate on the modelled loss, Eq. (5), with the product term added with a free coefficient
+======================================================================================================================================================
+segments: 109 from 9 sessions; sign of the product term for the motor under the pitch index: +1
+                                               subset  segments  sessions  sd product term W  largest equal split W  a equal split K/J  R2 equal split  a with term K/J  term / predicted  R2 with term  difference slope K/J  difference r
+                                         all segments       109         9              0.770                 11.095              0.062           0.783            0.067             1.075         0.911                 0.068         0.888
+                  all segments, session means removed       109         9              0.770                 11.095              0.059           0.757            0.070             1.019         0.909                 0.069         0.899
+all segments, means removed per session and per motor       109         9              0.770                 11.095              0.060           0.767            0.073             1.046         0.917                 0.069         0.899
+          without the two segments of the four points       107         9              0.590                  8.651              0.065           0.838            0.067             0.792         0.896                 0.050         0.806
+   without session 1 (the session of the four points)       101         8              0.538                  7.949              0.064           0.870            0.065             0.742         0.918                 0.046         0.812
+                                            session 1         8         1              2.225                 11.095              0.043           0.650            0.091             1.113         0.938                 0.084         0.966
+                                            session 2        11         1              0.163                  1.558              0.008           0.073            0.029             2.636         0.345                 0.044         0.333
+                                            session 3        22         1              0.789                  7.949              0.068           0.848            0.073             0.722         0.936                 0.055         0.901
+                                            session 4         2         1              0.004                  0.083                NaN             NaN              NaN               NaN           NaN                   NaN           NaN
+                                            session 5         7         1              0.459                  6.165              0.061           0.935            0.059             1.016         0.986                 0.058         0.903
+                                            session 6        19         1              0.198                  4.358              0.066           0.953            0.066             0.132         0.953                 0.012         0.200
+                                            session 7        13         1              0.279                  5.134              0.070           0.919            0.071             0.863         0.945                 0.065         0.715
+                                            session 8        18         1              0.690                  7.477              0.054           0.913            0.058             0.685         0.964                 0.035         0.790
+                                            session 9         9         1              0.249                  1.257              0.037           0.123            0.036             1.730         0.601                 0.062         0.938
+
+95% intervals with whole sessions resampled (500 resamples, seed 7 | all possible resamples):
+  all segments
+     heating coefficient, equal split (K/J)             0.055 to 0.068 | 0.053 to 0.068
+     R2, equal split                                    0.716 to 0.894 | 0.704 to 0.896
+     heating coefficient with the product term (K/J)    0.060 to 0.075 | 0.061 to 0.075
+     product term relative to the predicted size        0.662 to 1.287 | 0.654 to 1.293
+     R2 with the product term                           0.902 to 0.940 | 0.902 to 0.939
+     slope of the heating-rate difference (K/J)         0.038 to 0.082 | 0.037 to 0.083
+  all segments, session means removed
+     heating coefficient, equal split (K/J)             0.051 to 0.068 | 0.050 to 0.068
+     R2, equal split                                    0.673 to 0.907 | 0.665 to 0.907
+     heating coefficient with the product term (K/J)    0.061 to 0.079 | 0.061 to 0.080
+     product term relative to the predicted size        0.653 to 1.168 | 0.652 to 1.172
+     R2 with the product term                           0.896 to 0.943 | 0.896 to 0.944
+     slope of the heating-rate difference (K/J)         0.038 to 0.082 | 0.037 to 0.083
+  all segments, means removed per session and per motor
+     heating coefficient, equal split (K/J)             0.052 to 0.068 | 0.051 to 0.068
+     R2, equal split                                    0.678 to 0.912 | 0.669 to 0.913
+     heating coefficient with the product term (K/J)    0.062 to 0.084 | 0.062 to 0.085
+     product term relative to the predicted size        0.673 to 1.130 | 0.667 to 1.138
+     R2 with the product term                           0.904 to 0.944 | 0.904 to 0.945
+     slope of the heating-rate difference (K/J)         0.038 to 0.082 | 0.037 to 0.083
+  without the two segments of the four points
+     heating coefficient, equal split (K/J)             0.060 to 0.073 | 0.060 to 0.073
+     R2, equal split                                    0.798 to 0.894 | 0.792 to 0.896
+     heating coefficient with the product term (K/J)    0.060 to 0.075 | 0.060 to 0.074
+     product term relative to the predicted size        0.662 to 0.886 | 0.654 to 0.920
+     R2 with the product term                           0.859 to 0.940 | 0.855 to 0.939
+     slope of the heating-rate difference (K/J)         0.038 to 0.061 | 0.037 to 0.062
+  without session 1 (the session of the four points)
+     heating coefficient, equal split (K/J)             0.057 to 0.069 | 0.058 to 0.070
+     R2, equal split                                    0.855 to 0.913 | 0.854 to 0.914
+     heating coefficient with the product term (K/J)    0.058 to 0.070 | 0.059 to 0.070
+     product term relative to the predicted size        0.622 to 0.784 | 0.592 to 0.790
+     R2 with the product term                           0.900 to 0.949 | 0.896 to 0.947
+     slope of the heating-rate difference (K/J)         0.036 to 0.054 | 0.035 to 0.054
+
+the four points (both motors of the two segments with the largest equal-split loss) and the next segment:
+ one_of_the_four_points  segment_no segment robot  session action                       motor  heating_rate_K_per_s  loss_equal_split_W  signed_product_term_W  loss_single_motor_W  heating_rate_fitted_equal_split_K_per_s  heating_rate_fitted_with_product_term_K_per_s
+                      1           3   heart     A        1  heart motor under the pitch index                 0.745              11.095                  1.829               12.924                                    0.611                                          0.724
+                      1           3   heart     A        1  heart  motor under the roll index                 0.476              11.095                 -1.829                9.266                                    0.623                                          0.491
+                      1           5    xray     A        1   xray motor under the pitch index                 1.131              11.036                  5.082               16.118                                    0.594                                          0.921
+                      1           5    xray     A        1   xray  motor under the roll index                 0.189              11.036                 -5.082                5.954                                    0.623                                          0.264
+                      0           7  reject     A        1 reject motor under the pitch index                 0.370               8.651                 -1.258                7.392                                    0.470                                          0.365
+                      0           7  reject     A        1 reject  motor under the roll index                 0.632               8.651                  1.258                9.909                                    0.466                                          0.536
+four points: heating rate 0.19 to 1.13 K/s, equal-split loss 11.0 to 11.1 W, single-motor loss 6.0 to 16.1 W; robot A, session 1
+
+======================================================================================================================================================
+E. Linkage ratios of Section 3.1 with the arm coefficient referred to the temperature of the motors of the parallel mechanism
+======================================================================================================================================================
+rows of the fit: 5840 (fresh BMS samples outside the damping state); temperature coefficient of copper of the model: 0.0039 per K
+alpha = sqrt(b / (2 b_arm)); 'at T pair': b_arm multiplied by 1 + alpha_Cu (T pair - T arm); temperatures weighted with the squared torque over the rows of the fit
+  proposed model (temperature factor k_j); temperature at the start of the segment, the reference of k_j
+coefficient      b  T pair degC  T arm degC  difference K  b_arm change %  alpha  alpha at T pair  alpha change %  torque ratio  torque ratio at T pair  difference, all frames K
+ankle pitch 0.0786      59.7505     45.9409       13.8096          5.3858 0.3482           0.3391         -2.5888        1.4362                  1.4743                   13.9087
+ ankle roll 0.2712      58.5536     45.9409       12.6128          4.9190 0.6467           0.6314         -2.3723        0.7731                  0.7919                   12.6353
+waist pitch 0.0856      44.9397     45.9409       -1.0012         -0.3905 0.3633           0.3640          0.1958        1.3763                  1.3736                   -0.9997
+ waist roll 0.2321      44.6162     45.9409       -1.3246         -0.5166 0.5983           0.5998          0.2593        0.8357                  0.8336                   -1.2954
+  without the temperature factor (k_j = 1); temperature of the frame
+coefficient      b  T pair degC  T arm degC  difference K  b_arm change %  alpha  alpha at T pair  alpha change %  torque ratio  torque ratio at T pair  difference, all frames K
+ankle pitch 0.0787      60.9012     50.1673       10.7339          4.1862 0.3475           0.3404         -2.0296        1.4390                  1.4688                   10.8174
+ ankle roll 0.2677      59.1231     50.1673        8.9558          3.4928 0.6408           0.6299         -1.7019        0.7802                  0.7938                    8.9697
+waist pitch 0.0882      49.6140     50.1673       -0.5533         -0.2158 0.3679           0.3683          0.1081        1.3591                  1.3576                   -0.5362
+ waist roll 0.2425      45.6775     50.1673       -4.4898         -1.7510 0.6100           0.6154          0.8872        0.8197                  0.8125                   -4.3986
+
+written to analysis/: pair_checks_ankle_temperature.csv, pair_checks_ankle_segments.csv, pair_checks_product_sign.csv, pair_checks_deep_stance_loads.csv, pair_checks_waist_heating.csv, pair_checks_waist_four_points.csv, pair_checks_linkage_ratio_temperature.csv

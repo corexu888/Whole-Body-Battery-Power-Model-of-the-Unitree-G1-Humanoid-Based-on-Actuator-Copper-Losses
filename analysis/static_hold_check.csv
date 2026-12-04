@@ -1,0 +1,2 @@
+row,item,gesture,segments,net_power_measured_W_as_in_package,net_power_measured_W_table_S1,net_power_measured_W_flag_counted_after_arm_motion
+mean over segments,all gestures,all gestures,74,60.9488,60.9495,60.9488

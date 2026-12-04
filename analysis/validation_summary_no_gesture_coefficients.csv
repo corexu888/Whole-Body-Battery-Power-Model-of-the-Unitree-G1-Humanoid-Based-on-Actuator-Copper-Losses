@@ -1,0 +1,288 @@
+sensor_handling,structure,coefficient,value_fit_without_gestures,value_fit_on_all_data,bound_fit_without_gestures
+"Identified response, Eq. (1)","Proposed model, Eq. (2)",const,107.464469,105.804132,
+"Identified response, Eq. (1)","Proposed model, Eq. (2)",cu_N7520_14,0.019018,0.021997,
+"Identified response, Eq. (1)","Proposed model, Eq. (2)",cu_N7520_22,0.025293,0.026708,
+"Identified response, Eq. (1)","Proposed model, Eq. (2)",cu_ankle_pitch,0.073808,0.078599,
+"Identified response, Eq. (1)","Proposed model, Eq. (2)",cu_ankle_roll,0.224456,0.271231,
+"Identified response, Eq. (1)","Proposed model, Eq. (2)",cu_waist_roll,0.25733,0.232107,
+"Identified response, Eq. (1)","Proposed model, Eq. (2)",cu_waist_pitch,0.059721,0.085583,
+"Identified response, Eq. (1)","Proposed model, Eq. (2)",cu_N5020_arm,0.300911,0.324229,
+"Identified response, Eq. (1)","Proposed model, Eq. (2)",cu_W4010,0.0,0.772605,zero (lower bound)
+"Identified response, Eq. (1)","Proposed model, Eq. (2)",mech_pos,1.0,1.0,fixed
+"Identified response, Eq. (1)","Proposed model, Eq. (2)",mech_neg,0.430288,0.648514,
+"Identified response, Eq. (1)","Shared coefficients, no temperature factor",const,107.39319,105.6949,
+"Identified response, Eq. (1)","Shared coefficients, no temperature factor",cu_N7520_14,0.019218,0.023168,
+"Identified response, Eq. (1)","Shared coefficients, no temperature factor",cu_N7520_22,0.025382,0.026769,
+"Identified response, Eq. (1)","Shared coefficients, no temperature factor",cu_ankle_pitch,0.07397,0.07869,
+"Identified response, Eq. (1)","Shared coefficients, no temperature factor",cu_ankle_roll,0.223379,0.267671,
+"Identified response, Eq. (1)","Shared coefficients, no temperature factor",cu_waist_roll,0.257868,0.242524,
+"Identified response, Eq. (1)","Shared coefficients, no temperature factor",cu_waist_pitch,0.058864,0.08822,
+"Identified response, Eq. (1)","Shared coefficients, no temperature factor",cu_N5020_arm,0.308923,0.325908,
+"Identified response, Eq. (1)","Shared coefficients, no temperature factor",cu_W4010,0.0,0.872839,zero (lower bound)
+"Identified response, Eq. (1)","Shared coefficients, no temperature factor",mech_pos,1.0,1.0,fixed
+"Identified response, Eq. (1)","Shared coefficients, no temperature factor",mech_neg,0.429379,0.650766,
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",const,108.699595,106.526128,
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_hip_pitch,0.009358,0.011613,
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_hip_roll,0.024684,0.027249,
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_hip_yaw,0.0,0.000302,zero (lower bound)
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_knee,0.028509,0.026843,
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_ankle_pitch,0.075635,0.079348,
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_ankle_roll,0.206523,0.259138,
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_waist_yaw,1.091299,0.669404,
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_waist_roll,0.342266,0.272417,
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_waist_pitch,0.112598,0.10018,
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_shoulder_pitch,0.0,0.299909,zero (lower bound)
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_shoulder_roll,0.093754,0.251034,
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_shoulder_yaw,0.0,0.456298,zero (lower bound)
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_elbow,0.0,0.383033,zero (lower bound)
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_wrist_roll,0.0,0.0,zero (lower bound)
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_wrist_pitch,0.0,0.0,zero (lower bound)
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",cu_wrist_yaw,0.0,0.598597,zero (lower bound)
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",mech_pos,1.0,1.0,fixed
+"Identified response, Eq. (1)","One coefficient per joint type, no temperature factor",mech_neg,0.395339,0.617614,
+"Response re-identified without the gesture data, nine lags","Proposed model, Eq. (2)",const,106.360647,105.090343,
+"Response re-identified without the gesture data, nine lags","Proposed model, Eq. (2)",cu_N7520_14,0.024901,0.027173,
+"Response re-identified without the gesture data, nine lags","Proposed model, Eq. (2)",cu_N7520_22,0.026881,0.02754,
+"Response re-identified without the gesture data, nine lags","Proposed model, Eq. (2)",cu_ankle_pitch,0.074993,0.079814,
+"Response re-identified without the gesture data, nine lags","Proposed model, Eq. (2)",cu_ankle_roll,0.226899,0.261984,
+"Response re-identified without the gesture data, nine lags","Proposed model, Eq. (2)",cu_waist_roll,0.30862,0.276316,
+"Response re-identified without the gesture data, nine lags","Proposed model, Eq. (2)",cu_waist_pitch,0.054075,0.079085,
+"Response re-identified without the gesture data, nine lags","Proposed model, Eq. (2)",cu_N5020_arm,0.304368,0.335656,
+"Response re-identified without the gesture data, nine lags","Proposed model, Eq. (2)",cu_W4010,0.0,0.68049,zero (lower bound)
+"Response re-identified without the gesture data, nine lags","Proposed model, Eq. (2)",mech_pos,1.0,1.0,fixed
+"Response re-identified without the gesture data, nine lags","Proposed model, Eq. (2)",mech_neg,0.60252,0.757284,
+"Response re-identified without the gesture data, nine lags","Shared coefficients, no temperature factor",const,106.300241,104.979861,
+"Response re-identified without the gesture data, nine lags","Shared coefficients, no temperature factor",cu_N7520_14,0.025175,0.028546,
+"Response re-identified without the gesture data, nine lags","Shared coefficients, no temperature factor",cu_N7520_22,0.026966,0.027576,
+"Response re-identified without the gesture data, nine lags","Shared coefficients, no temperature factor",cu_ankle_pitch,0.075131,0.07991,
+"Response re-identified without the gesture data, nine lags","Shared coefficients, no temperature factor",cu_ankle_roll,0.225055,0.257819,
+"Response re-identified without the gesture data, nine lags","Shared coefficients, no temperature factor",cu_waist_roll,0.308733,0.287091,
+"Response re-identified without the gesture data, nine lags","Shared coefficients, no temperature factor",cu_waist_pitch,0.053033,0.081253,
+"Response re-identified without the gesture data, nine lags","Shared coefficients, no temperature factor",cu_N5020_arm,0.31283,0.338103,
+"Response re-identified without the gesture data, nine lags","Shared coefficients, no temperature factor",cu_W4010,0.0,0.776639,zero (lower bound)
+"Response re-identified without the gesture data, nine lags","Shared coefficients, no temperature factor",mech_pos,1.0,1.0,fixed
+"Response re-identified without the gesture data, nine lags","Shared coefficients, no temperature factor",mech_neg,0.600474,0.759095,
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",const,107.835554,105.95472,
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_hip_pitch,0.010127,0.015309,
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_hip_roll,0.027091,0.028095,
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_hip_yaw,0.002003,0.012044,
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_knee,0.029662,0.027781,
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_ankle_pitch,0.076463,0.080835,
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_ankle_roll,0.213574,0.239664,
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_waist_yaw,1.12472,0.64165,
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_waist_roll,0.397447,0.323074,
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_waist_pitch,0.121042,0.089525,
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_shoulder_pitch,0.0,0.353493,zero (lower bound)
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_shoulder_roll,0.072373,0.203652,
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_shoulder_yaw,0.0,0.437587,zero (lower bound)
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_elbow,0.0,0.382753,zero (lower bound)
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_wrist_roll,0.0,0.0,zero (lower bound)
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_wrist_pitch,0.0,0.0,zero (lower bound)
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",cu_wrist_yaw,0.0,0.569146,zero (lower bound)
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",mech_pos,1.0,1.0,fixed
+"Response re-identified without the gesture data, nine lags","One coefficient per joint type, no temperature factor",mech_neg,0.554174,0.727464,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Proposed model, Eq. (2)",const,106.709028,105.247481,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Proposed model, Eq. (2)",cu_N7520_14,0.020607,0.024653,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Proposed model, Eq. (2)",cu_N7520_22,0.027397,0.027644,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Proposed model, Eq. (2)",cu_ankle_pitch,0.07446,0.079703,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Proposed model, Eq. (2)",cu_ankle_roll,0.231478,0.26553,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Proposed model, Eq. (2)",cu_waist_roll,0.287657,0.259855,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Proposed model, Eq. (2)",cu_waist_pitch,0.05582,0.083393,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Proposed model, Eq. (2)",cu_N5020_arm,0.280805,0.326127,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Proposed model, Eq. (2)",cu_W4010,0.0,0.759891,zero (lower bound)
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Proposed model, Eq. (2)",mech_pos,1.0,1.0,fixed
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Proposed model, Eq. (2)",mech_neg,0.562548,0.724737,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Shared coefficients, no temperature factor",const,106.647,105.143168,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Shared coefficients, no temperature factor",cu_N7520_14,0.020869,0.025954,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Shared coefficients, no temperature factor",cu_N7520_22,0.027482,0.027696,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Shared coefficients, no temperature factor",cu_ankle_pitch,0.074602,0.079804,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Shared coefficients, no temperature factor",cu_ankle_roll,0.229897,0.261446,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Shared coefficients, no temperature factor",cu_waist_roll,0.287935,0.269957,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Shared coefficients, no temperature factor",cu_waist_pitch,0.054879,0.085891,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Shared coefficients, no temperature factor",cu_N5020_arm,0.289061,0.327719,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Shared coefficients, no temperature factor",cu_W4010,0.0,0.860862,zero (lower bound)
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Shared coefficients, no temperature factor",mech_pos,1.0,1.0,fixed
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","Shared coefficients, no temperature factor",mech_neg,0.560618,0.726325,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",const,108.086468,106.059967,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_hip_pitch,0.004771,0.011404,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_hip_roll,0.027098,0.027768,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_hip_yaw,0.0,0.010919,zero (lower bound)
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_knee,0.03047,0.027778,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_ankle_pitch,0.076432,0.080932,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_ankle_roll,0.214195,0.245223,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_waist_yaw,1.106784,0.620188,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_waist_roll,0.378607,0.298061,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_waist_pitch,0.116801,0.098999,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_shoulder_pitch,0.0,0.314576,zero (lower bound)
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_shoulder_roll,0.052275,0.220611,
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_shoulder_yaw,0.0,0.458178,zero (lower bound)
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_elbow,0.0,0.383729,zero (lower bound)
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_wrist_roll,0.0,0.0,zero (lower bound)
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_wrist_pitch,0.0,0.0,zero (lower bound)
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",cu_wrist_yaw,0.0,0.555575,zero (lower bound)
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",mech_pos,1.0,1.0,fixed
+"Response re-identified without the gesture data, 26 lags identified and lags 0 to 8 kept","One coefficient per joint type, no temperature factor",mech_neg,0.511432,0.685161,
+Boxcar over lags 1-6,"Proposed model, Eq. (2)",const,107.807173,106.08218,
+Boxcar over lags 1-6,"Proposed model, Eq. (2)",cu_N7520_14,0.008312,0.016613,
+Boxcar over lags 1-6,"Proposed model, Eq. (2)",cu_N7520_22,0.025398,0.027137,
+Boxcar over lags 1-6,"Proposed model, Eq. (2)",cu_ankle_pitch,0.072324,0.078289,
+Boxcar over lags 1-6,"Proposed model, Eq. (2)",cu_ankle_roll,0.216814,0.269603,
+Boxcar over lags 1-6,"Proposed model, Eq. (2)",cu_waist_roll,0.299419,0.220399,
+Boxcar over lags 1-6,"Proposed model, Eq. (2)",cu_waist_pitch,0.059216,0.093441,
+Boxcar over lags 1-6,"Proposed model, Eq. (2)",cu_N5020_arm,0.359137,0.311919,
+Boxcar over lags 1-6,"Proposed model, Eq. (2)",cu_W4010,0.0,0.883032,zero (lower bound)
+Boxcar over lags 1-6,"Proposed model, Eq. (2)",mech_pos,1.0,1.0,fixed
+Boxcar over lags 1-6,"Proposed model, Eq. (2)",mech_neg,0.414163,0.620763,
+Boxcar over lags 1-6,"Shared coefficients, no temperature factor",const,107.731547,105.984461,
+Boxcar over lags 1-6,"Shared coefficients, no temperature factor",cu_N7520_14,0.008483,0.017701,
+Boxcar over lags 1-6,"Shared coefficients, no temperature factor",cu_N7520_22,0.02546,0.027217,
+Boxcar over lags 1-6,"Shared coefficients, no temperature factor",cu_ankle_pitch,0.072484,0.078389,
+Boxcar over lags 1-6,"Shared coefficients, no temperature factor",cu_ankle_roll,0.216522,0.266105,
+Boxcar over lags 1-6,"Shared coefficients, no temperature factor",cu_waist_roll,0.299386,0.229497,
+Boxcar over lags 1-6,"Shared coefficients, no temperature factor",cu_waist_pitch,0.058581,0.09661,
+Boxcar over lags 1-6,"Shared coefficients, no temperature factor",cu_N5020_arm,0.368008,0.312218,
+Boxcar over lags 1-6,"Shared coefficients, no temperature factor",cu_W4010,0.0,0.991753,zero (lower bound)
+Boxcar over lags 1-6,"Shared coefficients, no temperature factor",mech_pos,1.0,1.0,fixed
+Boxcar over lags 1-6,"Shared coefficients, no temperature factor",mech_neg,0.413151,0.622359,
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",const,109.264727,106.856196,
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_hip_pitch,0.0,0.002774,zero (lower bound)
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_hip_roll,0.023642,0.025518,
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_hip_yaw,0.0,0.0,zero (lower bound)
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_knee,0.029145,0.027014,
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_ankle_pitch,0.075113,0.080014,
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_ankle_roll,0.185552,0.249296,
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_waist_yaw,1.201859,0.813047,
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_waist_roll,0.376684,0.262493,
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_waist_pitch,0.114826,0.118312,
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_shoulder_pitch,0.0,0.23426,zero (lower bound)
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_shoulder_roll,0.081968,0.274223,
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_shoulder_yaw,0.0,0.501541,zero (lower bound)
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_elbow,0.0,0.392122,zero (lower bound)
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_wrist_roll,0.0,0.0,zero (lower bound)
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_wrist_pitch,0.0,0.0,zero (lower bound)
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",cu_wrist_yaw,0.0,0.519861,zero (lower bound)
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",mech_pos,1.0,1.0,fixed
+Boxcar over lags 1-6,"One coefficient per joint type, no temperature factor",mech_neg,0.381515,0.57441,
+Pure delay of 4 frames,"Proposed model, Eq. (2)",const,121.748663,111.074451,
+Pure delay of 4 frames,"Proposed model, Eq. (2)",cu_N7520_14,0.0,0.0,zero (lower bound)
+Pure delay of 4 frames,"Proposed model, Eq. (2)",cu_N7520_22,0.024173,0.023766,
+Pure delay of 4 frames,"Proposed model, Eq. (2)",cu_ankle_pitch,0.036871,0.06335,
+Pure delay of 4 frames,"Proposed model, Eq. (2)",cu_ankle_roll,0.223817,0.319781,
+Pure delay of 4 frames,"Proposed model, Eq. (2)",cu_waist_roll,0.173046,0.0,
+Pure delay of 4 frames,"Proposed model, Eq. (2)",cu_waist_pitch,0.094705,0.113496,
+Pure delay of 4 frames,"Proposed model, Eq. (2)",cu_N5020_arm,0.025363,0.305223,
+Pure delay of 4 frames,"Proposed model, Eq. (2)",cu_W4010,0.0,0.75604,zero (lower bound)
+Pure delay of 4 frames,"Proposed model, Eq. (2)",mech_pos,1.0,1.0,fixed
+Pure delay of 4 frames,"Proposed model, Eq. (2)",mech_neg,0.589091,0.677061,
+Pure delay of 4 frames,"Shared coefficients, no temperature factor",const,121.693986,111.00501,
+Pure delay of 4 frames,"Shared coefficients, no temperature factor",cu_N7520_14,0.0,0.0,zero (lower bound)
+Pure delay of 4 frames,"Shared coefficients, no temperature factor",cu_N7520_22,0.02446,0.02409,
+Pure delay of 4 frames,"Shared coefficients, no temperature factor",cu_ankle_pitch,0.037053,0.063543,
+Pure delay of 4 frames,"Shared coefficients, no temperature factor",cu_ankle_roll,0.220886,0.315938,
+Pure delay of 4 frames,"Shared coefficients, no temperature factor",cu_waist_roll,0.173489,0.0,
+Pure delay of 4 frames,"Shared coefficients, no temperature factor",cu_waist_pitch,0.094361,0.118717,
+Pure delay of 4 frames,"Shared coefficients, no temperature factor",cu_N5020_arm,0.026446,0.302307,
+Pure delay of 4 frames,"Shared coefficients, no temperature factor",cu_W4010,0.0,0.881368,zero (lower bound)
+Pure delay of 4 frames,"Shared coefficients, no temperature factor",mech_pos,1.0,1.0,fixed
+Pure delay of 4 frames,"Shared coefficients, no temperature factor",mech_neg,0.592486,0.68102,
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",const,120.20464,112.311393,
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_hip_pitch,0.0,0.0,zero (lower bound)
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_hip_roll,0.027441,0.026708,
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_hip_yaw,0.0,0.0,zero (lower bound)
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_knee,0.005359,0.013938,
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_ankle_pitch,0.040148,0.064612,
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_ankle_roll,0.2924,0.318664,
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_waist_yaw,1.427828,1.369277,
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_waist_roll,0.013897,0.0,
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_waist_pitch,0.266597,0.119965,
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_shoulder_pitch,0.0,0.337032,zero (lower bound)
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_shoulder_roll,0.0,0.0,zero (lower bound)
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_shoulder_yaw,0.0,0.429875,zero (lower bound)
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_elbow,0.0,0.296424,zero (lower bound)
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_wrist_roll,0.0,0.005095,zero (lower bound)
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_wrist_pitch,0.0,0.0,zero (lower bound)
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",cu_wrist_yaw,0.0,0.490404,zero (lower bound)
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",mech_pos,1.0,1.0,fixed
+Pure delay of 4 frames,"One coefficient per joint type, no temperature factor",mech_neg,0.620507,0.680281,
+No alignment,"Proposed model, Eq. (2)",const,123.877606,113.726438,
+No alignment,"Proposed model, Eq. (2)",cu_N7520_14,0.0,0.0,zero (lower bound)
+No alignment,"Proposed model, Eq. (2)",cu_N7520_22,0.02475,0.023176,
+No alignment,"Proposed model, Eq. (2)",cu_ankle_pitch,0.026751,0.058892,
+No alignment,"Proposed model, Eq. (2)",cu_ankle_roll,0.082185,0.24127,
+No alignment,"Proposed model, Eq. (2)",cu_waist_roll,0.337784,0.0,
+No alignment,"Proposed model, Eq. (2)",cu_waist_pitch,0.0,0.14105,zero (lower bound)
+No alignment,"Proposed model, Eq. (2)",cu_N5020_arm,0.097944,0.189089,
+No alignment,"Proposed model, Eq. (2)",cu_W4010,0.0,1.760117,zero (lower bound)
+No alignment,"Proposed model, Eq. (2)",mech_pos,1.0,1.0,fixed
+No alignment,"Proposed model, Eq. (2)",mech_neg,0.559726,0.473003,
+No alignment,"Shared coefficients, no temperature factor",const,123.794302,113.709295,
+No alignment,"Shared coefficients, no temperature factor",cu_N7520_14,0.0,0.0,zero (lower bound)
+No alignment,"Shared coefficients, no temperature factor",cu_N7520_22,0.024914,0.023457,
+No alignment,"Shared coefficients, no temperature factor",cu_ankle_pitch,0.026889,0.059085,
+No alignment,"Shared coefficients, no temperature factor",cu_ankle_roll,0.083684,0.237902,
+No alignment,"Shared coefficients, no temperature factor",cu_waist_roll,0.336908,0.0,
+No alignment,"Shared coefficients, no temperature factor",cu_waist_pitch,0.0,0.148075,zero (lower bound)
+No alignment,"Shared coefficients, no temperature factor",cu_N5020_arm,0.103149,0.179505,
+No alignment,"Shared coefficients, no temperature factor",cu_W4010,0.0,1.921558,zero (lower bound)
+No alignment,"Shared coefficients, no temperature factor",mech_pos,1.0,1.0,fixed
+No alignment,"Shared coefficients, no temperature factor",mech_neg,0.562154,0.470818,
+No alignment,"One coefficient per joint type, no temperature factor",const,122.299844,113.859131,
+No alignment,"One coefficient per joint type, no temperature factor",cu_hip_pitch,0.0,0.0,zero (lower bound)
+No alignment,"One coefficient per joint type, no temperature factor",cu_hip_roll,0.028416,0.025391,
+No alignment,"One coefficient per joint type, no temperature factor",cu_hip_yaw,0.0,0.0,zero (lower bound)
+No alignment,"One coefficient per joint type, no temperature factor",cu_knee,0.012279,0.008734,
+No alignment,"One coefficient per joint type, no temperature factor",cu_ankle_pitch,0.026225,0.059343,
+No alignment,"One coefficient per joint type, no temperature factor",cu_ankle_roll,0.109313,0.259962,
+No alignment,"One coefficient per joint type, no temperature factor",cu_waist_yaw,1.08021,1.124538,
+No alignment,"One coefficient per joint type, no temperature factor",cu_waist_roll,0.257156,0.0,
+No alignment,"One coefficient per joint type, no temperature factor",cu_waist_pitch,0.108337,0.176794,
+No alignment,"One coefficient per joint type, no temperature factor",cu_shoulder_pitch,0.0,0.0,zero (lower bound)
+No alignment,"One coefficient per joint type, no temperature factor",cu_shoulder_roll,0.0,0.256423,zero (lower bound)
+No alignment,"One coefficient per joint type, no temperature factor",cu_shoulder_yaw,0.0,0.477516,zero (lower bound)
+No alignment,"One coefficient per joint type, no temperature factor",cu_elbow,0.0,0.319672,zero (lower bound)
+No alignment,"One coefficient per joint type, no temperature factor",cu_wrist_roll,0.0,0.0,zero (lower bound)
+No alignment,"One coefficient per joint type, no temperature factor",cu_wrist_pitch,0.0,0.0,zero (lower bound)
+No alignment,"One coefficient per joint type, no temperature factor",cu_wrist_yaw,22.566455,1.16644,
+No alignment,"One coefficient per joint type, no temperature factor",mech_pos,1.0,1.0,fixed
+No alignment,"One coefficient per joint type, no temperature factor",mech_neg,0.632123,0.511232,
+Fit on segment means,"Proposed model, Eq. (2)",const,102.939628,104.387772,
+Fit on segment means,"Proposed model, Eq. (2)",cu_N7520_14,0.01809,0.015343,
+Fit on segment means,"Proposed model, Eq. (2)",cu_N7520_22,0.034396,0.031091,
+Fit on segment means,"Proposed model, Eq. (2)",cu_ankle_pitch,0.083704,0.082681,
+Fit on segment means,"Proposed model, Eq. (2)",cu_ankle_roll,0.10248,0.252135,
+Fit on segment means,"Proposed model, Eq. (2)",cu_waist_roll,0.241104,0.144146,
+Fit on segment means,"Proposed model, Eq. (2)",cu_waist_pitch,0.011531,0.091412,
+Fit on segment means,"Proposed model, Eq. (2)",cu_N5020_arm,0.312579,0.341397,
+Fit on segment means,"Proposed model, Eq. (2)",cu_W4010,9.425413,0.72629,
+Fit on segment means,"Proposed model, Eq. (2)",mech_pos,1.0,1.0,fixed
+Fit on segment means,"Proposed model, Eq. (2)",mech_neg,1.0,0.840334,one (upper bound)
+Fit on segment means,"Shared coefficients, no temperature factor",const,102.86916,104.167218,
+Fit on segment means,"Shared coefficients, no temperature factor",cu_N7520_14,0.019205,0.015084,
+Fit on segment means,"Shared coefficients, no temperature factor",cu_N7520_22,0.034404,0.0308,
+Fit on segment means,"Shared coefficients, no temperature factor",cu_ankle_pitch,0.083644,0.082606,
+Fit on segment means,"Shared coefficients, no temperature factor",cu_ankle_roll,0.099894,0.255678,
+Fit on segment means,"Shared coefficients, no temperature factor",cu_waist_roll,0.235788,0.17032,
+Fit on segment means,"Shared coefficients, no temperature factor",cu_waist_pitch,0.010304,0.095011,
+Fit on segment means,"Shared coefficients, no temperature factor",cu_N5020_arm,0.317702,0.3485,
+Fit on segment means,"Shared coefficients, no temperature factor",cu_W4010,9.940995,0.796037,
+Fit on segment means,"Shared coefficients, no temperature factor",mech_pos,1.0,1.0,fixed
+Fit on segment means,"Shared coefficients, no temperature factor",mech_neg,1.0,0.803651,one (upper bound)
+Fit on segment means,"One coefficient per joint type, no temperature factor",const,104.839319,104.443079,
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_hip_pitch,0.0,0.0,zero (lower bound)
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_hip_roll,0.036423,0.037021,
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_hip_yaw,0.003134,0.015103,
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_knee,0.026176,0.03274,
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_ankle_pitch,0.081818,0.087036,
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_ankle_roll,0.273436,0.15662,
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_waist_yaw,1.254908,0.66976,
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_waist_roll,0.560029,0.203145,
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_waist_pitch,0.30644,0.093525,
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_shoulder_pitch,0.0,0.454284,zero (lower bound)
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_shoulder_roll,0.0,0.054492,zero (lower bound)
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_shoulder_yaw,0.0,0.330323,zero (lower bound)
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_elbow,0.0,0.421216,zero (lower bound)
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_wrist_roll,0.0,0.958765,zero (lower bound)
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_wrist_pitch,0.0,1.494474,zero (lower bound)
+Fit on segment means,"One coefficient per joint type, no temperature factor",cu_wrist_yaw,0.0,0.0,zero (lower bound)
+Fit on segment means,"One coefficient per joint type, no temperature factor",mech_pos,1.0,1.0,fixed
+Fit on segment means,"One coefficient per joint type, no temperature factor",mech_neg,1.0,1.0,one (upper bound)

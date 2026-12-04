@@ -1,0 +1,308 @@
+scope,quantity,value,unit,definition
+all days,segments,112,,segments (telemetry files)
+all days,frames,29781,,frames (lines of the telemetry files)
+all days,frame_intervals,29669,,number of intervals: interval between consecutive frames of a segment (time_unix)
+all days,frame_interval_mean,0.103619,s,"mean interval between consecutive frames of a segment (time_unix), gaps of the log included"
+all days,frame_interval_mean_below_limit,0.103343,s,mean of the intervals below 0.2 s; used to convert frames to seconds
+all days,frame_interval_median,0.102073,s,median interval between consecutive frames of a segment (time_unix)
+all days,frame_interval_p01,0.100716,s,1st percentile of the interval between consecutive frames of a segment (time_unix)
+all days,frame_interval_p05,0.100802,s,5th percentile of the interval between consecutive frames of a segment (time_unix)
+all days,frame_interval_p95,0.106905,s,95th percentile of the interval between consecutive frames of a segment (time_unix)
+all days,frame_interval_p99,0.107715,s,99th percentile of the interval between consecutive frames of a segment (time_unix)
+all days,frame_interval_min,0.0954,s,shortest interval between consecutive frames of a segment (time_unix)
+all days,frame_interval_max,2.71927,s,longest interval between consecutive frames of a segment (time_unix)
+all days,frame_intervals_at_or_above_limit,11,,intervals of 0.2 s or more (the alignment of g1power.bms_align accepts intervals below 0.2 s)
+all days,frame_intervals_at_or_above_limit_share,0.037076,%,share of the frame intervals of 0.2 s or more
+all days,frame_rate_from_mean_interval,9.65076,Hz,one over the mean frame interval
+all days,frame_rate_frames_per_second_of_telemetry,9.65076,Hz,number of frame intervals divided by the summed duration of the segments; the same as one over the mean frame interval
+all days,frame_rate_from_mean_interval_below_limit,9.67649,Hz,one over the mean of the frame intervals below 0.2 s: frame rate with the gaps of the log left out
+all days,lowstate_age_median,0.339031,ms,median of lowstate_age_seconds: age of the low-level state message of a frame at the time stamp of the frame
+all days,lowstate_age_p99,1.0746,ms,99th percentile of lowstate_age_seconds
+all days,lowstate_age_max,10.9844,ms,largest lowstate_age_seconds
+all days,time_stamp_identity_max_difference,0,ms,largest |time_unix - lowstate_timestamp - lowstate_age_seconds|: zero means that the age is the difference of the two time stamps
+all days,tick_counts_per_second,999.999,1/s,"increase of lowstate/tick per second of time_unix, over all frame intervals: the uptime counter counts milliseconds"
+all days,tick_increment_median,102,ms,median increase of lowstate/tick between consecutive frames
+all days,tick_odd_share,49.7868,%,share of the frames whose tick value is odd
+all days,bms_message_age_median,0.025066,s,median of bms_age_seconds: age of the BMS message of a frame
+all days,bms_message_age_max,0.05662,s,largest bms_age_seconds
+all days,mainboard_message_age_median,0.025043,s,median of mainboard_age_seconds
+all days,mainboard_message_age_max,0.056493,s,largest mainboard_age_seconds
+all days,frames_with_the_bms_message_of_the_frame_before,0,,"frame pairs in which time_unix - bms_age_seconds, the receive time of the BMS message, is the same within 1 ms: the frame repeats the message of the frame before"
+all days,bms_message_time_step_min,0.048508,s,smallest difference of the receive time of the BMS message between consecutive frames
+all days,bms_message_time_step_median,0.099885,s,median difference of the receive time of the BMS message between consecutive frames
+all days,bms_fresh_frames,6048,,frames with a fresh BMS reading
+all days,bms_fresh_intervals,5937,,number of intervals: time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+all days,bms_fresh_interval_mean,0.507794,s,mean time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+all days,bms_fresh_interval_median,0.516018,s,median time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+all days,bms_fresh_interval_p01,0.409843,s,"1st percentile, time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)"
+all days,bms_fresh_interval_p99,1.02948,s,"99th percentile, time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)"
+all days,bms_fresh_interval_share_shorter_than_4_frames,0.168435,%,"share of these intervals that are shorter than 4 frames, the shorter of the two regular lengths (the two most frequent lengths over all segments)"
+all days,bms_fresh_interval_share_4_frames,16.7256,%,share of these intervals that are 4 frames long
+all days,bms_fresh_interval_share_5_frames,81.2868,%,share of these intervals that are 5 frames long
+all days,bms_fresh_interval_share_longer_than_5_frames,1.8191,%,"share of these intervals that are longer than 5 frames, the longer of the two regular lengths; with the three shares before it this adds up to 100%"
+all days,bms_fresh_interval_share_7_frames_or_more,1.46539,%,"share of these intervals that are 7 frames long or longer, at least two frames more than the longer regular length; part of the share longer than 5 frames"
+all days,bms_voltage_only_updates,90,,frames in which bms/voltage_raw[0] or [1] differs from the preceding frame and bms/current_raw does not: a BMS update that repeats the raw current and is not counted as fresh
+all days,bms_updates_repeating_all_raw_values,5,,"BMS updates that repeat current and both voltages, inferred from intervals between changes of any raw value that hold no gap of the log and are longer than 1.5 times the median interval"
+all days,bms_updates,6143,,"BMS updates recognised: fresh readings, voltage-only updates and updates that repeat all raw values"
+all days,bms_updates_repeating_the_current_share,1.54648,%,share of the BMS updates that repeat the previous raw current and are not counted as fresh
+all days,bms_update_interval_any_raw_value_mean,0.499821,s,"mean time between consecutive changes of any of the three raw BMS values (current, two voltages), intervals without a gap of the log"
+all days,bms_update_interval_any_raw_value_median,0.515989,s,median of the same intervals
+2026-08-04,segments,8,,segments (telemetry files)
+2026-08-04,frames,2044,,frames (lines of the telemetry files)
+2026-08-04,frame_intervals,2036,,number of intervals: interval between consecutive frames of a segment (time_unix)
+2026-08-04,frame_interval_mean,0.103656,s,"mean interval between consecutive frames of a segment (time_unix), gaps of the log included"
+2026-08-04,frame_interval_mean_below_limit,0.103274,s,mean of the intervals below 0.2 s; used to convert frames to seconds
+2026-08-04,frame_interval_median,0.101949,s,median interval between consecutive frames of a segment (time_unix)
+2026-08-04,frame_interval_p01,0.1007,s,1st percentile of the interval between consecutive frames of a segment (time_unix)
+2026-08-04,frame_interval_p05,0.100738,s,5th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-08-04,frame_interval_p95,0.106711,s,95th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-08-04,frame_interval_p99,0.107321,s,99th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-08-04,frame_interval_min,0.100353,s,shortest interval between consecutive frames of a segment (time_unix)
+2026-08-04,frame_interval_max,0.880871,s,longest interval between consecutive frames of a segment (time_unix)
+2026-08-04,frame_intervals_at_or_above_limit,1,,intervals of 0.2 s or more (the alignment of g1power.bms_align accepts intervals below 0.2 s)
+2026-08-04,frame_intervals_at_or_above_limit_share,0.049116,%,share of the frame intervals of 0.2 s or more
+2026-08-04,frame_rate_from_mean_interval,9.64726,Hz,one over the mean frame interval
+2026-08-04,frame_rate_frames_per_second_of_telemetry,9.64726,Hz,number of frame intervals divided by the summed duration of the segments; the same as one over the mean frame interval
+2026-08-04,frame_rate_from_mean_interval_below_limit,9.68294,Hz,one over the mean of the frame intervals below 0.2 s: frame rate with the gaps of the log left out
+2026-08-04,lowstate_age_median,0.353694,ms,median of lowstate_age_seconds: age of the low-level state message of a frame at the time stamp of the frame
+2026-08-04,lowstate_age_p99,1.11593,ms,99th percentile of lowstate_age_seconds
+2026-08-04,lowstate_age_max,2.37203,ms,largest lowstate_age_seconds
+2026-08-04,time_stamp_identity_max_difference,0,ms,largest |time_unix - lowstate_timestamp - lowstate_age_seconds|: zero means that the age is the difference of the two time stamps
+2026-08-04,tick_counts_per_second,1000,1/s,"increase of lowstate/tick per second of time_unix, over all frame intervals: the uptime counter counts milliseconds"
+2026-08-04,tick_increment_median,102,ms,median increase of lowstate/tick between consecutive frames
+2026-08-04,tick_odd_share,49.7065,%,share of the frames whose tick value is odd
+2026-08-04,bms_message_age_median,0.025192,s,median of bms_age_seconds: age of the BMS message of a frame
+2026-08-04,bms_message_age_max,0.05085,s,largest bms_age_seconds
+2026-08-04,mainboard_message_age_median,0.025398,s,median of mainboard_age_seconds
+2026-08-04,mainboard_message_age_max,0.050928,s,largest mainboard_age_seconds
+2026-08-04,frames_with_the_bms_message_of_the_frame_before,0,,"frame pairs in which time_unix - bms_age_seconds, the receive time of the BMS message, is the same within 1 ms: the frame repeats the message of the frame before"
+2026-08-04,bms_message_time_step_min,0.096195,s,smallest difference of the receive time of the BMS message between consecutive frames
+2026-08-04,bms_message_time_step_median,0.099875,s,median difference of the receive time of the BMS message between consecutive frames
+2026-08-04,bms_fresh_frames,415,,frames with a fresh BMS reading
+2026-08-04,bms_fresh_intervals,407,,number of intervals: time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-08-04,bms_fresh_interval_mean,0.50984,s,mean time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-08-04,bms_fresh_interval_median,0.51562,s,median time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-08-04,bms_fresh_interval_p01,0.410067,s,"1st percentile, time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)"
+2026-08-04,bms_fresh_interval_p99,1.03381,s,"99th percentile, time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)"
+2026-08-04,bms_fresh_interval_share_shorter_than_4_frames,0,%,"share of these intervals that are shorter than 4 frames, the shorter of the two regular lengths (the two most frequent lengths over all segments)"
+2026-08-04,bms_fresh_interval_share_4_frames,16.2162,%,share of these intervals that are 4 frames long
+2026-08-04,bms_fresh_interval_share_5_frames,82.0639,%,share of these intervals that are 5 frames long
+2026-08-04,bms_fresh_interval_share_longer_than_5_frames,1.7199,%,"share of these intervals that are longer than 5 frames, the longer of the two regular lengths; with the three shares before it this adds up to 100%"
+2026-08-04,bms_fresh_interval_share_7_frames_or_more,1.7199,%,"share of these intervals that are 7 frames long or longer, at least two frames more than the longer regular length; part of the share longer than 5 frames"
+2026-08-04,bms_voltage_only_updates,6,,frames in which bms/voltage_raw[0] or [1] differs from the preceding frame and bms/current_raw does not: a BMS update that repeats the raw current and is not counted as fresh
+2026-08-04,bms_updates_repeating_all_raw_values,1,,"BMS updates that repeat current and both voltages, inferred from intervals between changes of any raw value that hold no gap of the log and are longer than 1.5 times the median interval"
+2026-08-04,bms_updates,422,,"BMS updates recognised: fresh readings, voltage-only updates and updates that repeat all raw values"
+2026-08-04,bms_updates_repeating_the_current_share,1.65877,%,share of the BMS updates that repeat the previous raw current and are not counted as fresh
+2026-08-04,bms_update_interval_any_raw_value_mean,0.500522,s,"mean time between consecutive changes of any of the three raw BMS values (current, two voltages), intervals without a gap of the log"
+2026-08-04,bms_update_interval_any_raw_value_median,0.515593,s,median of the same intervals
+2026-11-06,segments,12,,segments (telemetry files)
+2026-11-06,frames,2509,,frames (lines of the telemetry files)
+2026-11-06,frame_intervals,2497,,number of intervals: interval between consecutive frames of a segment (time_unix)
+2026-11-06,frame_interval_mean,0.104992,s,"mean interval between consecutive frames of a segment (time_unix), gaps of the log included"
+2026-11-06,frame_interval_mean_below_limit,0.103302,s,mean of the intervals below 0.2 s; used to convert frames to seconds
+2026-11-06,frame_interval_median,0.102001,s,median interval between consecutive frames of a segment (time_unix)
+2026-11-06,frame_interval_p01,0.100734,s,1st percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-06,frame_interval_p05,0.100816,s,5th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-06,frame_interval_p95,0.106777,s,95th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-06,frame_interval_p99,0.107548,s,99th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-06,frame_interval_min,0.100661,s,shortest interval between consecutive frames of a segment (time_unix)
+2026-11-06,frame_interval_max,2.71927,s,longest interval between consecutive frames of a segment (time_unix)
+2026-11-06,frame_intervals_at_or_above_limit,4,,intervals of 0.2 s or more (the alignment of g1power.bms_align accepts intervals below 0.2 s)
+2026-11-06,frame_intervals_at_or_above_limit_share,0.160192,%,share of the frame intervals of 0.2 s or more
+2026-11-06,frame_rate_from_mean_interval,9.52458,Hz,one over the mean frame interval
+2026-11-06,frame_rate_frames_per_second_of_telemetry,9.52458,Hz,number of frame intervals divided by the summed duration of the segments; the same as one over the mean frame interval
+2026-11-06,frame_rate_from_mean_interval_below_limit,9.68037,Hz,one over the mean of the frame intervals below 0.2 s: frame rate with the gaps of the log left out
+2026-11-06,lowstate_age_median,0.315905,ms,median of lowstate_age_seconds: age of the low-level state message of a frame at the time stamp of the frame
+2026-11-06,lowstate_age_p99,1.04605,ms,99th percentile of lowstate_age_seconds
+2026-11-06,lowstate_age_max,2.81835,ms,largest lowstate_age_seconds
+2026-11-06,time_stamp_identity_max_difference,0,ms,largest |time_unix - lowstate_timestamp - lowstate_age_seconds|: zero means that the age is the difference of the two time stamps
+2026-11-06,tick_counts_per_second,1000,1/s,"increase of lowstate/tick per second of time_unix, over all frame intervals: the uptime counter counts milliseconds"
+2026-11-06,tick_increment_median,102,ms,median increase of lowstate/tick between consecutive frames
+2026-11-06,tick_odd_share,48.9039,%,share of the frames whose tick value is odd
+2026-11-06,bms_message_age_median,0.024886,s,median of bms_age_seconds: age of the BMS message of a frame
+2026-11-06,bms_message_age_max,0.05662,s,largest bms_age_seconds
+2026-11-06,mainboard_message_age_median,0.02485,s,median of mainboard_age_seconds
+2026-11-06,mainboard_message_age_max,0.056493,s,largest mainboard_age_seconds
+2026-11-06,frames_with_the_bms_message_of_the_frame_before,0,,"frame pairs in which time_unix - bms_age_seconds, the receive time of the BMS message, is the same within 1 ms: the frame repeats the message of the frame before"
+2026-11-06,bms_message_time_step_min,0.050258,s,smallest difference of the receive time of the BMS message between consecutive frames
+2026-11-06,bms_message_time_step_median,0.099882,s,median difference of the receive time of the BMS message between consecutive frames
+2026-11-06,bms_fresh_frames,510,,frames with a fresh BMS reading
+2026-11-06,bms_fresh_intervals,498,,number of intervals: time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-11-06,bms_fresh_interval_mean,0.513158,s,mean time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-11-06,bms_fresh_interval_median,0.516016,s,median time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-11-06,bms_fresh_interval_p01,0.408956,s,"1st percentile, time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)"
+2026-11-06,bms_fresh_interval_p99,1.02782,s,"99th percentile, time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)"
+2026-11-06,bms_fresh_interval_share_shorter_than_4_frames,0.803213,%,"share of these intervals that are shorter than 4 frames, the shorter of the two regular lengths (the two most frequent lengths over all segments)"
+2026-11-06,bms_fresh_interval_share_4_frames,16.4659,%,share of these intervals that are 4 frames long
+2026-11-06,bms_fresh_interval_share_5_frames,80.7229,%,share of these intervals that are 5 frames long
+2026-11-06,bms_fresh_interval_share_longer_than_5_frames,2.00803,%,"share of these intervals that are longer than 5 frames, the longer of the two regular lengths; with the three shares before it this adds up to 100%"
+2026-11-06,bms_fresh_interval_share_7_frames_or_more,1.60643,%,"share of these intervals that are 7 frames long or longer, at least two frames more than the longer regular length; part of the share longer than 5 frames"
+2026-11-06,bms_voltage_only_updates,8,,frames in which bms/voltage_raw[0] or [1] differs from the preceding frame and bms/current_raw does not: a BMS update that repeats the raw current and is not counted as fresh
+2026-11-06,bms_updates_repeating_all_raw_values,1,,"BMS updates that repeat current and both voltages, inferred from intervals between changes of any raw value that hold no gap of the log and are longer than 1.5 times the median interval"
+2026-11-06,bms_updates,519,,"BMS updates recognised: fresh readings, voltage-only updates and updates that repeat all raw values"
+2026-11-06,bms_updates_repeating_the_current_share,1.7341,%,share of the BMS updates that repeat the previous raw current and are not counted as fresh
+2026-11-06,bms_update_interval_any_raw_value_mean,0.499641,s,"mean time between consecutive changes of any of the three raw BMS values (current, two voltages), intervals without a gap of the log"
+2026-11-06,bms_update_interval_any_raw_value_median,0.515933,s,median of the same intervals
+2026-11-11,segments,24,,segments (telemetry files)
+2026-11-11,frames,6817,,frames (lines of the telemetry files)
+2026-11-11,frame_intervals,6793,,number of intervals: interval between consecutive frames of a segment (time_unix)
+2026-11-11,frame_interval_mean,0.103805,s,"mean interval between consecutive frames of a segment (time_unix), gaps of the log included"
+2026-11-11,frame_interval_mean_below_limit,0.103337,s,mean of the intervals below 0.2 s; used to convert frames to seconds
+2026-11-11,frame_interval_median,0.102086,s,median interval between consecutive frames of a segment (time_unix)
+2026-11-11,frame_interval_p01,0.100721,s,1st percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-11,frame_interval_p05,0.100809,s,5th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-11,frame_interval_p95,0.106898,s,95th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-11,frame_interval_p99,0.107808,s,99th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-11,frame_interval_min,0.09836,s,shortest interval between consecutive frames of a segment (time_unix)
+2026-11-11,frame_interval_max,0.956749,s,longest interval between consecutive frames of a segment (time_unix)
+2026-11-11,frame_intervals_at_or_above_limit,6,,intervals of 0.2 s or more (the alignment of g1power.bms_align accepts intervals below 0.2 s)
+2026-11-11,frame_intervals_at_or_above_limit_share,0.088326,%,share of the frame intervals of 0.2 s or more
+2026-11-11,frame_rate_from_mean_interval,9.63344,Hz,one over the mean frame interval
+2026-11-11,frame_rate_frames_per_second_of_telemetry,9.63344,Hz,number of frame intervals divided by the summed duration of the segments; the same as one over the mean frame interval
+2026-11-11,frame_rate_from_mean_interval_below_limit,9.67704,Hz,one over the mean of the frame intervals below 0.2 s: frame rate with the gaps of the log left out
+2026-11-11,lowstate_age_median,0.332117,ms,median of lowstate_age_seconds: age of the low-level state message of a frame at the time stamp of the frame
+2026-11-11,lowstate_age_p99,1.06204,ms,99th percentile of lowstate_age_seconds
+2026-11-11,lowstate_age_max,5.74088,ms,largest lowstate_age_seconds
+2026-11-11,time_stamp_identity_max_difference,0,ms,largest |time_unix - lowstate_timestamp - lowstate_age_seconds|: zero means that the age is the difference of the two time stamps
+2026-11-11,tick_counts_per_second,1000,1/s,"increase of lowstate/tick per second of time_unix, over all frame intervals: the uptime counter counts milliseconds"
+2026-11-11,tick_increment_median,102,ms,median increase of lowstate/tick between consecutive frames
+2026-11-11,tick_odd_share,49.6259,%,share of the frames whose tick value is odd
+2026-11-11,bms_message_age_median,0.025145,s,median of bms_age_seconds: age of the BMS message of a frame
+2026-11-11,bms_message_age_max,0.054632,s,largest bms_age_seconds
+2026-11-11,mainboard_message_age_median,0.025064,s,median of mainboard_age_seconds
+2026-11-11,mainboard_message_age_max,0.052312,s,largest mainboard_age_seconds
+2026-11-11,frames_with_the_bms_message_of_the_frame_before,0,,"frame pairs in which time_unix - bms_age_seconds, the receive time of the BMS message, is the same within 1 ms: the frame repeats the message of the frame before"
+2026-11-11,bms_message_time_step_min,0.051013,s,smallest difference of the receive time of the BMS message between consecutive frames
+2026-11-11,bms_message_time_step_median,0.099888,s,median difference of the receive time of the BMS message between consecutive frames
+2026-11-11,bms_fresh_frames,1390,,frames with a fresh BMS reading
+2026-11-11,bms_fresh_intervals,1366,,number of intervals: time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-11-11,bms_fresh_interval_mean,0.507522,s,mean time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-11-11,bms_fresh_interval_median,0.516018,s,median time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-11-11,bms_fresh_interval_p01,0.409809,s,"1st percentile, time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)"
+2026-11-11,bms_fresh_interval_p99,1.02884,s,"99th percentile, time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)"
+2026-11-11,bms_fresh_interval_share_shorter_than_4_frames,0.439239,%,"share of these intervals that are shorter than 4 frames, the shorter of the two regular lengths (the two most frequent lengths over all segments)"
+2026-11-11,bms_fresh_interval_share_4_frames,17.0571,%,share of these intervals that are 4 frames long
+2026-11-11,bms_fresh_interval_share_5_frames,80.8931,%,share of these intervals that are 5 frames long
+2026-11-11,bms_fresh_interval_share_longer_than_5_frames,1.61054,%,"share of these intervals that are longer than 5 frames, the longer of the two regular lengths; with the three shares before it this adds up to 100%"
+2026-11-11,bms_fresh_interval_share_7_frames_or_more,1.46413,%,"share of these intervals that are 7 frames long or longer, at least two frames more than the longer regular length; part of the share longer than 5 frames"
+2026-11-11,bms_voltage_only_updates,21,,frames in which bms/voltage_raw[0] or [1] differs from the preceding frame and bms/current_raw does not: a BMS update that repeats the raw current and is not counted as fresh
+2026-11-11,bms_updates_repeating_all_raw_values,0,,"BMS updates that repeat current and both voltages, inferred from intervals between changes of any raw value that hold no gap of the log and are longer than 1.5 times the median interval"
+2026-11-11,bms_updates,1411,,"BMS updates recognised: fresh readings, voltage-only updates and updates that repeat all raw values"
+2026-11-11,bms_updates_repeating_the_current_share,1.48831,%,share of the BMS updates that repeat the previous raw current and are not counted as fresh
+2026-11-11,bms_update_interval_any_raw_value_mean,0.498444,s,"mean time between consecutive changes of any of the three raw BMS values (current, two voltages), intervals without a gap of the log"
+2026-11-11,bms_update_interval_any_raw_value_median,0.51596,s,median of the same intervals
+2026-11-13,segments,41,,segments (telemetry files)
+2026-11-13,frames,10791,,frames (lines of the telemetry files)
+2026-11-13,frame_intervals,10750,,number of intervals: interval between consecutive frames of a segment (time_unix)
+2026-11-13,frame_interval_mean,0.103359,s,"mean interval between consecutive frames of a segment (time_unix), gaps of the log included"
+2026-11-13,frame_interval_mean_below_limit,0.103359,s,mean of the intervals below 0.2 s; used to convert frames to seconds
+2026-11-13,frame_interval_median,0.102112,s,median interval between consecutive frames of a segment (time_unix)
+2026-11-13,frame_interval_p01,0.100713,s,1st percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-13,frame_interval_p05,0.100811,s,5th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-13,frame_interval_p95,0.106931,s,95th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-13,frame_interval_p99,0.107782,s,99th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-13,frame_interval_min,0.0954,s,shortest interval between consecutive frames of a segment (time_unix)
+2026-11-13,frame_interval_max,0.117231,s,longest interval between consecutive frames of a segment (time_unix)
+2026-11-13,frame_intervals_at_or_above_limit,0,,intervals of 0.2 s or more (the alignment of g1power.bms_align accepts intervals below 0.2 s)
+2026-11-13,frame_intervals_at_or_above_limit_share,0,%,share of the frame intervals of 0.2 s or more
+2026-11-13,frame_rate_from_mean_interval,9.675,Hz,one over the mean frame interval
+2026-11-13,frame_rate_frames_per_second_of_telemetry,9.675,Hz,number of frame intervals divided by the summed duration of the segments; the same as one over the mean frame interval
+2026-11-13,frame_rate_from_mean_interval_below_limit,9.675,Hz,one over the mean of the frame intervals below 0.2 s: frame rate with the gaps of the log left out
+2026-11-13,lowstate_age_median,0.346184,ms,median of lowstate_age_seconds: age of the low-level state message of a frame at the time stamp of the frame
+2026-11-13,lowstate_age_p99,1.09534,ms,99th percentile of lowstate_age_seconds
+2026-11-13,lowstate_age_max,7.16782,ms,largest lowstate_age_seconds
+2026-11-13,time_stamp_identity_max_difference,0,ms,largest |time_unix - lowstate_timestamp - lowstate_age_seconds|: zero means that the age is the difference of the two time stamps
+2026-11-13,tick_counts_per_second,999.997,1/s,"increase of lowstate/tick per second of time_unix, over all frame intervals: the uptime counter counts milliseconds"
+2026-11-13,tick_increment_median,102,ms,median increase of lowstate/tick between consecutive frames
+2026-11-13,tick_odd_share,49.2355,%,share of the frames whose tick value is odd
+2026-11-13,bms_message_age_median,0.02502,s,median of bms_age_seconds: age of the BMS message of a frame
+2026-11-13,bms_message_age_max,0.055918,s,largest bms_age_seconds
+2026-11-13,mainboard_message_age_median,0.024998,s,median of mainboard_age_seconds
+2026-11-13,mainboard_message_age_max,0.05591,s,largest mainboard_age_seconds
+2026-11-13,frames_with_the_bms_message_of_the_frame_before,0,,"frame pairs in which time_unix - bms_age_seconds, the receive time of the BMS message, is the same within 1 ms: the frame repeats the message of the frame before"
+2026-11-13,bms_message_time_step_min,0.048508,s,smallest difference of the receive time of the BMS message between consecutive frames
+2026-11-13,bms_message_time_step_median,0.099884,s,median difference of the receive time of the BMS message between consecutive frames
+2026-11-13,bms_fresh_frames,2192,,frames with a fresh BMS reading
+2026-11-13,bms_fresh_intervals,2152,,number of intervals: time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-11-13,bms_fresh_interval_mean,0.506071,s,mean time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-11-13,bms_fresh_interval_median,0.516059,s,median time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-11-13,bms_fresh_interval_p01,0.410106,s,"1st percentile, time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)"
+2026-11-13,bms_fresh_interval_p99,0.929127,s,"99th percentile, time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)"
+2026-11-13,bms_fresh_interval_share_shorter_than_4_frames,0,%,"share of these intervals that are shorter than 4 frames, the shorter of the two regular lengths (the two most frequent lengths over all segments)"
+2026-11-13,bms_fresh_interval_share_4_frames,16.7286,%,share of these intervals that are 4 frames long
+2026-11-13,bms_fresh_interval_share_5_frames,81.7844,%,share of these intervals that are 5 frames long
+2026-11-13,bms_fresh_interval_share_longer_than_5_frames,1.48699,%,"share of these intervals that are longer than 5 frames, the longer of the two regular lengths; with the three shares before it this adds up to 100%"
+2026-11-13,bms_fresh_interval_share_7_frames_or_more,1.34758,%,"share of these intervals that are 7 frames long or longer, at least two frames more than the longer regular length; part of the share longer than 5 frames"
+2026-11-13,bms_voltage_only_updates,30,,frames in which bms/voltage_raw[0] or [1] differs from the preceding frame and bms/current_raw does not: a BMS update that repeats the raw current and is not counted as fresh
+2026-11-13,bms_updates_repeating_all_raw_values,2,,"BMS updates that repeat current and both voltages, inferred from intervals between changes of any raw value that hold no gap of the log and are longer than 1.5 times the median interval"
+2026-11-13,bms_updates,2224,,"BMS updates recognised: fresh readings, voltage-only updates and updates that repeat all raw values"
+2026-11-13,bms_updates_repeating_the_current_share,1.43885,%,share of the BMS updates that repeat the previous raw current and are not counted as fresh
+2026-11-13,bms_update_interval_any_raw_value_mean,0.499826,s,"mean time between consecutive changes of any of the three raw BMS values (current, two voltages), intervals without a gap of the log"
+2026-11-13,bms_update_interval_any_raw_value_median,0.516038,s,median of the same intervals
+2026-11-18,segments,27,,segments (telemetry files)
+2026-11-18,frames,7620,,frames (lines of the telemetry files)
+2026-11-18,frame_intervals,7593,,number of intervals: interval between consecutive frames of a segment (time_unix)
+2026-11-18,frame_interval_mean,0.103358,s,"mean interval between consecutive frames of a segment (time_unix), gaps of the log included"
+2026-11-18,frame_interval_mean_below_limit,0.103358,s,mean of the intervals below 0.2 s; used to convert frames to seconds
+2026-11-18,frame_interval_median,0.102058,s,median interval between consecutive frames of a segment (time_unix)
+2026-11-18,frame_interval_p01,0.100722,s,1st percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-18,frame_interval_p05,0.100811,s,5th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-18,frame_interval_p95,0.106931,s,95th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-18,frame_interval_p99,0.107758,s,99th percentile of the interval between consecutive frames of a segment (time_unix)
+2026-11-18,frame_interval_min,0.096154,s,shortest interval between consecutive frames of a segment (time_unix)
+2026-11-18,frame_interval_max,0.116963,s,longest interval between consecutive frames of a segment (time_unix)
+2026-11-18,frame_intervals_at_or_above_limit,0,,intervals of 0.2 s or more (the alignment of g1power.bms_align accepts intervals below 0.2 s)
+2026-11-18,frame_intervals_at_or_above_limit_share,0,%,share of the frame intervals of 0.2 s or more
+2026-11-18,frame_rate_from_mean_interval,9.67511,Hz,one over the mean frame interval
+2026-11-18,frame_rate_frames_per_second_of_telemetry,9.67511,Hz,number of frame intervals divided by the summed duration of the segments; the same as one over the mean frame interval
+2026-11-18,frame_rate_from_mean_interval_below_limit,9.67511,Hz,one over the mean of the frame intervals below 0.2 s: frame rate with the gaps of the log left out
+2026-11-18,lowstate_age_median,0.33915,ms,median of lowstate_age_seconds: age of the low-level state message of a frame at the time stamp of the frame
+2026-11-18,lowstate_age_p99,1.06078,ms,99th percentile of lowstate_age_seconds
+2026-11-18,lowstate_age_max,10.9844,ms,largest lowstate_age_seconds
+2026-11-18,time_stamp_identity_max_difference,0,ms,largest |time_unix - lowstate_timestamp - lowstate_age_seconds|: zero means that the age is the difference of the two time stamps
+2026-11-18,tick_counts_per_second,999.997,1/s,"increase of lowstate/tick per second of time_unix, over all frame intervals: the uptime counter counts milliseconds"
+2026-11-18,tick_increment_median,102,ms,median increase of lowstate/tick between consecutive frames
+2026-11-18,tick_odd_share,51.0236,%,share of the frames whose tick value is odd
+2026-11-18,bms_message_age_median,0.025092,s,median of bms_age_seconds: age of the BMS message of a frame
+2026-11-18,bms_message_age_max,0.05502,s,largest bms_age_seconds
+2026-11-18,mainboard_message_age_median,0.025108,s,median of mainboard_age_seconds
+2026-11-18,mainboard_message_age_max,0.055598,s,largest mainboard_age_seconds
+2026-11-18,frames_with_the_bms_message_of_the_frame_before,0,,"frame pairs in which time_unix - bms_age_seconds, the receive time of the BMS message, is the same within 1 ms: the frame repeats the message of the frame before"
+2026-11-18,bms_message_time_step_min,0.049927,s,smallest difference of the receive time of the BMS message between consecutive frames
+2026-11-18,bms_message_time_step_median,0.099888,s,median difference of the receive time of the BMS message between consecutive frames
+2026-11-18,bms_fresh_frames,1541,,frames with a fresh BMS reading
+2026-11-18,bms_fresh_intervals,1514,,number of intervals: time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-11-18,bms_fresh_interval_mean,0.508172,s,mean time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-11-18,bms_fresh_interval_median,0.516071,s,median time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)
+2026-11-18,bms_fresh_interval_p01,0.409547,s,"1st percentile, time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)"
+2026-11-18,bms_fresh_interval_p99,1.0314,s,"99th percentile, time between consecutive frames with a fresh BMS reading (bms/current_raw differs from the preceding frame of the segment)"
+2026-11-18,bms_fresh_interval_share_shorter_than_4_frames,0,%,"share of these intervals that are shorter than 4 frames, the shorter of the two regular lengths (the two most frequent lengths over all segments)"
+2026-11-18,bms_fresh_interval_share_4_frames,16.6446,%,share of these intervals that are 4 frames long
+2026-11-18,bms_fresh_interval_share_5_frames,80.9115,%,share of these intervals that are 5 frames long
+2026-11-18,bms_fresh_interval_share_longer_than_5_frames,2.44386,%,"share of these intervals that are longer than 5 frames, the longer of the two regular lengths; with the three shares before it this adds up to 100%"
+2026-11-18,bms_fresh_interval_share_7_frames_or_more,1.51916,%,"share of these intervals that are 7 frames long or longer, at least two frames more than the longer regular length; part of the share longer than 5 frames"
+2026-11-18,bms_voltage_only_updates,25,,frames in which bms/voltage_raw[0] or [1] differs from the preceding frame and bms/current_raw does not: a BMS update that repeats the raw current and is not counted as fresh
+2026-11-18,bms_updates_repeating_all_raw_values,1,,"BMS updates that repeat current and both voltages, inferred from intervals between changes of any raw value that hold no gap of the log and are longer than 1.5 times the median interval"
+2026-11-18,bms_updates,1567,,"BMS updates recognised: fresh readings, voltage-only updates and updates that repeat all raw values"
+2026-11-18,bms_updates_repeating_the_current_share,1.65922,%,share of the BMS updates that repeat the previous raw current and are not counted as fresh
+2026-11-18,bms_update_interval_any_raw_value_mean,0.500922,s,"mean time between consecutive changes of any of the three raw BMS values (current, two voltages), intervals without a gap of the log"
+2026-11-18,bms_update_interval_any_raw_value_median,0.516052,s,median of the same intervals
+all days,fresh_readings_in_the_first_frames_of_a_segment,156,,fresh readings with fewer than 8 preceding frames in the segment: not rows of the fit
+all days,fresh_readings_after_a_gap_of_the_log,24,,fresh readings for which one of the 9 frame intervals up to the reading is 0.2 s or longer: not rows of the fit
+all days,fresh_readings_passing_the_alignment,5868,,fresh readings that pass g1power.bms_align
+all days,of_these_in_the_damping_state,28,,"of these, readings in the damping state (fsm id 1): not rows of the fit"
+all days,rows_of_the_fit,5840,,rows of the fit
+all days,segments_with_rows_of_the_fit,111,,segments with at least one row of the fit
+all days,voltage_only_updates_that_would_be_rows,86,,voltage-only BMS updates that pass the same rules and would be rows of the fit if they were counted as fresh
+all days,voltage_only_updates_that_would_be_rows_share,1.45123,%,these updates as a share of the rows of the fit plus these updates
+all days,bms_voltage_only_updates_share_locomotion,1.45682,%,"voltage-only updates as a share of the fresh readings plus voltage-only updates, segments: locomotion"
+all days,bms_voltage_only_updates_share_without_locomotion,1.46803,%,"voltage-only updates as a share of the fresh readings plus voltage-only updates, segments: without locomotion"
+all days,bms_voltage_only_updates_share_standing,1.39442,%,"voltage-only updates as a share of the fresh readings plus voltage-only updates, segments: standing"
+moving windows,bms_reading_intervals,348,,number of intervals: time between consecutive BMS readings (rows of the fit) inside the moving windows of the 18 locomotion segments of the energy table
+moving windows,bms_reading_interval_mean,0.499999,s,mean time between consecutive BMS readings (rows of the fit) inside the moving windows of the 18 locomotion segments of the energy table
+moving windows,bms_reading_interval_median,0.516137,s,median time between consecutive BMS readings (rows of the fit) inside the moving windows of the 18 locomotion segments of the energy table
+moving windows,bms_reading_interval_min,0.409675,s,shortest time between consecutive BMS readings (rows of the fit) inside the moving windows of the 18 locomotion segments of the energy table
+moving windows,bms_reading_interval_max,0.623591,s,longest time between consecutive BMS readings (rows of the fit) inside the moving windows of the 18 locomotion segments of the energy table
+moving windows,bms_fresh_interval_mean_all_windows,0.499971,s,mean time between consecutive fresh readings inside the moving windows of all 21 locomotion segments (354 intervals)
+moving windows,bms_fresh_readings_all_windows,375,,fresh readings inside the moving windows of all 21 locomotion segments
+moving windows,bms_voltage_only_updates_all_windows,0,,voltage-only BMS updates inside these windows

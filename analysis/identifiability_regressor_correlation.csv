@@ -1,0 +1,11 @@
+regressor,label,coefficient,mean,standard_deviation,r_squared_torque_N7520_14,r_squared_torque_N7520_22,r_squared_torque_ankle_pitch,r_squared_torque_ankle_roll,r_squared_torque_waist_roll,r_squared_torque_waist_pitch,r_squared_torque_N5020_arm,r_squared_torque_W4010,r_driving_mechanical_power,r_braking_mechanical_power,variance_inflation_factor_nine_fitted_regressors,variance_inflation_factor_eight_squared_torque_regressors,variance_inflation_factor_all_ten_regressors
+squared_torque_N7520_14,"sum of tau^2 k_j, N7520_14",b_N7520_14,101.86296,107.87066,1.0,0.4843,0.2481,0.2897,-0.0247,0.7748,0.5298,0.2309,0.4479,-0.4567,12.8713,12.5545,12.902
+squared_torque_N7520_22,"sum of tau^2 k_j, N7520_22",b_N7520_22,324.56654,369.5034,0.4843,1.0,-0.1816,0.4118,0.459,-0.076,-0.0507,-0.0966,0.8601,-0.8257,6.6073,5.1982,8.523
+squared_torque_ankle_pitch,"sum of tau^2 k_j, ankle_pitch",b_ankle_pitch,183.42232,178.22581,0.2481,-0.1816,1.0,0.2109,-0.3223,0.3882,0.2682,0.0551,-0.0364,0.0501,1.4822,1.4678,1.5077
+squared_torque_ankle_roll,"sum of tau^2 k_j, ankle_roll",b_ankle_roll,13.46681,8.22548,0.2897,0.4118,0.2109,1.0,0.1254,-0.0204,0.055,0.0206,0.4582,-0.4686,1.4982,1.4612,1.51
+squared_torque_waist_roll,"sum of tau^2 k_j, waist_roll",b_waist_roll,3.47218,3.86252,-0.0247,0.459,-0.3223,0.1254,1.0,-0.2943,-0.3253,-0.218,0.3525,-0.3402,1.5171,1.5166,1.5171
+squared_torque_waist_pitch,"sum of tau^2 k_j, waist_pitch",b_waist_pitch,55.84845,102.84274,0.7748,-0.076,0.3882,-0.0204,-0.2943,1.0,0.5613,0.1942,-0.0498,0.0436,10.2939,10.069,10.3084
+squared_torque_N5020_arm,"sum of tau^2 k_j, N5020_arm",b_N5020_arm,34.13213,53.62263,0.5298,-0.0507,0.2682,0.055,-0.3253,0.5613,1.0,0.8339,0.0436,-0.0084,7.9491,7.9491,8.1862
+squared_torque_W4010,"sum of tau^2 k_j, W4010",b_W4010,1.44981,4.59533,0.2309,-0.0966,0.0551,0.0206,-0.218,0.1942,0.8339,1.0,-0.0273,0.0362,5.7521,5.7521,5.8158
+driving_mechanical_power,"sum of max(tau dq, 0)",fixed at one,3.52323,9.38621,0.4479,0.8601,-0.0364,0.4582,0.3525,-0.0498,0.0436,-0.0273,1.0,-0.8267,,,5.0071
+braking_mechanical_power,"sum of min(tau dq, 0)",eta,-2.19675,5.85066,-0.4567,-0.8257,0.0501,-0.4686,-0.3402,0.0436,-0.0084,0.0362,-0.8267,1.0,3.4953,,4.0178

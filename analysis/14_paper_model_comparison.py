@@ -28,10 +28,11 @@ for sid, gg in df0[df0.action.isin(GEST)].groupby("segid", sort=False):
     if len(gg) < 150 or (gg.fsm == 1).any(): continue
     dq = gg[[f"dq{j}" for j in g.ARM]].abs().sum(1).values
     mv = np.where(dq > 1.0)[0]
-    hold = gg.arm_holding.fillna(False).astype(bool).values
-    if len(mv) == 0 or hold.sum() < 40: continue
-    ms = mv[0]; h0 = np.where(hold)[0][0]; h1 = np.where(hold)[0][-1]
-    idx = np.arange(len(gg))
+    if len(mv) == 0: continue
+    ms = mv[0]; idx = np.arange(len(gg))
+    hold = gg.arm_holding.fillna(False).astype(bool).values & (idx >= ms)
+    if hold.sum() < 40: continue
+    h0 = np.where(hold)[0][0]; h1 = np.where(hold)[0][-1]
     gg["is_pre"] = (idx >= 8) & (idx < ms - 5)
     gg["is_hold"] = hold & (dq < 0.6) & (idx >= h0 + 20) & (idx <= h1 - 3)
     gg["is_action"] = idx >= ms - 2

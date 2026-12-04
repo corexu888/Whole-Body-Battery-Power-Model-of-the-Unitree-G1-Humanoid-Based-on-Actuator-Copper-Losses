@@ -1,0 +1,36 @@
+model,fitted_parameters,split,folds,test_segments,mean_absolute_error_W,largest_error_W,bias_W,error_relative_to_training_mean,test_segments_whose_class_is_absent_from_the_training_data,cell_for_table_6
+"Proposed model, Eq. (2)",10,held-out session,9,111,1.654331,5.793946,0.134789,0.103729,,1.65 / 5.8
+"Proposed model, Eq. (2)",10,held-out action class,12,111,2.130188,6.515005,-0.4483,0.128766,,2.13 / 6.5
+"Proposed model, Eq. (2)",10,no gestures -> gestures,1,76,4.601366,11.489572,-4.524636,0.317996,,4.60 / 11.5
+"Proposed model, Eq. (2)",10,no locomotion -> locomotion,1,21,2.537307,5.485846,0.024722,0.156323,,2.54 / 5.5
+"Proposed model, Eq. (2)",10,held-out day,5,111,1.845366,7.257702,-0.335482,0.116877,,1.85 / 7.3
+"Shared coefficients, no temperature factor",10,held-out session,9,111,1.643312,5.900641,0.130027,0.103038,,1.64 / 5.9
+"Shared coefficients, no temperature factor",10,held-out action class,12,111,2.207641,7.558521,-0.552874,0.133448,,2.21 / 7.6
+"Shared coefficients, no temperature factor",10,no gestures -> gestures,1,76,4.728271,12.161101,-4.644575,0.326766,,4.73 / 12.2
+"Shared coefficients, no temperature factor",10,no locomotion -> locomotion,1,21,2.543983,5.686365,0.024931,0.156734,,2.54 / 5.7
+"Shared coefficients, no temperature factor",10,held-out day,5,111,1.857475,7.444499,-0.360458,0.117644,,1.86 / 7.4
+"One coefficient per joint type, no temperature factor",18,held-out session,9,111,1.595438,6.58085,0.073669,0.100036,,1.60 / 6.6
+"One coefficient per joint type, no temperature factor",18,held-out action class,12,111,2.929002,14.757997,0.838886,0.177053,,2.93 / 14.8
+"One coefficient per joint type, no temperature factor",18,no gestures -> gestures,1,76,11.672709,42.445584,-11.641863,0.806689,,11.67 / 42.4
+"One coefficient per joint type, no temperature factor",18,no locomotion -> locomotion,1,21,2.285623,5.57133,0.845417,0.140817,,2.29 / 5.6
+"One coefficient per joint type, no temperature factor",18,held-out day,5,111,1.670776,6.58085,-0.312052,0.10582,,1.67 / 6.6
+One copper-loss coefficient for all joints,3,held-out session,9,111,12.836929,36.304068,2.161367,0.804896,,12.84 / 36.3
+One copper-loss coefficient for all joints,3,held-out action class,12,111,12.168358,36.953657,1.422521,0.735557,,12.17 / 37.0
+One copper-loss coefficient for all joints,3,no gestures -> gestures,1,76,15.75495,45.930545,-14.993207,1.088809,,15.75 / 45.9
+One copper-loss coefficient for all joints,3,no locomotion -> locomotion,1,21,39.690535,51.487301,39.690535,2.445326,,39.69 / 51.5
+One copper-loss coefficient for all joints,3,held-out day,5,111,13.580842,38.737328,1.194498,0.860151,,13.58 / 38.7
+Mean power of the training segments,1,held-out session,9,111,15.948564,38.13078,0.238985,1.0,,15.95 / 38.1
+Mean power of the training segments,1,held-out action class,12,111,16.543056,39.273431,0.112237,1.0,,16.54 / 39.3
+Mean power of the training segments,1,no gestures -> gestures,1,76,14.469897,36.377048,-1.301087,1.0,,14.47 / 36.4
+Mean power of the training segments,1,no locomotion -> locomotion,1,21,16.231187,34.02554,-13.492992,1.0,,16.23 / 34.0
+Mean power of the training segments,1,held-out day,5,111,15.788899,37.639354,0.321171,1.0,,15.79 / 37.6
+Mean power of the training segments of the same action class,,held-out session,9,111,12.438902,32.449548,0.371591,0.779939,1,12.44 / 32.4
+Mean power of the training segments of the same action class,,held-out action class,12,111,16.543056,39.273431,0.112237,1.0,111,16.54 / 39.3
+Mean power of the training segments of the same action class,,no gestures -> gestures,1,76,14.469897,36.377048,-1.301087,1.0,76,14.47 / 36.4
+Mean power of the training segments of the same action class,,no locomotion -> locomotion,1,21,16.231187,34.02554,-13.492992,1.0,21,16.23 / 34.0
+Mean power of the training segments of the same action class,,held-out day,5,111,12.336736,35.860009,-0.663252,0.781355,1,12.34 / 35.9
+Mean power of the training rows (alternative to the mean of the training segments),1,held-out session,9,111,15.901367,38.546808,0.786191,0.997041,,15.90 / 38.5
+Mean power of the training rows (alternative to the mean of the training segments),1,held-out action class,12,111,16.513953,38.893457,0.582656,0.998241,,16.51 / 38.9
+Mean power of the training rows (alternative to the mean of the training segments),1,no gestures -> gestures,1,76,14.290189,34.307078,1.220618,0.987581,,14.29 / 34.3
+Mean power of the training rows (alternative to the mean of the training segments),1,no locomotion -> locomotion,1,21,15.702102,33.284821,-12.752273,0.967403,,15.70 / 33.3
+Mean power of the training rows (alternative to the mean of the training segments),1,held-out day,5,111,15.734021,38.033148,0.703311,0.996524,,15.73 / 38.0

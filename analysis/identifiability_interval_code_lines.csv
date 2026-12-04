@@ -1,0 +1,10 @@
+script,line,what,statement
+analysis/17_finalize_v2.py,41,"proposed model, segments resampled: number of replicates","BS = pd.DataFrame(boot_fit(Xf.reset_index(drop=True), y, segs, 300), columns=Xf.columns)"
+analysis/17_finalize_v2.py,42,"proposed model, segments resampled (Table 3): interval ends = 2.5th and 97.5th percentile of the replicates","ci = pd.DataFrame({""coef"": coef, ""lo"": BS.quantile(.025), ""hi"": BS.quantile(.975)})"
+analysis/24_revision_analyses.py,44,"proposed model, sessions resampled: number of replicates",for r in range(500):
+analysis/24_revision_analyses.py,49,"proposed model, sessions resampled (Table 3): interval ends = 2.5th and 97.5th percentile of the replicates","cmp_ = pd.DataFrame({""coef"": ct.coef, ""seg_lo"": ct.lo, ""seg_hi"": ct.hi, ""session_lo"": BS.quantile(.025), ""session_hi"": BS.quantile(.975)})"
+analysis/24_revision_analyses.py,66,"Eq. (4), coverage test: coefficient sets from 100 resamples of the segments of the training sessions",for r in range(100):
+analysis/24_revision_analyses.py,71,"Eq. (4), coverage test: parameter part = standard deviation of the segment prediction over these coefficient sets","out.append(dict(boot=b, segid=s, err=xb @ c - ybar[s], sd_par=(Bf @ xb).std(), sd_ses=s_ses, sd_seg=s_seg))"
+analysis/17_finalize_v2.py,163,g1_power_model_v2.json: the stored coefficient sets are the segment replicates,"bootstrap_samples=np.round(BS[[""const""] + [f""cu_{gn}"" for gn in g.ACT_GROUPS] + [""mech_neg""]].values, 5).tolist()),"
+analysis/09_diagnostics.py,28,"reference structure, segments resampled: interval ends = 2.5th and 97.5th percentile of the replicates","tab = pd.DataFrame({""coef"": coef, ""lobo_min"": C.min(1), ""lobo_max"": C.max(1), ""bs_2.5%"": Bs.quantile(.025), ""bs_97.5%"": Bs.quantile(.975)})"
+analysis_supplementary/32_n7520_coefficient.py,187,"reference structure, sessions resampled: interval ends = 2.5th and 97.5th percentile of the replicates","R = pd.DataFrame({""coef"": c16, ""segment_lo"": Bseg.quantile(.025), ""segment_hi"": Bseg.quantile(.975), ""session_lo"": Bses.quantile(.025), ""session_hi"": Bses.quantile(.975)})"

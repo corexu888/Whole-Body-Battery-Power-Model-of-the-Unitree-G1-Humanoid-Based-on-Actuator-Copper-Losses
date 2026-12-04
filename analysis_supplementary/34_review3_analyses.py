@@ -55,9 +55,11 @@ print("\n== B. net power of gestures assigned to waist and legs, under refits an
 GEST = ["hands up", "heart", "high five", "hug", "reject", "shake hand", "xray"]
 def phases(gg):
     if len(gg) < 150 or (gg.fsm == 1).any(): return None, None
-    dqa = gg[[f"dq{j}" for j in g.ARM]].abs().sum(1).values; mv = np.where(dqa > 1.0)[0]; hold = gg.arm_holding.fillna(False).astype(bool).values
-    if len(mv) == 0 or hold.sum() < 40: return None, None
-    h0 = np.where(hold)[0][0]; h1 = np.where(hold)[0][-1]; idx = np.arange(len(gg))
+    dqa = gg[[f"dq{j}" for j in g.ARM]].abs().sum(1).values; mv = np.where(dqa > 1.0)[0]; idx = np.arange(len(gg))
+    if len(mv) == 0: return None, None
+    hold = gg.arm_holding.fillna(False).astype(bool).values & (idx >= mv[0])
+    if hold.sum() < 40: return None, None
+    h0 = np.where(hold)[0][0]; h1 = np.where(hold)[0][-1]
     pre = (idx >= 8) & (idx < mv[0] - 5); hd = hold & (dqa < 0.6) & (idx >= h0 + 20) & (idx <= h1 - 3)
     if pre.sum() < 15 or hd.sum() < 20: return None, None
     return pre, hd

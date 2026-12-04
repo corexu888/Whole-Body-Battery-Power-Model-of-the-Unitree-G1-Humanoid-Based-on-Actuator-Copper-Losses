@@ -1,0 +1,192 @@
+rows of the fit: 5840, segments 111, sessions 9
+
+== A. Drift of measured minus model inside static holds against the coefficient of the temperature factor (session withheld) ==
+  linear factor: k = 1 + a (T - T0); a refers to the start temperature of the segment. Drift in W per 10 s:
+     a (1/K)   reject (13 holds)   other gestures (62)   all holds   reject cooler half   reject warmer half   held-out session error (W)
+     0.0000      +5.523              +1.406               +2.119       +5.301               +5.781             1.643
+     0.0010      +4.099              +1.109               +1.627       +4.233               +3.944             1.641
+     0.0020      +2.688              +0.813               +1.138       +3.176               +2.120             1.643
+     0.0030      +1.291              +0.519               +0.653       +2.130               +0.311             1.649
+     0.0039      +0.044              +0.256               +0.219       +1.200               -1.304             1.654
+     0.0040      -0.094              +0.227               +0.171       +1.097               -1.482             1.655
+     0.0050      -1.463              -0.063               -0.306       +0.076               -3.259             1.661
+     0.0060      -2.818              -0.350               -0.778       -0.932               -5.019             1.668
+     0.0070      -4.157              -0.635               -1.245       -1.926               -6.760             1.675
+     0.0080      -5.480              -0.917               -1.708       -2.906               -8.483             1.683
+     0.0090      -6.786              -1.195               -2.164       -3.872              -10.186             1.692
+     0.0100      -8.075              -1.470               -2.615       -4.824              -11.869             1.703
+     0.0110      -9.347              -1.742               -3.060       -5.761              -13.532             1.714
+     0.0120     -10.601              -2.010               -3.499       -6.683              -15.173             1.727
+  resistance law: k = (1 + a (T - 20 degC)) / (1 + a (T0 - 20 degC)); a refers to 20 degC. Drift in W per 10 s:
+     a (1/K)   reject (13 holds)   other gestures (62)   all holds   reject cooler half   reject warmer half   held-out session error (W)
+     0.0000      +5.523              +1.406               +2.119       +5.301               +5.781             1.643
+     0.0010      +4.135              +1.116               +1.639       +4.256               +3.994             1.641
+     0.0020      +2.826              +0.842               +1.186       +3.267               +2.312             1.642
+     0.0030      +1.590              +0.581               +0.756       +2.329               +0.729             1.646
+     0.0039      +0.536              +0.359               +0.389       +1.526               -0.619             1.650
+     0.0040      +0.422              +0.335               +0.350       +1.439               -0.764             1.651
+     0.0050      -0.684              +0.100               -0.035       +0.594               -2.174             1.655
+     0.0060      -1.731              -0.122               -0.401       -0.210               -3.507             1.659
+     0.0070      -2.725              -0.334               -0.748       -0.975               -4.768             1.662
+     0.0080      -3.669              -0.535               -1.078       -1.703               -5.963             1.666
+     0.0090      -4.566              -0.727               -1.392       -2.398               -7.097             1.669
+     0.0100      -5.420              -0.910               -1.691       -3.061               -8.173             1.673
+     0.0110      -6.234              -1.084               -1.977       -3.694               -9.197             1.677
+     0.0120      -7.009              -1.250               -2.249       -4.299              -10.171             1.680
+  check against f4_temperature_coefficient.csv (4 rows, four decimals): largest difference of a drift or of the held-out session error 0.04160
+
+  Coefficient at which the drift is zero (1/K), with 95% intervals; copper: 0.003929 per K at 20 degC, 1 / (234.5 + T) at the temperature T
+  linear factor | reject (13 holds, 6 sessions, arm start 44.6 degC): zero at 0.00393; holds resampled 0.00253 to 0.00579; sessions resampled 0.00220 to 0.00563 (all possible resamples 0.00193 to 0.00542)
+       copper in this form 0.00358 (zero-drift value is 1.10 times copper; inside the intervals: holds 1, sessions 1, all possible resamples 1); drift changes by -1.378 W per 10 s per 0.001/K; undefined resamples 0 / 0
+       model refitted in every resample: segments resampled 0.00240 to 0.00601; sessions resampled 0.00225 to 0.00614; undefined resamples 0 / 0
+  linear factor | other gestures (62 holds, 6 sessions, arm start 44.3 degC): zero at 0.00478; holds resampled 0.00267 to 0.00726; sessions resampled 0.00352 to 0.00704 (all possible resamples 0.00356 to 0.00707)
+       copper in this form 0.00359 (zero-drift value is 1.33 times copper; inside the intervals: holds 1, sessions 1, all possible resamples 1); drift changes by -0.289 W per 10 s per 0.001/K; undefined resamples 0 / 0
+       model refitted in every resample: segments resampled 0.00284 to 0.00747; sessions resampled 0.00303 to 0.00761; undefined resamples 0 / 2
+  linear factor | all holds (75 holds, 6 sessions, arm start 44.4 degC): zero at 0.00436; holds resampled 0.00312 to 0.00630; sessions resampled 0.00337 to 0.00513 (all possible resamples 0.00341 to 0.00522)
+       copper in this form 0.00359 (zero-drift value is 1.22 times copper; inside the intervals: holds 1, sessions 1, all possible resamples 1); drift changes by -0.478 W per 10 s per 0.001/K; undefined resamples 0 / 0
+       model refitted in every resample: segments resampled 0.00308 to 0.00619; sessions resampled 0.00313 to 0.00584; undefined resamples 0 / 1
+  linear factor | reject (cooler half of the holds) (7 holds, 4 sessions, arm start 42.7 degC): zero at 0.00508; holds resampled 0.00291 to 0.00737; sessions resampled 0.00051 to 0.00660 (all possible resamples 0.00051 to 0.00657)
+       copper in this form 0.00361 (zero-drift value is 1.41 times copper; inside the intervals: holds 1, sessions 1, all possible resamples 1); drift changes by -1.014 W per 10 s per 0.001/K; undefined resamples 0 / 3
+       model refitted in every resample: segments resampled 0.00237 to 0.00794; sessions resampled 0.00082 to 0.00704; undefined resamples 0 / 4
+  linear factor | reject (warmer half of the holds) (6 holds, 3 sessions, arm start 46.8 degC): zero at 0.00317; holds resampled 0.00179 to 0.00541; sessions resampled 0.00152 to 0.00384 (all possible resamples 0.00152 to 0.00384)
+       copper in this form 0.00356 (zero-drift value is 0.89 times copper; inside the intervals: holds 1, sessions 1, all possible resamples 1); drift changes by -1.799 W per 10 s per 0.001/K; undefined resamples 0 / 17
+       model refitted in every resample: segments resampled 0.00159 to 0.00602; sessions resampled 0.00163 to 0.00405; undefined resamples 1 / 17
+  resistance law | reject (13 holds, 6 sessions, arm start 44.6 degC): zero at 0.00438; holds resampled 0.00272 to 0.00674; sessions resampled 0.00234 to 0.00652 (all possible resamples 0.00203 to 0.00623)
+       copper in this form 0.00393 (zero-drift value is 1.11 times copper; inside the intervals: holds 1, sessions 1, all possible resamples 1); drift changes by -1.115 W per 10 s per 0.001/K; undefined resamples 0 / 0
+  resistance law | other gestures (62 holds, 6 sessions, arm start 44.3 degC): zero at 0.00545; holds resampled 0.00287 to 0.00887; sessions resampled 0.00385 to 0.00867 (all possible resamples 0.00389 to 0.00868)
+       copper in this form 0.00393 (zero-drift value is 1.39 times copper; inside the intervals: holds 1, sessions 1, all possible resamples 1); drift changes by -0.223 W per 10 s per 0.001/K; undefined resamples 0 / 0
+  resistance law | all holds (75 holds, 6 sessions, arm start 44.4 degC): zero at 0.00491; holds resampled 0.00340 to 0.00750; sessions resampled 0.00368 to 0.00593 (all possible resamples 0.00373 to 0.00602)
+       copper in this form 0.00393 (zero-drift value is 1.25 times copper; inside the intervals: holds 1, sessions 1, all possible resamples 1); drift changes by -0.376 W per 10 s per 0.001/K; undefined resamples 0 / 0
+  resistance law | reject (cooler half of the holds) (7 holds, 4 sessions, arm start 42.7 degC): zero at 0.00573; holds resampled 0.00310 to 0.00881; sessions resampled 0.00051 to 0.00777 (all possible resamples 0.00051 to 0.00772)
+       copper in this form 0.00393 (zero-drift value is 1.46 times copper; inside the intervals: holds 1, sessions 1, all possible resamples 1); drift changes by -0.794 W per 10 s per 0.001/K; undefined resamples 1 / 3
+  resistance law | reject (warmer half of the holds) (6 holds, 3 sessions, arm start 46.8 degC): zero at 0.00348; holds resampled 0.00189 to 0.00633; sessions resampled 0.00158 to 0.00430 (all possible resamples 0.00158 to 0.00430)
+       copper in this form 0.00393 (zero-drift value is 0.89 times copper; inside the intervals: holds 1, sessions 1, all possible resamples 1); drift changes by -1.497 W per 10 s per 0.001/K; undefined resamples 0 / 17
+
+== B. Temperature factor as the resistance law of copper referred to the start temperature, k = (234.5 + T) / (234.5 + T0), against the proposed factor ==
+  no temperature factor: k = 1
+       drift (W per 10 s): reject +5.523 (holds resampled +3.66 to +7.65; sessions +2.22 to +7.88; sd between holds 3.90), other gestures +1.406 (+0.77 to +2.03; +1.13 to +1.62; sd 2.65), all holds +2.119
+       reject, cooler half +5.301, warmer half +5.781 W per 10 s
+       segment-mean error, mean / largest (W): held-out session 1.643 / 5.90, held-out action class 2.208 / 7.56, no gestures -> gestures 4.73 / 12.2, no locomotion -> locomotion 2.54 / 5.7; session bias -3.97 to +5.26 W
+  proposed model: k = 1 + a (T - T0), a = 0.003900 per K referred to start temperature of the segment
+       drift (W per 10 s): reject +0.044 (holds resampled -2.21 to +2.28; sessions -2.09 to +2.38; sd between holds 4.22), other gestures +0.256 (-0.35 to +0.85; -0.12 to +0.66; sd 2.50), all holds +0.219
+       reject, cooler half +1.200, warmer half -1.304 W per 10 s
+       segment-mean error, mean / largest (W): held-out session 1.654 / 5.79, held-out action class 2.130 / 6.52, no gestures -> gestures 4.60 / 11.5, no locomotion -> locomotion 2.54 / 5.5; session bias -4.00 to +5.26 W
+  resistance law of copper referred to the start temperature: k = (234.5 + T) / (234.5 + T0), a = 0.003929 per K referred to 20 degC
+       drift (W per 10 s): reject +0.503 (holds resampled -1.59 to +2.70; sessions -1.63 to +2.78; sd between holds 4.06), other gestures +0.352 (-0.25 to +0.94; -0.02 to +0.74; sd 2.49), all holds +0.378
+       reject, cooler half +1.500, warmer half -0.662 W per 10 s
+       segment-mean error, mean / largest (W): held-out session 1.650 / 5.81, held-out action class 2.135 / 6.56, no gestures -> gestures 4.61 / 11.6, no locomotion -> locomotion 2.54 / 5.5; session bias -3.99 to +5.26 W
+  resistance law with the coefficient of the proposed model taken at 20 degC: k = (1 + a (T - 20)) / (1 + a (T0 - 20)), a = 0.003900 per K referred to 20 degC
+       drift (W per 10 s): reject +0.536 (holds resampled -1.55 to +2.73; sessions -1.59 to +2.82; sd between holds 4.05), other gestures +0.359 (-0.24 to +0.95; -0.01 to +0.75; sd 2.49), all holds +0.389
+       reject, cooler half +1.526, warmer half -0.619 W per 10 s
+       segment-mean error, mean / largest (W): held-out session 1.650 / 5.81, held-out action class 2.136 / 6.56, no gestures -> gestures 4.61 / 11.6, no locomotion -> locomotion 2.54 / 5.5; session bias -3.99 to +5.25 W
+  linear factor with the coefficient of the law at the mean arm start temperature of the reject holds: k = 1 + a (T - T0), a = 0.003583 per K referred to start temperature of the segment
+       drift (W per 10 s): reject +0.482 (holds resampled -1.64 to +2.69; sessions -1.66 to +2.78; sd between holds 4.10), other gestures +0.348 (-0.25 to +0.94; -0.02 to +0.73; sd 2.49), all holds +0.372
+       reject, cooler half +1.526, warmer half -0.736 W per 10 s
+       segment-mean error, mean / largest (W): held-out session 1.652 / 5.80, held-out action class 2.136 / 6.56, no gestures -> gestures 4.61 / 11.5, no locomotion -> locomotion 2.54 / 5.5; session bias -3.99 to +5.26 W
+  linear in the temperature above a fixed 45 degC: k = 1 + a (T - 45), a = 0.003900 per K referred to 45 degC
+       drift (W per 10 s): reject +0.011 (holds resampled -2.23 to +2.26; sessions -2.09 to +2.35; sd between holds 4.23), other gestures +0.169 (-0.43 to +0.76; -0.21 to +0.61; sd 2.53), all holds +0.142
+       reject, cooler half +1.151, warmer half -1.320 W per 10 s
+       segment-mean error, mean / largest (W): held-out session 1.865 / 6.96, held-out action class 2.225 / 7.16, no gestures -> gestures 4.65 / 12.0, no locomotion -> locomotion 2.51 / 6.3; session bias -5.02 to +5.49 W
+  resistance law of copper referred to a fixed 45 degC: k = (234.5 + T) / (234.5 + 45), a = 0.003929 per K referred to 20 degC
+       drift (W per 10 s): reject +0.457 (holds resampled -1.67 to +2.69; sessions -1.67 to +2.77; sd between holds 4.11), other gestures +0.270 (-0.32 to +0.86; -0.10 to +0.68; sd 2.52), all holds +0.303
+       reject, cooler half +1.486, warmer half -0.744 W per 10 s
+       segment-mean error, mean / largest (W): held-out session 1.834 / 6.88, held-out action class 2.219 / 7.12, no gestures -> gestures 4.65 / 11.9, no locomotion -> locomotion 2.49 / 6.2; session bias -4.94 to +5.46 W
+  mean arm start temperature of the reject holds: 44.61 degC; coefficient of the law at this temperature: 0.003583 per K
+
+  Coefficients fitted on all data (copper-loss coefficients in W/(N m)^2)
+         label  proposed       law  change_%  law_a20=ALPHA_CU  change_%   no_factor  change_%  
+        P0 (W) 105.80413 105.79265  -0.01085         105.79187   -0.01159  105.69490    -0.10324
+ b, N7520-14.3   0.02200   0.02201   0.07081           0.02202    0.09064    0.02317     5.32247
+ b, N7520-22.5   0.02671   0.02671   0.01750           0.02671    0.02061    0.02677     0.22803
+b, ankle pitch   0.07860   0.07861   0.01436           0.07861    0.01478    0.07869     0.11655
+ b, ankle roll   0.27123   0.27106  -0.06371           0.27104   -0.06986    0.26767    -1.31237
+ b, waist roll   0.23211   0.23339   0.55208           0.23346    0.58182    0.24252     4.48817
+b, waist pitch   0.08558   0.08582   0.28067           0.08584    0.30159    0.08822     3.08133
+  b, N5020 arm   0.32423   0.32461   0.11606           0.32462    0.12060    0.32591     0.51774
+      b, W4010   0.77261   0.77937   0.87585           0.77996    0.95152    0.87284    12.97355
+           eta   0.64851   0.64872   0.03106           0.64873    0.03283    0.65077     0.34721
+  95% intervals, model fitted again on every resample: 300 resamples of the segments (seg) and 500 resamples of the sessions (ses); inside: law value inside the interval of the proposed model
+         label  proposed_lo_seg  proposed_hi_seg  proposed_lo_ses  proposed_hi_ses  law_lo_seg  law_hi_seg  law_lo_ses  law_hi_ses  inside_seg  inside_ses
+        P0 (W)        105.09890        106.62972        103.82533        107.48564   105.08986   106.61763   103.80421   107.48089           1           1
+ b, N7520-14.3          0.00895          0.03301          0.00555          0.03597     0.00890     0.03303     0.00552     0.03607           1           1
+ b, N7520-22.5          0.02474          0.02941          0.02345          0.03088     0.02474     0.02942     0.02345     0.03087           1           1
+b, ankle pitch          0.07598          0.08094          0.07172          0.08374     0.07601     0.08096     0.07171     0.08374           1           1
+ b, ankle roll          0.21927          0.31656          0.17551          0.37748     0.21894     0.31625     0.17584     0.37714           1           1
+ b, waist roll          0.15942          0.30548          0.17426          0.30412     0.16098     0.30711     0.17560     0.30605           1           1
+b, waist pitch          0.07608          0.09750          0.07424          0.10351     0.07644     0.09764     0.07431     0.10385           1           1
+  b, N5020 arm          0.30546          0.33713          0.30512          0.34483     0.30604     0.33736     0.30520     0.34534           1           1
+      b, W4010          0.64490          0.94605          0.55349          0.96412     0.64954     0.95625     0.56006     0.97036           1           1
+           eta          0.43041          0.78695          0.40327          0.89344     0.43075     0.78699     0.40383     0.89398           1           1
+  largest change of a coefficient, law against proposed: +0.88% (b, W4010)
+  check against v2_coef_table.csv (five decimals): largest difference of a coefficient of the proposed model 0.000005, of an end of its segment-resampled interval 0.000005
+  check against rev_coef_session_bootstrap.csv (five decimals): largest difference of an end of the session-resampled interval of the proposed model 0.000005
+
+== C. Reported motor temperature per coefficient group: at the start of a segment, and weighted with the squared torque ==
+  temperatures in degC over the 111 segments with rows in the fit; for the two-motor mechanisms over both motors of a pair; (own): channel under the index of the joint itself
+  the last three columns: by how much 0.0039 per K, the coefficient of the proposed model, exceeds the coefficient of copper referred to the lowest / mean / highest start temperature
+  group                                      motors  start: lowest   mean highest | data: lowest highest | weighted with squared torque: start   data (own: start   data) | copper (1e-3/K) at lowest / mean / highest start | proposed above copper
+  N7520-14.3                                   5           32.0   36.4    44.0 |         32.0    44.0 |                                36.6   37.3        36.6   37.3  |          3.752 / 3.692 / 3.591                   |  +3.9% /  +5.6% /  +8.6%
+  N7520-22.5                                   4           32.0   39.3    52.0 |         32.0    53.0 |                                41.2   42.1        41.2   42.1  |          3.752 / 3.652 / 3.490                   |  +3.9% /  +6.8% / +11.7%
+  ankle pitch                                  4           41.0   54.8   102.0 |         41.0   102.0 |                                59.8   60.9        53.2   53.7  |          3.630 / 3.456 / 2.972                   |  +7.4% / +12.8% / +31.2%
+  ankle roll                                   4           41.0   54.8   102.0 |         41.0   102.0 |                                58.6   59.1        65.0   65.9  |          3.630 / 3.456 / 2.972                   |  +7.4% / +12.8% / +31.2%
+  waist roll                                   2           37.0   44.3    57.9 |         37.0    76.0 |                                44.6   45.7        45.1   45.9  |          3.683 / 3.587 / 3.420                   |  +5.9% /  +8.7% / +14.0%
+  waist pitch                                  2           37.0   44.3    57.9 |         37.0    76.0 |                                44.9   49.6        44.7   50.0  |          3.683 / 3.587 / 3.420                   |  +5.9% /  +8.7% / +14.0%
+  N5020 arm                                   10           37.0   45.3    53.0 |         37.0    91.0 |                                45.9   50.2        45.9   50.2  |          3.683 / 3.574 / 3.478                   |  +5.9% /  +9.1% / +12.1%
+  W4010                                        4           36.0   43.2    49.0 |         36.0    64.0 |                                43.4   46.9        43.4   46.9  |          3.697 / 3.601 / 3.527                   |  +5.5% /  +8.3% / +10.6%
+  arm motors (N5020 arm and W4010)            14           36.0   44.7    53.0 |         36.0    91.0 |                                45.7   49.9        45.7   49.9  |          3.697 / 3.582 / 3.478                   |  +5.5% /  +8.9% / +12.1%
+  ankle motors (ankle pitch and ankle roll)    4           41.0   54.8   102.0 |         41.0   102.0 |                                59.5   60.5        55.6   56.2  |          3.630 / 3.456 / 2.972                   |  +7.4% / +12.8% / +31.2%
+  waist roll and pitch motors                  2           37.0   44.3    57.9 |         37.0    76.0 |                                44.9   49.0        44.8   49.4  |          3.683 / 3.587 / 3.420                   |  +5.9% /  +8.7% / +14.0%
+  all 29 motors                               29           32.0   43.9   102.0 |         32.0   102.0 |                                49.7   51.9        48.1   50.2  |          3.752 / 3.592 / 2.972                   |  +3.9% /  +8.6% / +31.2%
+  largest difference between the weighted mean over the rows of the fit and over all frames outside the damping state: 0.07 K
+
+== D. Effect of the absolute temperature that the model leaves out: change of the copper loss for 30 K, by the resistance law of copper ==
+  standing phases (Figure 7): 59 segments in the shallow stance, 43 in the deep stance
+  group                                      reference  change    | copper loss (W): mean  largest segment  shallow  deep | change for 30 K (W): mean  largest segment  shallow  deep | relative to the reference (K): start temperatures (loss change); temperatures of the data
+  N7520-14.3                                  37.3 degC  11.04%   |                   2.18       4.76         0.78   0.59 |                       0.24       0.53        0.09  0.07 |   -5.3 to +6.7 (-1.9% to +2.5%); -5.3 to +6.7
+  N7520-22.5                                  42.1 degC  10.85%   |                   8.54      27.33         7.06   3.88 |                       0.93       2.96        0.77  0.42 |   -10.1 to +9.9 (-3.7% to +3.6%); -10.1 to +10.9
+  ankle pitch                                 60.9 degC  10.16%   |                  14.23      38.82         2.16  26.77 |                       1.44       3.94        0.22  2.72 |   -19.9 to +41.1 (-6.7% to +13.9%); -19.9 to +41.1
+  ankle roll                                  59.1 degC  10.22%   |                   3.61       6.81         2.41   4.21 |                       0.37       0.70        0.25  0.43 |   -18.1 to +42.9 (-6.2% to +14.6%); -18.1 to +42.9
+  waist roll                                  45.7 degC  10.71%   |                   0.81       2.52         1.04   0.65 |                       0.09       0.27        0.11  0.07 |   -8.7 to +12.3 (-3.1% to +4.4%); -8.7 to +30.3
+  waist pitch                                 49.6 degC  10.56%   |                   4.52      21.55         0.05   0.04 |                       0.48       2.28        0.01  0.00 |   -12.6 to +8.3 (-4.4% to +2.9%); -12.6 to +26.4
+  N5020 arm                                   50.2 degC  10.54%   |                  10.56      36.19         1.73   1.71 |                       1.11       3.81        0.18  0.18 |   -13.2 to +2.8 (-4.6% to +1.0%); -13.2 to +40.8
+  W4010                                       46.9 degC  10.66%   |                   1.07       6.90         0.11   0.16 |                       0.11       0.74        0.01  0.02 |   -10.9 to +2.1 (-3.9% to +0.7%); -10.9 to +17.1
+  arm motors (N5020 arm and W4010)            49.9 degC  10.55%   |                  11.63      41.14         1.84   1.87 |                       1.23       4.34        0.19  0.20 |   -13.9 to +3.1 (-4.9% to +1.1%); -13.9 to +41.1
+  ankle motors (ankle pitch and ankle roll)   60.5 degC  10.17%   |                  17.84      42.14         4.58  30.98 |                       1.81       4.29        0.47  3.15 |   -19.5 to +41.5 (-6.6% to +14.1%); -19.5 to +41.5
+  waist roll and pitch motors                 49.0 degC  10.58%   |                   5.32      22.19         1.09   0.68 |                       0.56       2.35        0.12  0.07 |   -12.0 to +8.9 (-4.2% to +3.1%); -12.0 to +27.0
+  all 29 motors                               51.9 degC  10.48%   |                  45.50      78.61        15.35  38.01 |                       4.77       8.24        1.61  3.98 |   -19.9 to +50.1 (-6.9% to +17.5%); -19.9 to +50.1
+  check against rev2_excitation.csv (three decimals): largest difference of the mean copper loss of a group 0.0004 W
+  check against paper_fig7_stance_summary.csv: segments shallow / deep 59 / 43 there; copper loss per ankle motor 1.144 / 7.746 W here, 1.144 / 7.746 W there
+
+  Ratios of the pitch and roll coefficients of the parallel mechanisms to the arm coefficient, as fitted and at a common temperature (intervals: 500 resamples of the sessions)
+  proposed model (coefficients refer to the start temperatures); temperature of a pair: mean of the two motors of the pair; arm reference 45.9 degC
+     ankle pitch at 59.8 degC: b/b_arm 0.2424 (0.2129 to 0.2726) -> 0.2310 (0.2031 to 0.2608) at a common temperature (-4.7%); alpha 0.3482 -> 0.3399 (-2.4%); joint torque per summed motor torque 1.436 -> 1.471
+     ankle roll  at 58.6 degC: b/b_arm 0.8365 (0.5265 to 1.2062) -> 0.8005 (0.5041 to 1.1690) at a common temperature (-4.3%); alpha 0.6467 -> 0.6327 (-2.2%); joint torque per summed motor torque 0.773 -> 0.790
+     waist pitch at 44.9 degC: b/b_arm 0.2640 (0.2258 to 0.3264) -> 0.2649 (0.2255 to 0.3271) at a common temperature (+0.4%); alpha 0.3633 -> 0.3639 (+0.2%); joint torque per summed motor torque 1.376 -> 1.374
+     waist roll  at 44.6 degC: b/b_arm 0.7159 (0.5315 to 0.9672) -> 0.7193 (0.5355 to 0.9714) at a common temperature (+0.5%); alpha 0.5983 -> 0.5997 (+0.2%); joint torque per summed motor torque 0.836 -> 0.834
+  proposed model (coefficients refer to the start temperatures); temperature of a pair: channel under the index of the joint itself; arm reference 45.9 degC
+     ankle pitch at 53.2 degC: b/b_arm 0.2424 (0.2129 to 0.2726) -> 0.2363 (0.2066 to 0.2666) at a common temperature (-2.5%); alpha 0.3482 -> 0.3437 (-1.3%); joint torque per summed motor torque 1.436 -> 1.455
+     ankle roll  at 65.0 degC: b/b_arm 0.8365 (0.5265 to 1.2062) -> 0.7834 (0.4948 to 1.1540) at a common temperature (-6.4%); alpha 0.6467 -> 0.6258 (-3.2%); joint torque per summed motor torque 0.773 -> 0.799
+     waist pitch at 44.7 degC: b/b_arm 0.2640 (0.2258 to 0.3264) -> 0.2651 (0.2256 to 0.3274) at a common temperature (+0.4%); alpha 0.3633 -> 0.3641 (+0.2%); joint torque per summed motor torque 1.376 -> 1.373
+     waist roll  at 45.1 degC: b/b_arm 0.7159 (0.5315 to 0.9672) -> 0.7181 (0.5348 to 0.9701) at a common temperature (+0.3%); alpha 0.5983 -> 0.5992 (+0.2%); joint torque per summed motor torque 0.836 -> 0.834
+  resistance law referred to the start temperature (coefficients refer to the start temperatures); temperature of a pair: mean of the two motors of the pair; arm reference 45.9 degC
+     ankle pitch at 59.8 degC: b/b_arm 0.2422 (0.2128 to 0.2725) -> 0.2308 (0.2031 to 0.2605) at a common temperature (-4.7%); alpha 0.3480 -> 0.3397 (-2.4%); joint torque per summed motor torque 1.437 -> 1.472
+     ankle roll  at 58.6 degC: b/b_arm 0.8350 (0.5258 to 1.2045) -> 0.7991 (0.5034 to 1.1666) at a common temperature (-4.3%); alpha 0.6462 -> 0.6321 (-2.2%); joint torque per summed motor torque 0.774 -> 0.791
+     waist pitch at 44.9 degC: b/b_arm 0.2644 (0.2269 to 0.3274) -> 0.2653 (0.2267 to 0.3282) at a common temperature (+0.4%); alpha 0.3636 -> 0.3642 (+0.2%); joint torque per summed motor torque 1.375 -> 1.373
+     waist roll  at 44.6 degC: b/b_arm 0.7190 (0.5335 to 0.9720) -> 0.7224 (0.5375 to 0.9763) at a common temperature (+0.5%); alpha 0.5996 -> 0.6010 (+0.2%); joint torque per summed motor torque 0.834 -> 0.832
+  resistance law referred to the start temperature (coefficients refer to the start temperatures); temperature of a pair: channel under the index of the joint itself; arm reference 45.9 degC
+     ankle pitch at 53.2 degC: b/b_arm 0.2422 (0.2128 to 0.2725) -> 0.2361 (0.2066 to 0.2664) at a common temperature (-2.5%); alpha 0.3480 -> 0.3436 (-1.3%); joint torque per summed motor torque 1.437 -> 1.455
+     ankle roll  at 65.0 degC: b/b_arm 0.8350 (0.5258 to 1.2045) -> 0.7820 (0.4941 to 1.1535) at a common temperature (-6.4%); alpha 0.6462 -> 0.6253 (-3.2%); joint torque per summed motor torque 0.774 -> 0.800
+     waist pitch at 44.7 degC: b/b_arm 0.2644 (0.2269 to 0.3274) -> 0.2656 (0.2267 to 0.3285) at a common temperature (+0.4%); alpha 0.3636 -> 0.3644 (+0.2%); joint torque per summed motor torque 1.375 -> 1.372
+     waist roll  at 45.1 degC: b/b_arm 0.7190 (0.5335 to 0.9720) -> 0.7212 (0.5367 to 0.9750) at a common temperature (+0.3%); alpha 0.5996 -> 0.6005 (+0.2%); joint torque per summed motor torque 0.834 -> 0.833
+  no temperature factor (coefficients refer to the temperatures of the data); temperature of a pair: mean of the two motors of the pair; arm reference 50.2 degC
+     ankle pitch at 60.9 degC: b/b_arm 0.2414 (0.2116 to 0.2724) -> 0.2327 (0.2043 to 0.2637) at a common temperature (-3.6%); alpha 0.3475 -> 0.3411 (-1.8%); joint torque per summed motor torque 1.439 -> 1.466
+     ankle roll  at 59.1 degC: b/b_arm 0.8213 (0.5205 to 1.1877) -> 0.7963 (0.5075 to 1.1713) at a common temperature (-3.1%); alpha 0.6408 -> 0.6310 (-1.5%); joint torque per summed motor torque 0.780 -> 0.792
+     waist pitch at 49.6 degC: b/b_arm 0.2707 (0.2313 to 0.3390) -> 0.2712 (0.2321 to 0.3383) at a common temperature (+0.2%); alpha 0.3679 -> 0.3682 (+0.1%); joint torque per summed motor torque 1.359 -> 1.358
+     waist roll  at 45.7 degC: b/b_arm 0.7441 (0.5669 to 1.0269) -> 0.7561 (0.5751 to 1.0440) at a common temperature (+1.6%); alpha 0.6100 -> 0.6148 (+0.8%); joint torque per summed motor torque 0.820 -> 0.813
+  no temperature factor (coefficients refer to the temperatures of the data); temperature of a pair: channel under the index of the joint itself; arm reference 50.2 degC
+     ankle pitch at 53.7 degC: b/b_arm 0.2414 (0.2116 to 0.2724) -> 0.2385 (0.2085 to 0.2706) at a common temperature (-1.2%); alpha 0.3475 -> 0.3453 (-0.6%); joint torque per summed motor torque 1.439 -> 1.448
+     ankle roll  at 65.9 degC: b/b_arm 0.8213 (0.5205 to 1.1877) -> 0.7783 (0.5014 to 1.1548) at a common temperature (-5.2%); alpha 0.6408 -> 0.6238 (-2.7%); joint torque per summed motor torque 0.780 -> 0.802
+     waist pitch at 50.0 degC: b/b_arm 0.2707 (0.2313 to 0.3390) -> 0.2708 (0.2318 to 0.3378) at a common temperature (+0.1%); alpha 0.3679 -> 0.3680 (+0.0%); joint torque per summed motor torque 1.359 -> 1.359
+     waist roll  at 45.9 degC: b/b_arm 0.7441 (0.5669 to 1.0269) -> 0.7554 (0.5741 to 1.0436) at a common temperature (+1.5%); alpha 0.6100 -> 0.6146 (+0.8%); joint torque per summed motor torque 0.820 -> 0.814
+
+wrote temperature_reference_drift_curve.csv (242 rows), temperature_reference_zero_drift.csv (10), temperature_reference_factor_variants.csv (7), temperature_reference_coefficients.csv (10), temperature_reference_group_temperatures.csv (12), temperature_reference_level_effect.csv (12), temperature_reference_parallel_ratios.csv (24), temperature_reference_holds.csv (75)

@@ -1,0 +1,61 @@
+resamples,replicates,parameter,number_of_resamples,probability_percent,value_all_data,lo,median,hi,smallest,largest,at_a_bound_percent
+500 replicates,all,P0,500,100.0,105.804132,103.825326,105.82349,107.485644,101.93543,108.668111,0.0
+500 replicates,all,b_N7520_14,500,100.0,0.021997,0.005554,0.022464,0.035966,0.0,0.052163,1.4
+500 replicates,all,b_N7520_22,500,100.0,0.026708,0.023445,0.02656,0.030885,0.020251,0.038135,0.0
+500 replicates,all,b_ankle_pitch,500,100.0,0.078599,0.071716,0.078797,0.083737,0.066388,0.085844,0.0
+500 replicates,all,b_ankle_roll,500,100.0,0.271231,0.175506,0.264612,0.377483,0.091369,0.415103,0.0
+500 replicates,all,b_waist_roll,500,100.0,0.232107,0.174258,0.228148,0.304116,0.144337,0.379796,0.0
+500 replicates,all,b_waist_pitch,500,100.0,0.085583,0.074238,0.085369,0.103513,0.058756,0.115918,0.0
+500 replicates,all,b_N5020_arm,500,100.0,0.324229,0.30512,0.321561,0.344828,0.295786,0.381584,0.0
+500 replicates,all,b_W4010,500,100.0,0.772605,0.553486,0.789018,0.964121,0.0,1.096508,0.2
+500 replicates,all,eta,500,100.0,0.648514,0.403269,0.650613,0.893441,0.160006,0.97654,0.0
+500 replicates,with at least one session with locomotion,P0,448,89.6,105.804132,104.244712,105.866209,107.462928,103.703338,108.668111,0.0
+500 replicates,with at least one session with locomotion,b_N7520_14,448,89.6,0.021997,0.007012,0.022298,0.032482,0.0,0.035125,0.67
+500 replicates,with at least one session with locomotion,b_N7520_22,448,89.6,0.026708,0.023409,0.026478,0.030146,0.020251,0.031938,0.0
+500 replicates,with at least one session with locomotion,b_ankle_pitch,448,89.6,0.078599,0.071644,0.07844,0.082656,0.066388,0.084105,0.0
+500 replicates,with at least one session with locomotion,b_ankle_roll,448,89.6,0.271231,0.186384,0.263196,0.381146,0.16273,0.415103,0.0
+500 replicates,with at least one session with locomotion,b_waist_roll,448,89.6,0.232107,0.173344,0.225772,0.272979,0.144337,0.309811,0.0
+500 replicates,with at least one session with locomotion,b_waist_pitch,448,89.6,0.085583,0.076373,0.085763,0.102513,0.07321,0.115672,0.0
+500 replicates,with at least one session with locomotion,b_N5020_arm,448,89.6,0.324229,0.306553,0.322865,0.346645,0.295786,0.381584,0.0
+500 replicates,with at least one session with locomotion,b_W4010,448,89.6,0.772605,0.552248,0.775637,0.951475,0.0,1.011366,0.223
+500 replicates,with at least one session with locomotion,eta,448,89.6,0.648514,0.399772,0.633912,0.781375,0.160006,0.837636,0.0
+500 replicates,without a session with locomotion,P0,52,10.4,105.804132,102.678347,104.910056,107.716293,101.93543,108.179156,0.0
+500 replicates,without a session with locomotion,b_N7520_14,52,10.4,0.021997,0.0,0.027829,0.04475,0.0,0.052163,7.692
+500 replicates,without a session with locomotion,b_N7520_22,52,10.4,0.026708,0.024226,0.028094,0.033967,0.023564,0.038135,0.0
+500 replicates,without a session with locomotion,b_ankle_pitch,52,10.4,0.078599,0.076284,0.082444,0.085543,0.075773,0.085844,0.0
+500 replicates,without a session with locomotion,b_ankle_roll,52,10.4,0.271231,0.125688,0.284303,0.369225,0.091369,0.373013,0.0
+500 replicates,without a session with locomotion,b_waist_roll,52,10.4,0.232107,0.206537,0.276883,0.337116,0.176749,0.379796,0.0
+500 replicates,without a session with locomotion,b_waist_pitch,52,10.4,0.085583,0.064933,0.081378,0.106056,0.058756,0.115918,0.0
+500 replicates,without a session with locomotion,b_N5020_arm,52,10.4,0.324229,0.296353,0.314341,0.32902,0.296,0.329602,0.0
+500 replicates,without a session with locomotion,b_W4010,52,10.4,0.772605,0.770483,0.863261,1.069715,0.702039,1.096508,0.0
+500 replicates,without a session with locomotion,eta,52,10.4,0.648514,0.799584,0.856589,0.934243,0.795096,0.97654,0.0
+all 24310 possible resamples,all,P0,24310,100.0,105.804132,103.984337,105.910167,107.502011,95.664048,116.209742,0.0
+all 24310 possible resamples,all,b_N7520_14,24310,100.0,0.021997,0.005545,0.023129,0.037213,0.0,0.073994,0.927
+all 24310 possible resamples,all,b_N7520_22,24310,100.0,0.026708,0.023227,0.026366,0.030781,0.0,0.063569,0.0
+all 24310 possible resamples,all,b_ankle_pitch,24310,100.0,0.078599,0.071709,0.078544,0.083942,0.0,0.091569,0.0
+all 24310 possible resamples,all,b_ankle_roll,24310,100.0,0.271231,0.174074,0.263591,0.377905,0.0,1.186271,0.009
+all 24310 possible resamples,all,b_waist_roll,24310,100.0,0.232107,0.170442,0.226782,0.303203,0.0,0.62776,0.0
+all 24310 possible resamples,all,b_waist_pitch,24310,100.0,0.085583,0.072605,0.084891,0.10198,0.0,1.781146,0.005
+all 24310 possible resamples,all,b_N5020_arm,24310,100.0,0.324229,0.304605,0.323445,0.346893,0.0,0.560711,0.0
+all 24310 possible resamples,all,b_W4010,24310,100.0,0.772605,0.539364,0.772684,0.965495,0.0,82.703202,0.139
+all 24310 possible resamples,all,eta,24310,100.0,0.648514,0.39025,0.651191,0.887646,0.0,1.0,0.003
+all 24310 possible resamples,with at least one session with locomotion,P0,19305,89.584,105.804132,104.428179,105.951512,107.479652,102.773295,116.209742,0.0
+all 24310 possible resamples,with at least one session with locomotion,b_N7520_14,19305,89.584,0.021997,0.006135,0.022847,0.034348,0.0,0.055255,0.728
+all 24310 possible resamples,with at least one session with locomotion,b_N7520_22,19305,89.584,0.026708,0.023164,0.026283,0.029974,0.014975,0.032368,0.0
+all 24310 possible resamples,with at least one session with locomotion,b_ankle_pitch,19305,89.584,0.078599,0.071605,0.078246,0.082899,0.057613,0.086922,0.0
+all 24310 possible resamples,with at least one session with locomotion,b_ankle_roll,19305,89.584,0.271231,0.186069,0.264686,0.375292,0.048773,0.477645,0.0
+all 24310 possible resamples,with at least one session with locomotion,b_waist_roll,19305,89.584,0.232107,0.169787,0.224232,0.270712,0.007318,0.416123,0.0
+all 24310 possible resamples,with at least one session with locomotion,b_waist_pitch,19305,89.584,0.085583,0.07498,0.085179,0.101508,0.0,0.133128,0.006
+all 24310 possible resamples,with at least one session with locomotion,b_N5020_arm,19305,89.584,0.324229,0.305635,0.324461,0.347736,0.062356,0.560711,0.0
+all 24310 possible resamples,with at least one session with locomotion,b_W4010,19305,89.584,0.772605,0.528722,0.762563,0.950826,0.0,1.23582,0.155
+all 24310 possible resamples,with at least one session with locomotion,eta,19305,89.584,0.648514,0.383255,0.636536,0.791409,0.0,0.883172,0.0
+all 24310 possible resamples,without a session with locomotion,P0,5005,10.416,105.804132,102.569857,105.242996,107.742492,95.664048,111.66967,0.0
+all 24310 possible resamples,without a session with locomotion,b_N7520_14,5005,10.416,0.021997,0.0,0.028294,0.044567,0.0,0.073994,2.631
+all 24310 possible resamples,without a session with locomotion,b_N7520_22,5005,10.416,0.026708,0.023933,0.027409,0.03429,0.0,0.063569,0.0
+all 24310 possible resamples,without a session with locomotion,b_ankle_pitch,5005,10.416,0.078599,0.075773,0.081849,0.085918,0.0,0.091569,0.0
+all 24310 possible resamples,without a session with locomotion,b_ankle_roll,5005,10.416,0.271231,0.106339,0.251608,0.391331,0.0,1.186271,0.083
+all 24310 possible resamples,without a session with locomotion,b_waist_roll,5005,10.416,0.232107,0.183884,0.273682,0.371235,0.0,0.62776,0.001
+all 24310 possible resamples,without a session with locomotion,b_waist_pitch,5005,10.416,0.085583,0.065825,0.080927,0.104007,0.04552,1.781146,0.0
+all 24310 possible resamples,without a session with locomotion,b_N5020_arm,5005,10.416,0.324229,0.298881,0.316478,0.328887,0.0,0.370833,0.0
+all 24310 possible resamples,without a session with locomotion,b_W4010,5005,10.416,0.772605,0.735815,0.846459,1.040313,0.245344,82.703202,0.0
+all 24310 possible resamples,without a session with locomotion,eta,5005,10.416,0.648514,0.774541,0.856737,0.943288,0.701815,1.0,0.026

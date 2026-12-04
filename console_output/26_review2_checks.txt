@@ -1,7 +1,5 @@
-$ python analysis/26_review2_checks.py .
-
 == A. standing before and after a gesture in the same segment (robot B; arms down and quiet in both windows) ==
-gesture segments of robot B with a pre-motion standing window: 67; stance before the motion: {'shallow': 45, 'deep': 22}; stance during the hold: {'deep': {'deep': 9, 'shallow': 0}, 'shallow': {'deep': 13, 'shallow': 45}}
+gesture segments of robot B with a pre-motion standing window: 67; stance before the motion: {'shallow': 45, 'deep': 22}; stance during the hold: {'deep': {'deep': 8, 'shallow': 0}, 'shallow': {'deep': 14, 'shallow': 45}}
         transition  n  sessions  P_before  P_after     dP  dP_lo  dP_hi  d_model  ankle_before  ankle_after  d_knee  d_T_ankle
       deep -> deep  1         1    146.33   134.85 -11.48    NaN    NaN   -12.94        -16.13       -11.58   -6.50      -3.12
    deep -> shallow  3         2    150.86   126.03 -24.83 -33.23 -16.43   -25.89        -16.26       -10.49   -6.00      -0.99
@@ -12,7 +10,7 @@ supplement table: 23 segments in the paired stance set
 == B. temperature reference taken at mid-hold instead of segment start ==
                  n  shift_W  shift_max  hottest_arm_rise_K  power_second_half
 set                                                                          
-other gestures  62     0.73       2.77                3.66             181.40
+other gestures  62     0.73       2.77                3.72             181.41
 reject          13     3.19       8.03               13.67             237.58
 
 == C. BMS - main-board offset per segment against candidate causes ==
@@ -75,10 +73,10 @@ shake hand    8.79  10.11   1.15  -1.33                  9.89    9.93  13      -
 high five    21.61  12.32   6.62   2.79                 21.33   21.72   4      -0.11                      0.28
 hands up     42.84  14.41  11.11  16.03                 41.19   41.55  14       1.29                      1.65
 xray         54.46  13.47  23.90  18.17                 54.23   55.55   4      -1.09                      0.23
-hug          78.12  36.93  15.23  26.49                 77.67   78.65  13      -0.53                      0.45
 heart        80.46  19.40  31.70  29.26                 78.58   80.35  13       0.10                      1.88
+hug          80.58  38.22  15.67  27.15                 80.05   81.05  13      -0.47                      0.53
 reject      107.57  85.79  11.85   9.87                103.96  107.52  13       0.05                      3.61
-all 74 segments: measured 60.52, model with factor 60.60, without factor 59.33 W; reject per segment: min 52.6, max 153.2 W
+all 74 segments: measured 60.95, model with factor 61.03, without factor 59.75 W; reject per segment: min 52.6, max 153.2 W
 
 == G. excitation of each coefficient group (all non-damping frames) ==
              joints  tau_rms  tau_p99  tau_max  dq_rms  dq_p99  dq_max  copper_mean_W  copper_p99_W

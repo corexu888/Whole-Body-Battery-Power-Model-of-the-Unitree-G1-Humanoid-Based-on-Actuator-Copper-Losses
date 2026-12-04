@@ -1,12 +1,12 @@
 ﻿variant,arms,waist,legs,model_total,measured,share_of_measured,share_of_model_total,lo,hi
-"proposed model, all data",36.898,17.813,20.178,74.889,75.045,50.624,50.729,,
-each segment decomposed with coefficients fitted without its session,36.958,18.007,19.992,74.957,75.045,50.635,50.694,,
-range over the nine fits without one session,,,,,75.045,,,50.175,50.918
-"shared coefficients, no temperature factor",36.557,17.86,20.288,74.705,75.045,50.833,51.065,,
-"one coefficient per joint type, no temperature factor",36.415,20.251,18.165,74.831,75.045,51.19,51.337,,
-"one coefficient per joint type, with temperature factor",37.376,19.511,18.234,75.122,75.045,50.297,50.246,,
-braking applied to the summed joint power,37.048,17.083,20.848,74.979,75.045,50.545,50.589,,
-with terms linear in |torque|,35.805,19.455,19.904,75.164,75.045,52.448,52.365,,
-"main-board power as the target, one intercept per session",36.316,16.298,21.933,74.547,75.045,50.944,51.285,,
-"fitted to the net power of the 74 gesture segments only, shared coefficients",37.035,14.12,23.669,74.824,75.045,50.355,50.504,,
-"fitted to the net power of the 74 gesture segments only, one coefficient per joint type",39.192,14.807,21.009,75.008,75.045,47.726,47.749,,
+"proposed model, all data",37.192,17.914,20.33,75.436,75.605,50.583,50.697,,
+each segment decomposed with coefficients fitted without its session,37.249,18.111,20.141,75.501,75.605,50.595,50.665,,
+range over the nine fits without one session,,,,,75.605,,,50.135,50.879
+"shared coefficients, no temperature factor",36.849,17.963,20.441,75.253,75.605,50.796,51.033,,
+"one coefficient per joint type, no temperature factor",36.692,20.367,18.307,75.366,75.605,51.152,51.315,,
+"one coefficient per joint type, with temperature factor",37.662,19.622,18.375,75.659,75.605,50.258,50.222,,
+braking applied to the summed joint power,37.344,17.18,21.004,75.528,75.605,50.505,50.556,,
+with terms linear in |torque|,36.086,19.57,20.054,75.71,75.605,52.409,52.336,,
+"main-board power as the target, one intercept per session",36.607,16.391,22.093,75.091,75.605,50.901,51.25,,
+"fitted to the net power of the 74 gesture segments only, shared coefficients",37.403,14.107,23.887,75.396,75.605,50.253,50.392,,
+"fitted to the net power of the 74 gesture segments only, one coefficient per joint type",39.588,14.847,21.143,75.579,75.605,47.604,47.62,,

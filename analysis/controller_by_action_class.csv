@@ -1,0 +1,13 @@
+action_class,name_in_article,segments,fsm_id_frames,profile_frames,arm_preset_while_hold_flag_is_set,segments_with_action_results,action_type,action_name,action_id,native_action_id,commanded_velocity,command_duration_s,commands_per_segment,requested_hold_s,completion_condition,active_fsm_id
+stand still,standing,13,802: 2448,arm_action: 2116; null: 332,,13,stand_still,stand still,,,,,1,10,,
+hands up,hands up,16,802: 4241,arm_action: 3869; null: 372,15 both_hands_up: 1516,13,arm_action,hands up,15,15,,,1,10,,
+heart,heart,13,802: 3838,arm_action: 3504; null: 334,20 make_heart_with_both_hands: 1283,12,arm_action,heart,20,20,,,1,10,,
+high five,high five,4,802: 1160,arm_action: 1089; null: 71,18 high_five: 499,3,arm_action,high five,18,18,,,1,10,,
+hug,hug,14,1: 37; 802: 4172,arm_action: 3877; null: 332,19 hug: 1506,12,arm_action,hug,19,19,,,1,10,,
+reject,reject,13,802: 3935,arm_action: 3616; null: 319,22 refuse: 1407,12,arm_action,reject,22,22,,,1,10,,
+shake hand,shake hand,13,802: 3886,arm_action: 3557; null: 329,27 shake_hand: 1418,12,arm_action,shake hand,27,27,,,1,10,,
+xray,x-ray,4,802: 1120,arm_action: 1041; null: 79,24 ultraman_ray: 460,3,arm_action,x-ray,24,24,,,1,10,,
+walk forward,walking forward,6,802: 1371,locomotion: 1199; null: 172,,6,locomotion,move-forward,,,"[0.5, 0, 0]",1,10,,command_interval_elapsed,
+step in place,stepping in place,6,802: 722; 812: 1167,null: 189; step_in_place: 1700,,6,step_in_place,step-in-place,812,,,,1,20,hold_elapsed_and_starting_fsm_restored,812
+turn around,turning,9,802: 1414,locomotion: 1191; null: 223,,9,locomotion,move-rotate,,,"[0, 0, -1.5]",1,3; 5,,command_interval_elapsed,
+squat,squat,1,1: 102; 706: 127; 802: 41,null: 9; squat_hold: 261,,0,,,,,,,,,,
